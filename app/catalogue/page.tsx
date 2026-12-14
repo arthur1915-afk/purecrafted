@@ -372,7 +372,7 @@ const products: Product[] = [
     "margin": "50%"
   },
   {
-    "category": "Australian & New Zealand Red",
+    "category": "Australian Wine",
     "name": "Ziegler Fieldstone Riesling 2023",
     "origin": "Eden Valley, Australia",
     "spec": "12.0% · 750 ml",
@@ -383,7 +383,7 @@ const products: Product[] = [
     "margin": "50%"
   },
   {
-    "category": "Australian & New Zealand Red",
+    "category": "Australian Wine",
     "name": "Ziegler Hack Barrow GSM 2022",
     "origin": "Barossa, Australia",
     "spec": "Grenache, Shiraz, Mataro · 13.5% · 750 ml",
@@ -394,7 +394,7 @@ const products: Product[] = [
     "margin": "50%"
   },
   {
-    "category": "Australian & New Zealand Red",
+    "category": "Australian Wine",
     "name": "Ziegler The Brickyard Shiraz 2022",
     "origin": "Barossa, Australia",
     "spec": "13.5% · 750 ml",
@@ -548,7 +548,7 @@ const starterPacks = [
     "profit": 1128
   }
 ];
-const categories = ["All","Belgian Beer","French Red Wine","French Rosé","French White Wine","Australian & New Zealand Red","Australian & New Zealand White","Italian Wine"];
+const categories = ["All","Belgian Beer","French Red Wine","French Rosé","French White Wine","Australian & New Zealand Red","Australian & New Zealand White","Australian Wine","Italian Wine"];
 
 export default function CataloguePage() {
  const [category,setCategory]=useState("All");
