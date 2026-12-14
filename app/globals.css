@@ -171,3 +171,7 @@ body{background:#f1eadf;color:#21170f}
  .intro-bottle,.collections-bottle,.featured-bottle,.trade-bottle{width:33px;height:73px}
 }
 @media(prefers-reduced-motion:reduce){.floating-bottle-photo{animation:none!important}}
+
+
+/* Floating bottle visuals fully removed from the storefront */
+.floating-bottles,.floating-bottle,.floating-bottle-photo,.statement-bottles,.statement-bottle,.section-bottle{display:none!important}
