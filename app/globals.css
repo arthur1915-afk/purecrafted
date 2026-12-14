@@ -133,3 +133,41 @@ body{background:#f1eadf;color:#21170f}
  .statement-bottle{right:2%;top:5%;width:67px;opacity:.45}
 }
 @media(prefers-reduced-motion:reduce){.floating-bottle{animation:none!important}}
+
+
+/* Actual Pure Crafted product photos from public Supabase Storage */
+.floating-bottles{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.floating-bottle-photo{position:absolute;display:block;object-fit:contain;object-position:center;width:72px;height:158px;max-width:none;filter:drop-shadow(0 14px 15px rgba(0,0,0,.34));pointer-events:none;user-select:none;opacity:.9}
+.float-one{right:12%;top:12%;animation:bottle-photo-a 9s ease-in-out infinite}
+.float-two{right:30%;bottom:8%;width:58px;height:128px;opacity:.78;animation:bottle-photo-b 11s ease-in-out infinite}
+.float-three{right:5%;bottom:17%;width:52px;height:112px;opacity:.72;animation:bottle-photo-c 10s ease-in-out infinite}
+.float-five{right:43%;top:18%;width:48px;height:105px;opacity:.58;animation:bottle-photo-b 13s ease-in-out infinite}
+.float-six{right:21%;top:56%;width:60px;height:132px;opacity:.66;animation:bottle-photo-c 12s ease-in-out infinite}
+.hero-content,.hero-caption{z-index:3}
+.statement{position:relative;isolation:isolate;overflow:hidden}
+.statement-bottles{position:absolute;inset:0;z-index:1;pointer-events:none}
+.statement-bottle{right:7%;top:8%;width:72px;height:158px;opacity:.76;animation:bottle-photo-a 10s ease-in-out infinite}
+.statement-bottle-two{right:18%;top:auto;bottom:7%;width:52px;height:112px;opacity:.58;animation:bottle-photo-b 12s ease-in-out infinite}
+.statement-content{position:relative;z-index:2}
+.intro,.collections,.featured,.trade-section{position:relative;overflow:hidden}
+.section-bottle{z-index:1;opacity:.43}
+.intro-bottle{left:3%;bottom:8%;width:48px;height:106px;animation:bottle-photo-b 12s ease-in-out infinite}
+.collections-bottle{right:3%;top:7%;width:45px;height:99px;animation:bottle-photo-c 11s ease-in-out infinite}
+.featured-bottle{left:3%;top:13%;width:50px;height:110px;animation:bottle-photo-a 13s ease-in-out infinite}
+.trade-bottle{right:4%;bottom:7%;width:52px;height:114px;opacity:.34;animation:bottle-photo-b 12s ease-in-out infinite}
+.intro-mark,.intro-copy,.intro-description,.section-heading,.collection-grid,.featured-grid,.trade-left,.trade-right{position:relative;z-index:2}
+@keyframes bottle-photo-a{0%,100%{transform:translate3d(0,0,0) rotate(7deg)}50%{transform:translate3d(-10px,-22px,0) rotate(-2deg)}}
+@keyframes bottle-photo-b{0%,100%{transform:translate3d(0,0,0) rotate(-8deg)}50%{transform:translate3d(12px,-17px,0) rotate(1deg)}}
+@keyframes bottle-photo-c{0%,100%{transform:translate3d(0,0,0) rotate(10deg)}50%{transform:translate3d(-8px,16px,0) rotate(3deg)}}
+@media(max-width:650px){
+ .floating-bottle-photo{width:42px;height:92px}
+ .float-one{right:4%;top:13%;width:42px;height:92px;opacity:.65}
+ .float-two{right:26%;bottom:8%;width:35px;height:77px}
+ .float-three{right:2%;bottom:23%;width:32px;height:70px}
+ .float-five{right:42%;top:16%;width:31px;height:68px}
+ .float-six{right:17%;top:60%;width:36px;height:79px}
+ .statement-bottle{right:3%;top:5%;width:42px;height:92px}
+ .statement-bottle-two{right:17%;bottom:5%;width:34px;height:75px}
+ .intro-bottle,.collections-bottle,.featured-bottle,.trade-bottle{width:33px;height:73px}
+}
+@media(prefers-reduced-motion:reduce){.floating-bottle-photo{animation:none!important}}
