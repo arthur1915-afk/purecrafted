@@ -40,10 +40,10 @@ export default function Home() {
           <span className="wordmark-sub">CURATED EXCELLENCE</span>
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="#collections">Collections</a><a href="#story">Our Story</a><a href="#trade">Trade Partners</a><a href="#contact">Contact</a>
+          <a href="#collections">Collections</a><a href="/catalogue">Catalogue</a><a href="#story">Our Story</a><a href="#trade">Trade Partners</a><a href="#contact">Contact</a>
         </nav>
         <div className="header-actions">
-          <a className="trade-link" href="#trade">TRADE WITH US</a>
+          <a className="trade-link" href="/catalogue">VIEW CATALOGUE</a>
           <button className="bag-button" onClick={() => setCartOpen(!cartOpen)} aria-label="Open enquiry bag">ENQUIRY BAG <span>{cartCount}</span></button>
         </div>
       </header>
