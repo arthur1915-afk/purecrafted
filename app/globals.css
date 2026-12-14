@@ -110,3 +110,26 @@ body{background:#f1eadf;color:#21170f}
  .featured-overlay h3{font-size:32px}
  .trade-section{padding-top:80px;padding-bottom:80px}
 }
+
+
+/* Slow, atmospheric floating wine bottles */
+.hero{isolation:isolate}
+.floating-bottles{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.floating-bottle{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 22px 24px rgba(0,0,0,.35));opacity:.88}
+.float-one{position:absolute;width:clamp(66px,7vw,105px);right:12%;top:15%;transform:rotate(13deg);animation:bottle-drift-one 8s ease-in-out infinite}
+.float-two{position:absolute;width:clamp(52px,5.6vw,82px);right:29%;bottom:9%;transform:rotate(-17deg);opacity:.7;animation:bottle-drift-two 10s ease-in-out infinite}
+.float-three{position:absolute;width:clamp(42px,4.5vw,68px);right:5%;bottom:13%;transform:rotate(20deg);opacity:.58;animation:bottle-drift-three 9s ease-in-out infinite}
+.hero-content,.hero-caption{z-index:2}
+.statement{position:relative;isolation:isolate;overflow:hidden}
+.statement-bottle{position:absolute;z-index:2;right:5%;top:9%;width:clamp(70px,9vw,130px);opacity:.68;pointer-events:none}
+.float-four{animation:bottle-drift-two 9s ease-in-out infinite}
+@keyframes bottle-drift-one{0%,100%{transform:translate3d(0,0,0) rotate(13deg)}50%{transform:translate3d(-12px,-23px,0) rotate(7deg)}}
+@keyframes bottle-drift-two{0%,100%{transform:translate3d(0,0,0) rotate(-17deg)}50%{transform:translate3d(13px,-19px,0) rotate(-9deg)}}
+@keyframes bottle-drift-three{0%,100%{transform:translate3d(0,0,0) rotate(20deg)}50%{transform:translate3d(-9px,17px,0) rotate(12deg)}}
+@media(max-width:650px){
+ .float-one{right:5%;top:12%;width:62px;opacity:.55}
+ .float-two{right:23%;bottom:7%;width:48px;opacity:.45}
+ .float-three{right:1%;bottom:25%;width:40px;opacity:.42}
+ .statement-bottle{right:2%;top:5%;width:67px;opacity:.45}
+}
+@media(prefers-reduced-motion:reduce){.floating-bottle{animation:none!important}}
