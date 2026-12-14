@@ -80,6 +80,11 @@ export default function Home() {
       <section className="hero">
         <div className="hero-image" />
         <div className="hero-shade" />
+        <div className="floating-bottles" aria-hidden="true">
+          <div className="float-one"><FloatingBottle tone="red" /></div>
+          <div className="float-two"><FloatingBottle tone="green" /></div>
+          <div className="float-three"><FloatingBottle tone="amber" /></div>
+        </div>
         <div className="hero-content">
           <p className="eyebrow gold-text">THE ART OF GOOD TASTE</p>
           <h1>Curated Excellence.<br/><em>Crafted for You.</em></h1>
@@ -105,6 +110,7 @@ export default function Home() {
 
       <section className="statement">
         <div className="statement-image" />
+        <div className="statement-bottle float-four" aria-hidden="true"><FloatingBottle tone="green" /></div>
         <div className="statement-content"><p className="eyebrow gold-text">THE PURE CRAFTED STANDARD</p><h2>Selected with care.<br/><em>Shared with purpose.</em></h2><p>From a bottle worth discovering to the finishing touch on a gathering, we believe the right choice makes all the difference.</p><a className="text-link light-link" href="#trade">WORK WITH OUR TEAM <span>→</span></a></div>
       </section>
 
