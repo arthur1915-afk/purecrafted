@@ -35,7 +35,7 @@ export default function Home() {
       "Phone: " + (contactPhone || "Not provided"),
       "Enquiry type: " + contactType,
       "Message: " + (contactMessage || "Please contact me.")
-    ].join("\\n");
+    ].join("\n");
     window.open("https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
   }
   const cartItems = useMemo(() => cart.reduce<Record<string, number>>((acc, item) => {
