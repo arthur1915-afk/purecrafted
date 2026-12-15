@@ -18,7 +18,26 @@ const featured = [
 export default function Home() {
   const [cart, setCart] = useState<string[]>([]);
   const [cartOpen, setCartOpen] = useState(false);
+  const [contactName, setContactName] = useState("");
+  const [contactEmail, setContactEmail] = useState("");
+  const [contactPhone, setContactPhone] = useState("");
+  const [contactType, setContactType] = useState("Product enquiry");
+  const [contactMessage, setContactMessage] = useState("");
   const cartCount = cart.length;
+  const whatsappNumber = "601114353601";
+  function sendContactEnquiry(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const message = [
+      "Hello Pure Crafted, I would like to make an enquiry.",
+      "",
+      "Name: " + contactName,
+      "Email: " + (contactEmail || "Not provided"),
+      "Phone: " + (contactPhone || "Not provided"),
+      "Enquiry type: " + contactType,
+      "Message: " + (contactMessage || "Please contact me.")
+    ].join("\\n");
+    window.open("https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
+  }
   const cartItems = useMemo(() => cart.reduce<Record<string, number>>((acc, item) => {
     acc[item] = (acc[item] || 0) + 1;
     return acc;
@@ -49,7 +68,7 @@ export default function Home() {
 
       {cartOpen && <aside className="cart-panel">
         <div className="cart-heading"><div><span className="eyebrow">YOUR SELECTION</span><h3>Enquiry bag</h3></div><button className="close-button" onClick={() => setCartOpen(false)} aria-label="Close bag">×</button></div>
-        {cartCount === 0 ? <p className="empty-cart">Your selection is empty. Explore our collections to begin.</p> : <><ul>{Object.entries(cartItems).map(([name, count]) => <li key={name}><span>{name}</span><b>× {count}</b></li>)}</ul><a className="button button-gold full-button" href="#contact">Send an enquiry</a></>}
+        {cartCount === 0 ? <p className="empty-cart">Your selection is empty. Explore our collections to begin.</p> : <><ul>{Object.entries(cartItems).map(([name, count]) => <li key={name}><span>{name}</span><b>× {count}</b></li>)}</ul><a className="button button-gold full-button" href={"https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent("Hello Pure Crafted, I would like to enquire about: " + Object.entries(cartItems).map(([name,count]) => name + " x " + count).join(", "))} target="_blank" rel="noopener noreferrer">Send an enquiry on WhatsApp</a></>}
         <p className="cart-note">This is an enquiry shortlist. Pricing and availability will be confirmed by our team.</p>
       </aside>}
 
@@ -97,8 +116,18 @@ export default function Home() {
       </section>
 
       <section className="contact-section section-pad" id="contact">
-        <div><p className="eyebrow">START A CONVERSATION</p><h2>Let's make something<br/><em>exceptional.</em></h2><p className="contact-copy">For product enquiries, trade partnerships or simply to discover the range, explore our catalogue and begin your enquiry.</p><a className="button button-gold" href="/catalogue">EXPLORE THE CATALOGUE <span>↗</span></a></div>
-        <div className="contact-note"><span className="eyebrow">PURE CRAFTED SDN BHD</span><p>Distinctive wines.<br/><em>Characterful Belgian beers.</em></p><span className="contact-note-small">RETAIL & TRADE ENQUIRIES WELCOME</span></div>
+        <div><p className="eyebrow">START A CONVERSATION</p><h2>Let's make something<br/><em>exceptional.</em></h2><p className="contact-copy">Tell us what you're looking for. Your enquiry will open directly in WhatsApp so our team can follow up with you.</p><div className="contact-direct"><span className="eyebrow">WHATSAPP</span><a href="https://wa.me/601114353601" target="_blank" rel="noopener noreferrer">+60 11-1435 3601 ↗</a></div></div>
+        <form className="contact-form" onSubmit={sendContactEnquiry}>
+          <div className="contact-fields">
+            <label>YOUR NAME<input required value={contactName} onChange={e=>setContactName(e.target.value)} placeholder="Full name"/></label>
+            <label>EMAIL ADDRESS<input type="email" value={contactEmail} onChange={e=>setContactEmail(e.target.value)} placeholder="name@company.com"/></label>
+            <label>PHONE NUMBER<input type="tel" value={contactPhone} onChange={e=>setContactPhone(e.target.value)} placeholder="+60"/></label>
+            <label>ENQUIRY TYPE<select value={contactType} onChange={e=>setContactType(e.target.value)}><option>Product enquiry</option><option>Trade / wholesale partnership</option><option>Restaurant or hotel supply</option><option>Retail purchase</option><option>Other</option></select></label>
+            <label className="contact-message">HOW CAN WE HELP?<textarea rows={4} value={contactMessage} onChange={e=>setContactMessage(e.target.value)} placeholder="Tell us which products, quantities or services you're interested in..."/></label>
+          </div>
+          <button className="button button-gold contact-submit" type="submit">SEND ENQUIRY VIA WHATSAPP <span>↗</span></button>
+          <p className="form-note">Your details and message will be passed to WhatsApp for you to send. Nothing is submitted or stored on this website.</p>
+        </form>
       </section>
 
       <footer className="footer"><div className="footer-top"><a className="wordmark footer-wordmark" href="#"><span className="wordmark-main">PURE CRAFTED</span><span className="wordmark-sub">CURATED EXCELLENCE</span></a><p>Curated Excellence.<br/><em>Crafted for You.</em></p><a className="back-top" href="#">BACK TO TOP ↑</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} PURE CRAFTED SDN BHD</span><span>QUALITY · CHARACTER · CONSIDERATION</span><span>RETAIL & TRADE ENQUIRIES</span></div></footer>
