@@ -561,9 +561,9 @@ export default function CataloguePage() {
  const cartCount=cartLines.reduce((sum,p)=>sum+p.qty,0);
  const cartTotal=cartLines.reduce((sum,p)=>sum+p.trade*p.qty,0);
  const whatsappNumber="601114353601";
- const enquiryMessage=cartLines.map(p=>p.name+" × "+p.qty+" — RM "+(p.trade*p.qty).toLocaleString("en-MY")).join("\\n");
- const cartWhatsappUrl="https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent("Hello Pure Crafted, I would like to enquire about the following selection:\\n\\n"+enquiryMessage+"\\n\\nEstimated trade subtotal: RM "+cartTotal.toLocaleString("en-MY")+"\\nPlease confirm stock, final pricing and delivery.");
- const packWhatsappUrl=(packName:string,items:string[])=>"https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent("Hello Pure Crafted, I would like to enquire about the "+packName+".\\n\\nPack details:\\n"+items.join("\\n")+"\\n\\nPlease confirm availability and delivery.");
+ const enquiryMessage=cartLines.map(p=>p.name+" × "+p.qty+" — RM "+(p.trade*p.qty).toLocaleString("en-MY")).join("\n");
+ const cartWhatsappUrl="https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent("Hello Pure Crafted, I would like to enquire about the following selection:\n\n"+enquiryMessage+"\n\nEstimated trade subtotal: RM "+cartTotal.toLocaleString("en-MY")+"\nPlease confirm stock, final pricing and delivery.");
+ const packWhatsappUrl=(packName:string,items:string[])=>"https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent("Hello Pure Crafted, I would like to enquire about the "+packName+".\n\nPack details:\n"+items.join("\n")+"\n\nPlease confirm availability and delivery.");
  const storageBase="https://cdbbjoczekwocxezgmsw.supabase.co/storage/v1/object/public/pure-crafted/";
  const productImageFiles:Record<string,string>={
   "Averbode":"Averbode.jpeg",
