@@ -353,3 +353,55 @@ body{background:#f1eadf;color:#21170f}
 .whatsapp-float:hover{background:#1c4935;transform:translateY(-3px)}
 .whatsapp-icon{display:grid;place-items:center;width:23px;height:23px;border:1px solid rgba(255,255,255,.7);border-radius:50%;font-size:16px}
 @media(max-width:650px){.whatsapp-float{right:14px;bottom:14px;padding:11px 14px;font-size:8px}.whatsapp-icon{width:21px;height:21px}}
+
+
+/* Typography and spacing refinement — elegant editorial hierarchy */
+:root{--type-serif:'Playfair Display',Georgia,serif;--type-sans:'DM Sans',Arial,sans-serif}
+body{font-family:var(--type-sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.eyebrow{font-size:9px;line-height:1.6;letter-spacing:2.5px;font-weight:600}
+.hero h1,.intro h2,.section-heading h2,.statement h2,.trade-left h2,.contact-section h2{font-family:var(--type-serif);font-weight:400;letter-spacing:-1.8px;line-height:1.12}
+.hero h1{font-size:clamp(52px,6vw,82px);line-height:1.07;letter-spacing:-2.3px;margin:28px 0}
+.hero h1 em,.intro h2 em,.section-heading h2 em,.statement h2 em,.trade-left h2 em,.contact-section h2 em{font-style:italic}
+.hero-copy{max-width:445px;font-size:13px;line-height:2.25;letter-spacing:.12px}
+.section-pad{padding-top:clamp(82px,9vw,122px);padding-bottom:clamp(82px,9vw,122px)}
+.intro{column-gap:clamp(24px,4vw,58px)}
+.intro h2,.section-heading h2,.trade-left h2,.contact-section h2{line-height:1.14;letter-spacing:-1.35px}
+.intro-description p,.trade-left>p:not(.eyebrow),.contact-copy{font-size:12px;line-height:2.15;letter-spacing:.12px}
+.section-heading{gap:35px;margin-bottom:48px}
+.section-heading>p{font-size:11px;line-height:2;max-width:300px}
+.collection-meta{font-size:8px;letter-spacing:1.6px;line-height:1.6}
+.collection-card h3{font-size:25px;line-height:1.25;letter-spacing:-.25px}
+.collection-card>p{font-size:11px;line-height:1.9}
+.statement-content{padding-top:clamp(72px,8vw,112px);padding-bottom:clamp(72px,8vw,112px)}
+.statement h2{line-height:1.13;letter-spacing:-1.5px}
+.statement-content>p:not(.eyebrow){font-size:12px;line-height:2.15;max-width:410px}
+.featured-overlay h3{font-size:clamp(30px,3vw,40px);line-height:1.18;letter-spacing:-.6px}
+.featured-overlay p{font-size:11px;line-height:1.9;max-width:380px}
+.trade-left h2{line-height:1.13}
+.trade-left>p:not(.eyebrow){max-width:455px}
+.trade-point{gap:30px;padding:28px 0}
+.trade-point h3{font-size:22px;line-height:1.25}
+.trade-point p{font-size:11px;line-height:1.8}
+.contact-section h2{line-height:1.13}
+.contact-copy{max-width:420px}
+.contact-note>p{line-height:1.42;letter-spacing:-.6px}
+.footer-top>p{font-size:26px;line-height:1.45}
+.button,.text-link,.outline-button,.trade-link,.bag-button{font-family:var(--type-sans);font-weight:600}
+.button{font-size:9px;letter-spacing:1.45px}
+@media(max-width:900px){.section-pad{padding-top:86px;padding-bottom:86px}.intro h2,.section-heading h2,.trade-left h2,.contact-section h2{font-size:clamp(40px,5.4vw,56px)}}
+@media(max-width:650px){
+ .section-pad{padding:68px 7%}
+ .hero h1{font-size:clamp(44px,11vw,53px);letter-spacing:-1.5px;line-height:1.1}
+ .hero-copy{font-size:12px;line-height:2.1}
+ .eyebrow{font-size:8px;letter-spacing:2px}
+ .intro h2,.section-heading h2,.trade-left h2,.contact-section h2{font-size:clamp(39px,10vw,47px);letter-spacing:-1.1px}
+ .intro-description p,.trade-left>p:not(.eyebrow),.contact-copy{font-size:11px;line-height:2}
+ .section-heading{margin-bottom:32px}
+ .collection-card h3{font-size:24px}
+ .collection-card>p{font-size:10px;line-height:1.85}
+ .statement h2{font-size:clamp(39px,10vw,47px);letter-spacing:-1.1px}
+ .statement-content>p:not(.eyebrow){font-size:11px;line-height:2}
+ .featured-overlay h3{font-size:31px}
+ .trade-point h3{font-size:20px}
+ .footer-top>p{font-size:21px}
+}
