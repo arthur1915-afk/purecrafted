@@ -47,6 +47,7 @@ export default function Home() {
           <button className="bag-button" onClick={() => setCartOpen(!cartOpen)} aria-label="Open enquiry bag">ENQUIRY BAG <span>{cartCount}</span></button>
         </div>
       </header>
+      <nav className="mobile-nav" aria-label="Mobile navigation"><a href="#collections">Collections</a><a href="/catalogue">Catalogue</a><a href="#story">Our Story</a><a href="#trade">Trade</a><a href="#contact">Contact</a></nav>
 
       {cartOpen && <aside className="cart-panel">
         <div className="cart-heading"><div><span className="eyebrow">YOUR SELECTION</span><h3>Enquiry bag</h3></div><button className="close-button" onClick={() => setCartOpen(false)} aria-label="Close bag">×</button></div>
@@ -77,7 +78,7 @@ export default function Home() {
       <section className="collections section-pad" id="collections">
         <div className="section-heading"><div><p className="eyebrow">DISCOVER PURE CRAFTED</p><h2>Explore our <em>world.</em></h2></div><p>Explore the range, discover the stories and find your next favourite.</p></div>
         <div className="collection-grid">{products.map((product, index) => <article className="collection-card" key={product.id}>
-          <div className="collection-image"><img src={product.image} alt={product.name}/><span className="image-index">0{index + 1}</span><a href="#contact" className="image-arrow" aria-label={'Enquire about ' + product.name}>↗</a></div>
+          <div className="collection-image"><a className="collection-image-link" href="/catalogue" aria-label={"Explore " + product.name}><img src={product.image} alt={product.name}/><span className="image-index">0{index + 1}</span><span className="image-arrow" aria-hidden="true">↗</span></a></div>
           <div className="collection-meta"><span>{product.category}</span><span>{product.price}</span></div><h3>{product.name}</h3><p>{product.detail}</p>
         </article>)}</div>
       </section>
@@ -98,11 +99,8 @@ export default function Home() {
       </section>
 
       <section className="contact-section section-pad" id="contact">
-        <div><p className="eyebrow">START A CONVERSATION</p><h2>Let's make something<br/><em>exceptional.</em></h2><p className="contact-copy">For product enquiries, trade partnerships or simply to find out more, we'd love to hear from you.</p></div>
-        <form className="contact-form" onSubmit={(e) => { e.preventDefault(); setSent(true); }}>
-          <label htmlFor="contact-email">YOUR EMAIL ADDRESS</label><div className="email-row"><input id="contact-email" type="email" required placeholder="name@company.com" value={email} onChange={e => { setEmail(e.target.value); setSent(false); }}/><button type="submit" aria-label="Submit email">→</button></div>
-          <p className="form-note">{sent ? "Thank you. Your email is ready for our team to follow up once contact handling is connected." : "Leave your details and our team can get in touch. This form is a front-end preview; submission will be connected in the next phase."}</p>
-        </form>
+        <div><p className="eyebrow">START A CONVERSATION</p><h2>Let's make something<br/><em>exceptional.</em></h2><p className="contact-copy">For product enquiries, trade partnerships or simply to discover the range, explore our catalogue and begin your enquiry.</p><a className="button button-gold" href="/catalogue">EXPLORE THE CATALOGUE <span>↗</span></a></div>
+        <div className="contact-note"><span className="eyebrow">PURE CRAFTED SDN BHD</span><p>Distinctive wines.<br/><em>Characterful Belgian beers.</em></p><span className="contact-note-small">RETAIL & TRADE ENQUIRIES WELCOME</span></div>
       </section>
 
       <footer className="footer"><div className="footer-top"><a className="wordmark footer-wordmark" href="#"><span className="wordmark-main">PURE CRAFTED</span><span className="wordmark-sub">CURATED EXCELLENCE</span></a><p>Curated Excellence.<br/><em>Crafted for You.</em></p><a className="back-top" href="#">BACK TO TOP ↑</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} PURE CRAFTED SDN BHD</span><span>QUALITY · CHARACTER · CONSIDERATION</span><span>RETAIL & TRADE ENQUIRIES</span></div></footer>
