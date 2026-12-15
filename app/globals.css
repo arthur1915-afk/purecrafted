@@ -512,3 +512,23 @@ body{font-family:var(--type-sans);-webkit-font-smoothing:antialiased;text-render
 .grape-photo-showcase article h3{font:clamp(29px,4vw,45px)/1.12 'Playfair Display',serif;font-weight:400;margin:14px 0}
 .grape-photo-note{font-size:8px;line-height:1.7;color:#ad9c88;margin:15px 0 0}
 @media(max-width:600px){.grape-photo-showcase{padding:48px 7%}.grape-photo-showcase article{height:230px}.grape-photo-showcase article>div{left:7%}}
+
+/* Wine-searcher-inspired visual grape browsing */
+.featured-grape-scroller{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);grid-auto-columns:calc((100% - 42px)/4);gap:14px;overflow-x:auto;padding:2px 2px 14px;scroll-snap-type:x mandatory}
+.featured-grape-card{background:#fff;border:1px solid #ded8d0;border-radius:9px;overflow:hidden;scroll-snap-align:start;min-width:0}
+.featured-grape-card img{display:block;width:100%;height:170px;object-fit:cover}
+.featured-grape-card>div{padding:14px 15px 17px}
+.featured-grape-card h3{font:600 18px 'DM Sans',sans-serif;margin:0 0 9px;color:#29231e}
+.featured-grape-card p{font:12px/1.55 'DM Sans',sans-serif;color:#6e655b;min-height:56px;margin:0 0 12px}
+.featured-grape-card button{border:0;border-top:1px solid #e7e0d7;padding:11px 0 0;background:transparent;color:#947344;font-size:8px;letter-spacing:1.4px;cursor:pointer}
+.grape-az-visual{padding:75px 9%;background:#fff}
+.grape-az-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 22px}
+.grape-az-card{border:0;background:transparent;padding:0;text-align:left;cursor:pointer;color:#2b241e}
+.grape-az-card img{width:100%;height:160px;object-fit:cover;border-radius:7px;display:block;transition:transform .25s}
+.grape-az-card:hover img{transform:translateY(-3px)}
+.grape-az-card h3{font:600 20px 'DM Sans',sans-serif;margin:15px 0 8px}
+.grape-az-card p{font:12px/1.5 'DM Sans',sans-serif;color:#655b50;margin:0}
+.grapes-directory{background:#f6f3ee}
+.grapes-directory .grapes-section-head{align-items:end}
+@media(max-width:900px){.featured-grape-scroller{grid-auto-columns:calc((100% - 28px)/3)}.grape-az-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.featured-grape-scroller{grid-auto-columns:82%}.featured-grape-card img{height:190px}.grape-az-visual{padding:55px 7%}.grape-az-grid{gap:22px 14px}.grape-az-card img{height:125px}.grape-az-card h3{font-size:17px}}
