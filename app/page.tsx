@@ -57,14 +57,14 @@ export default function Home() {
           <span className="wordmark-sub">CURATED EXCELLENCE</span>
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="#collections">Collections</a><a href="/catalogue">Catalogue</a><a href="#story">Our Story</a><a href="#trade">Trade Partners</a><a href="#contact">Contact</a>
+          <a href="#collections">Collections</a><a href="/catalogue">Catalogue</a><a href="/grapes">Grape Guide</a><a href="#story">Our Story</a><a href="#trade">Trade Partners</a><a href="#contact">Contact</a>
         </nav>
         <div className="header-actions">
           <a className="trade-link" href="/catalogue">VIEW CATALOGUE</a>
           <button className="bag-button" onClick={() => setCartOpen(!cartOpen)} aria-label="Open enquiry bag">ENQUIRY BAG <span>{cartCount}</span></button>
         </div>
       </header>
-      <nav className="mobile-nav" aria-label="Mobile navigation"><a href="#collections">Collections</a><a href="/catalogue">Catalogue</a><a href="#story">Our Story</a><a href="#trade">Trade</a><a href="#contact">Contact</a></nav>
+      <nav className="mobile-nav" aria-label="Mobile navigation"><a href="#collections">Collections</a><a href="/catalogue">Catalogue</a><a href="/grapes">Grapes</a><a href="#story">Our Story</a><a href="#trade">Trade</a><a href="#contact">Contact</a></nav>
 
       {cartOpen && <aside className="cart-panel">
         <div className="cart-heading"><div><span className="eyebrow">YOUR SELECTION</span><h3>Enquiry bag</h3></div><button className="close-button" onClick={() => setCartOpen(false)} aria-label="Close bag">×</button></div>
