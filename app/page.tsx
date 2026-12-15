@@ -10,10 +10,9 @@ const products = [
 ];
 
 const featured = [
-  { id: 101, name: "Old World Favourites", type: "WINE COLLECTION", note: "Character, heritage and a sense of place", image: "https://images.unsplash.com/photo-1474722883778-792e7990302f?auto=format&fit=crop&w=1000&q=85" },
-  { id: 102, name: "Modern Classics", type: "SPIRITS COLLECTION", note: "Timeless bottles for considered occasions", image: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1000&q=85" }
+  { id: 101, name: "French & Old World Wines", type: "WINE SELECTION", note: "Characterful bottles from established wine regions.", image: storageBase + encodeURIComponent("Chateau Amandine 2021 .jpeg") },
+  { id: 102, name: "Belgian Beer Classics", type: "BELGIAN BEER SELECTION", note: "Distinctive ales with heritage, character and craft.", image: storageBase + encodeURIComponent("Chimay Bleu .jpeg") }
 ];
-
 
 
 export default function Home() {
@@ -62,12 +61,12 @@ export default function Home() {
           <p className="eyebrow gold-text">THE ART OF GOOD TASTE</p>
           <h1>Curated Excellence.<br/><em>Crafted for You.</em></h1>
           <p className="hero-copy">Discover a carefully selected portfolio of wines and Belgian beers, chosen for character, quality and the pleasure of sharing well.</p>
-          <div className="hero-buttons"><a className="button button-gold" href="#collections">EXPLORE THE CATALOGUE <span>↗</span></a><a className="text-link light-link" href="#story">THE PURE CRAFTED STORY <span>→</span></a></div>
+          <div className="hero-buttons"><a className="button button-gold" href="/catalogue">EXPLORE THE CATALOGUE <span>↗</span></a><a className="text-link light-link" href="#story">THE PURE CRAFTED STORY <span>→</span></a></div>
         </div>
         <div className="hero-caption"><span>01 / 03</span><span>DISCOVER THE DIFFERENCE</span><span>EST. WITH INTENTION</span></div>
       </section>
 
-      <section className="home-proof"><div><strong>42+</strong><span>CURATED LABELS</span></div><i>✦</i><div><strong>4</strong><span>WINE REGIONS & ORIGINS</span></div><i>✦</i><div><strong>RETAIL + TRADE</strong><span>ONE CONSIDERED SELECTION</span></div></section>
+      <section className="home-proof"><div><strong>42+</strong><span>CURATED LABELS</span></div><i>✦</i><div><strong>4</strong><span>WINE COUNTRIES OF ORIGIN</span></div><i>✦</i><div><strong>RETAIL + TRADE</strong><span>ONE CONSIDERED SELECTION</span></div></section>
 
       <section className="intro section-pad" id="story">
         <div className="intro-mark">P<span>✦</span>C</div>
