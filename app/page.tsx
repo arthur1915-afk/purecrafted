@@ -2,10 +2,11 @@
 
 import { useMemo, useState } from "react";
 
+const storageBase = "https://cdbbjoczekwocxezgmsw.supabase.co/storage/v1/object/public/pure-crafted/";
 const products = [
-  { id: 1, name: "The Cellar Edit", detail: "A considered selection for memorable occasions", category: "WINE", price: "Explore collection", image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=85" },
-  { id: 2, name: "Spirits & Distillates", detail: "Distinctive bottles, chosen with intention", category: "SPIRITS", price: "Explore collection", image: "https://images.unsplash.com/photo-1527281400683-1aae777175f8?auto=format&fit=crop&w=900&q=85" },
-  { id: 3, name: "The Entertaining Edit", detail: "Thoughtful details for hosting beautifully", category: "LIFESTYLE", price: "Explore collection", image: "https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=900&q=85" }
+  { id: 1, name: "Wines of Distinction", detail: "A considered selection from France, Italy, Australia and New Zealand.", category: "WINE COLLECTION", price: "EXPLORE THE WINES", image: storageBase + encodeURIComponent("Blanc d\u0027Arguin 2024 .jpeg") },
+  { id: 2, name: "Belgian Beer Collection", detail: "Characterful Belgian classics, from refreshing blondes to rich Trappist ales.", category: "BEER COLLECTION", price: "EXPLORE THE BEERS", image: storageBase + encodeURIComponent("Duvel Beer.jpeg") },
+  { id: 3, name: "The Trade Selection", detail: "Thoughtful bottle selections for restaurants, hotels, bars and retailers.", category: "FOR TRADE PARTNERS", price: "DISCOVER TRADE", image: storageBase + encodeURIComponent("Levorato Pinot Grigio .jpeg") }
 ];
 
 const featured = [
@@ -60,20 +61,22 @@ export default function Home() {
         <div className="hero-content">
           <p className="eyebrow gold-text">THE ART OF GOOD TASTE</p>
           <h1>Curated Excellence.<br/><em>Crafted for You.</em></h1>
-          <p className="hero-copy">A thoughtful world of exceptional wines, spirits and considered finds — selected to make every occasion mean more.</p>
-          <div className="hero-buttons"><a className="button button-gold" href="#collections">DISCOVER OUR COLLECTIONS <span>↗</span></a><a className="text-link light-link" href="#story">THE PURE CRAFTED STORY <span>→</span></a></div>
+          <p className="hero-copy">Discover a carefully selected portfolio of wines and Belgian beers, chosen for character, quality and the pleasure of sharing well.</p>
+          <div className="hero-buttons"><a className="button button-gold" href="#collections">EXPLORE THE CATALOGUE <span>↗</span></a><a className="text-link light-link" href="#story">THE PURE CRAFTED STORY <span>→</span></a></div>
         </div>
         <div className="hero-caption"><span>01 / 03</span><span>DISCOVER THE DIFFERENCE</span><span>EST. WITH INTENTION</span></div>
       </section>
 
+      <section className="home-proof"><div><strong>42+</strong><span>CURATED LABELS</span></div><i>✦</i><div><strong>4</strong><span>WINE REGIONS & ORIGINS</span></div><i>✦</i><div><strong>RETAIL + TRADE</strong><span>ONE CONSIDERED SELECTION</span></div></section>
+
       <section className="intro section-pad" id="story">
         <div className="intro-mark">P<span>✦</span>C</div>
         <div className="intro-copy"><p className="eyebrow">A POINT OF VIEW, NOT JUST A PRODUCT</p><h2>Good things are<br/><em>never ordinary.</em></h2></div>
-        <div className="intro-description"><p>Pure Crafted brings together a considered selection of products for people who value quality, character and the details that make an experience memorable.</p><a className="text-link dark-link" href="#contact">GET TO KNOW US <span>→</span></a></div>
+        <div className="intro-description"><p>Pure Crafted is a Malaysia-based wine and beverage company bringing together distinctive wines and Belgian beers for customers who value quality, character and thoughtful service.</p><a className="text-link dark-link" href="#contact">GET TO KNOW US <span>→</span></a></div>
       </section>
 
       <section className="collections section-pad" id="collections">
-        <div className="section-heading"><div><p className="eyebrow">DISCOVER PURE CRAFTED</p><h2>Explore our <em>world.</em></h2></div><p>Distinctive selections. Thoughtfully brought together.</p></div>
+        <div className="section-heading"><div><p className="eyebrow">DISCOVER PURE CRAFTED</p><h2>Explore our <em>world.</em></h2></div><p>Explore the range, discover the stories and find your next favourite.</p></div>
         <div className="collection-grid">{products.map((product, index) => <article className="collection-card" key={product.id}>
           <div className="collection-image"><img src={product.image} alt={product.name}/><span className="image-index">0{index + 1}</span><a href="#contact" className="image-arrow" aria-label={'Enquire about ' + product.name}>↗</a></div>
           <div className="collection-meta"><span>{product.category}</span><span>{product.price}</span></div><h3>{product.name}</h3><p>{product.detail}</p>
@@ -91,7 +94,7 @@ export default function Home() {
       </section>
 
       <section className="trade-section section-pad" id="trade">
-        <div className="trade-left"><p className="eyebrow gold-text">FOR OUR TRADE PARTNERS</p><h2>Good business<br/>starts with <em>good taste.</em></h2><p>We work with hospitality groups, retailers, venues and businesses looking for a thoughtful product partner and a dependable relationship.</p><a className="button button-gold" href="#contact">BECOME A TRADE PARTNER <span>↗</span></a></div>
+        <div className="trade-left"><p className="eyebrow gold-text">FOR OUR TRADE PARTNERS</p><h2>Good business<br/>starts with <em>good taste.</em></h2><p>We partner with restaurants, hotels, bars, retailers and distributors seeking a distinctive wine and beer portfolio, responsive service and a dependable supply relationship.</p><a className="button button-gold" href="#contact">BECOME A TRADE PARTNER <span>↗</span></a></div>
         <div className="trade-right"><div className="trade-point"><span>01</span><div><h3>Considered selection</h3><p>A curated range with quality at its centre.</p></div></div><div className="trade-point"><span>02</span><div><h3>A personal approach</h3><p>Responsive conversations and solutions shaped around your needs.</p></div></div><div className="trade-point"><span>03</span><div><h3>Built on relationships</h3><p>Partnerships designed to grow over time.</p></div></div></div>
       </section>
 
