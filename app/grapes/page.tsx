@@ -58,11 +58,11 @@ export default function GrapesPage(){
    <div className="grapes-section-head"><div><span className="eyebrow">BROWSE THE DIRECTORY</span><h2>Grapes <em>A–Z.</em></h2></div><p>Explore grape varieties alphabetically, with origins and tasting profiles.</p></div>
    <div className="grape-az-grid">
     {[
-     {letters:"A–B",range:"A-B",names:"Albariño to Barbera and Bual",img:"https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=85",filter:""},
+     {letters:"A–B",range:"A-B",names:"Albariño to Barbera and Bual",img:"https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A110%2Ccw%3A430%2Cch%3A430%2Cq%3A80%2Cw%3A430/jNzkgELohPnYojmwjr2pQ5.jpg",filter:""},
      {letters:"C–D",range:"C-D",names:"Cabernet Sauvignon and Chardonnay to Dolcetto",img:"https://lagrappe.ch/cdn/shop/articles/Cabernet-sauvignon-copyright-Giorgio-Skory-carre-min_74738363-ef60-4648-9864-473a3a32c72f.jpg?v=1754924192",filter:"C"},
      {letters:"E–F",range:"E-F",names:"Edelzwicker to Fiano and Furmint",img:"https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=85",filter:""},
      {letters:"G–H",range:"G-H",names:"Gamay and Grüner Veltliner to Hárslevelű",img:"https://res.cloudinary.com/htt8g4cd/image/upload/w_1440%2Ch_960%2Cc_lfill%2Cg_center%2Cf_auto%2Cq_auto/wp/03_25_Pinot_Noir_INSET_GettyImages-541209730_1920x1280",filter:"G"},
-     {letters:"I–L",range:"I-L",names:"Inzolia to Loureiro",img:"https://lagrappe.ch/cdn/shop/articles/Cabernet-sauvignon-copyright-Giorgio-Skory-carre-min_74738363-ef60-4648-9864-473a3a32c72f.jpg?v=1754924192",filter:""},
+     {letters:"I–L",range:"I-L",names:"Inzolia to Loureiro",img:"https://www.pomiliacalamiavini.it/images/uve/inzolia.jpg",filter:""},
      {letters:"M–P",range:"M-P",names:"Malbec, Merlot, Montepulciano and Pinot Noir",img:"https://res.cloudinary.com/htt8g4cd/image/upload/w_1440%2Ch_960%2Cc_lfill%2Cg_center%2Cf_auto%2Cq_auto/wp/03_25_Pinot_Noir_INSET_GettyImages-541209730_1920x1280",filter:"M"},
      {letters:"Q–S",range:"Q-S",names:"Riesling, Sangiovese, Sauvignon Blanc and Syrah",img:"https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=85",filter:"S"},
      {letters:"T–Z",range:"T-Z",names:"Tempranillo to Zinfandel",img:"https://lagrappe.ch/cdn/shop/articles/Cabernet-sauvignon-copyright-Giorgio-Skory-carre-min_74738363-ef60-4648-9864-473a3a32c72f.jpg?v=1754924192",filter:"T"}
