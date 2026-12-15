@@ -560,7 +560,52 @@ export default function CataloguePage() {
  const cartLines=products.filter(p=>cart[p.name]).map(p=>({...p,qty:cart[p.name]}));
  const cartCount=cartLines.reduce((sum,p)=>sum+p.qty,0);
  const cartTotal=cartLines.reduce((sum,p)=>sum+p.trade*p.qty,0);
- const imageFor=(name:string)=>name.includes("River Retreat Sauvignon")?"https://cdbbjoczekwocxezgmsw.supabase.co/storage/v1/object/public/pure-crafted/wine%201.webp":name.includes("L'Esquirre")?"https://cdbbjoczekwocxezgmsw.supabase.co/storage/v1/object/public/pure-crafted/wine%202.jpeg":name.includes("Château La Croix")?"https://cdbbjoczekwocxezgmsw.supabase.co/storage/v1/object/public/pure-crafted/wine%203.jpeg":name.includes("Levorato Pinot Grigio")?"https://cdbbjoczekwocxezgmsw.supabase.co/storage/v1/object/public/pure-crafted/wine%204.avif":name.includes("Château Maynard")?"https://cdbbjoczekwocxezgmsw.supabase.co/storage/v1/object/public/pure-crafted/wine%205.jpeg":null;
+ const storageBase="https://cdbbjoczekwocxezgmsw.supabase.co/storage/v1/object/public/pure-crafted/";
+ const productImageFiles:Record<string,string>={
+  "Averbode":"Averbode.jpeg",
+  "Chimay Bleu":"Chimay Bleu .jpeg",
+  "Delirium Nocturnum":"Delirium Nocturnum .jpeg",
+  "Delirium Tremens":"Delirium Tremens .jpeg",
+  "Duvel":"Duvel Beer.jpeg",
+  "Floris Kriek":"Floris Kriek .jpeg",
+  "Floris Mango":"Floris Mango .jpeg",
+  "La Chouffe":"La Chouffe .jpeg",
+  "Rochefort 8":"Rochefort 8.jpeg",
+  "St Bernardus Abt 12":"St Bernardus Abt 12.jpeg",
+  "Château Maynard 2024":"Chateau Maynard 2024.jpeg",
+  "Château Lartigue":"Chateau Lartigue.jpeg",
+  "Château Amandine 2021":"Chateau Amandine 2021 .jpeg",
+  "Château Lestage Chevillon 2016":"Chateau Lestage Chevillon 2016 .jpeg",
+  "Sensation du Château Grand Bourdieu Rouge 2024":"Sensation du Chateau Grand Bourdieu Rouge 2024.jpeg",
+  "Château La Croix de Pez 2022":"Chateau La Croix de Pez 2022.jpeg",
+  "Esprit de Chevalier Rouge":"Esprit de Chevalier Rouge .jpeg",
+  "Roches Roses 2024":"Roches Roses 2024 .jpeg",
+  "L'Esquirre 2024":"wine 2.jpeg",
+  "Blanc d'Arguin 2024":"Blanc d'Arguin 2024 .jpeg",
+  "Sensation du Château Grand Bourdieu Blanc 2022":"Sensation du Chateau Grand Bourdieu Blanc 2022.jpeg",
+  "Esprit de Chevalier Blanc 2021":"Esprit de Chevalier Blanc 2022.jpeg",
+  "River Retreat Merlot 2023":"River Retreat Merlot 2023 .jpeg",
+  "River Retreat Pinot Noir 2022":"River Retreat Pinot Noir 2022 .jpeg",
+  "River Retreat Cabernet Sauvignon 2024":"River Retreat Cabernet Sauvignon 2024 .jpeg",
+  "River Retreat Shiraz 2023":"River Retreat Shiraz 2023 .jpeg",
+  "Sparrow & Barrow Pinot Noir 2023":"Sparrow & Barrow Pinot Noir 2023.jpeg",
+  "River Retreat Sauvignon Blanc 2024":"wine 1.webp",
+  "River Retreat Pinot Grigio 2024":"River Retreat Pinot Grigio 2024 .jpeg",
+  "River Retreat Chardonnay 2024":"River Retreat Chardonnay 2024 .jpeg",
+  "Sparrow & Barrow Sauvignon Blanc 2024":"Sparrow & Barrow Sauvignon Blanc 2024.jpeg",
+  "Sparrow & Barrow Pinot Gris 2024":"Sparrow & Barrow Pinot Gris 2024.jpeg",
+  "Ziegler Fieldstone Riesling 2023":"Ziegler Fieldstone Riesling 2023.jpeg",
+  "Ziegler Hack Barrow GSM 2022":"Ziegler Hack Barrow GSM 2022.jpeg",
+  "Ziegler The Brickyard Shiraz 2022":"Ziegler The Brickyard Shiraz 2022.jpeg",
+  "Levorato Pinot Grigio":"wine 4.avif",
+  "Levorato Pinot Grigio Blush":"Levorato Pinot Grigio Blush.jpeg",
+  "Levorato Merlot":"Levorato Merlot .jpeg",
+  "Levorato Primitivo":"Levorato Primitivo .jpeg",
+  "Levorato Montepulciano d'Abruzzo":"Levorato Montepulciano d'Abruzzo.jpeg",
+  "Levorato Valpolicella Ripasso Classico Superiore":"Levorato Valpolicella Ripasso Classico Superiore.jpeg",
+  "Levorato Amarone della Valpolicella Classico":"Levorato Amarone della Valpolicella Classico.jpeg"
+ };
+ const imageFor=(name:string)=>productImageFiles[name]?storageBase+encodeURIComponent(productImageFiles[name]):null;
  const filtered=useMemo(()=>products.filter(p=>(category==="All"||p.category===category)&&(`${p.name} ${p.origin} ${p.spec}`.toLowerCase().includes(query.toLowerCase()))),[category,query]);
  return <main className="catalogue-page">
   <div className="catalogue-topline"><Link href="/">PURE CRAFTED</Link><span>TRADE CATALOGUE · 2026 / 27</span><button className="catalogue-cart-trigger" onClick={()=>setCartOpen(true)}>YOUR ENQUIRY BAG ({cartCount})</button><Link href="/#contact">CONTACT</Link></div>
