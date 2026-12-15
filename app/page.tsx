@@ -52,7 +52,7 @@ export default function Home() {
     <main>
       <div className="announcement">A MORE CONSIDERED WAY TO DISCOVER THE EXCEPTIONAL <span>✦</span> RETAIL & TRADE ENQUIRIES WELCOME</div>
       <header className="site-header">
-        <a className="wordmark" href="#" aria-label="Pure Crafted home">
+        <a className="wordmark" href="/" aria-label="Pure Crafted home">
           <span className="wordmark-main">PURE CRAFTED</span>
           <span className="wordmark-sub">CURATED EXCELLENCE</span>
         </a>
@@ -130,7 +130,7 @@ export default function Home() {
         </form>
       </section>
 
-      <footer className="footer"><div className="footer-top"><a className="wordmark footer-wordmark" href="#"><span className="wordmark-main">PURE CRAFTED</span><span className="wordmark-sub">CURATED EXCELLENCE</span></a><p>Curated Excellence.<br/><em>Crafted for You.</em></p><a className="back-top" href="#">BACK TO TOP ↑</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} PURE CRAFTED SDN BHD</span><span>QUALITY · CHARACTER · CONSIDERATION</span><span>RETAIL & TRADE ENQUIRIES</span></div></footer>
+      <footer className="footer"><div className="footer-top"><a className="wordmark footer-wordmark" href="/"><span className="wordmark-main">PURE CRAFTED</span><span className="wordmark-sub">CURATED EXCELLENCE</span></a><p>Curated Excellence.<br/><em>Crafted for You.</em></p><a className="back-top" href="#">BACK TO TOP ↑</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} PURE CRAFTED SDN BHD</span><span>QUALITY · CHARACTER · CONSIDERATION</span><span>RETAIL & TRADE ENQUIRIES</span></div></footer>
     </main>
   );
 }
