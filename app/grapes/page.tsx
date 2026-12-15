@@ -26,6 +26,7 @@ const grapes:Grape[] = [
  {name:"Shiraz / Syrah",colour:"Red",origin:"France · Rhône Valley; Australia as Shiraz",profile:"The same grape known by two names, producing styles from peppery and savoury to rich and full-bodied.",notes:"Blackberry · plum · black pepper · smoked spice",pairings:"Steak, barbecue, lamb and bold, spiced dishes.",wines:"River Retreat Shiraz and Ziegler The Brickyard Shiraz.",featured:true},
  {name:"Tempranillo",colour:"Red",origin:"Spain · Rioja and Ribera del Duero",profile:"A versatile Spanish red grape with balanced acidity and flavours that range from fresh cherry to savoury oak-aged complexity.",notes:"Cherry · plum · leather · tobacco",pairings:"Roast lamb, tapas, grilled meats and Manchego.",wines:"Explore with our team."}
 ];
+const slugify = (name:string) => name.toLowerCase().replace(/\//g,"-").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const alphabet="ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 const featuredNames=["Cabernet Sauvignon","Chardonnay","Pinot Noir","Sauvignon Blanc","Shiraz / Syrah","Merlot"];
 export default function GrapesPage(){
@@ -49,7 +50,7 @@ export default function GrapesPage(){
      {name:"Pinot Noir",desc:"A delicate red variety celebrated for perfume, freshness and silky texture.",img:"https://res.cloudinary.com/htt8g4cd/image/upload/w_1440%2Ch_960%2Cc_lfill%2Cg_center%2Cf_auto%2Cq_auto/wp/03_25_Pinot_Noir_INSET_GettyImages-541209730_1920x1280"},
      {name:"Sauvignon Blanc",desc:"A lively white grape with bright acidity and citrus or tropical notes.",img:"https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=85"},
      {name:"Merlot",desc:"A rounded, approachable red grape with supple texture and generous fruit.",img:"https://lagrappe.ch/cdn/shop/articles/Cabernet-sauvignon-copyright-Giorgio-Skory-carre-min_74738363-ef60-4648-9864-473a3a32c72f.jpg?v=1754924192"}
-    ].map(g=><article className="featured-grape-card" key={g.name}><img src={g.img} alt={g.name+" grapes on the vine"}/><div><h3>{g.name}</h3><p>{g.desc}</p><button onClick={()=>{window.location.href="/grapes/"+g.name.toLowerCase().replace(/\\//g,"-").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}}>EXPLORE GRAPE ↗</button></div></article>)}
+    ].map(g=><article className="featured-grape-card" key={g.name}><img src={g.img} alt={g.name+" grapes on the vine"}/><div><h3>{g.name}</h3><p>{g.desc}</p><button onClick={()=>{window.location.href="/grapes/"+slugify(g.name);}}>EXPLORE GRAPE ↗</button></div></article>)}
    </div>
   </section>
   <section className="grape-az-visual">
@@ -69,7 +70,7 @@ export default function GrapesPage(){
   </section>
   <section className="grapes-directory" id="grape-directory"><div className="grapes-section-head"><div><span className="eyebrow">THE ENCYCLOPAEDIA</span><h2>Grapes <em>A–Z.</em></h2><p>{filtered.length} varieties in this guide</p></div><div className="grapes-tools"><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search grape, region or flavour..." aria-label="Search grape varieties"/><div>{["All","Red","White","Rosé"].map(c=><button key={c} className={colour===c?"selected":""} onClick={()=>setColour(c)}>{c}</button>)}</div></div></div>
    <div className="grapes-alphabet">{alphabet.map(letter=><a key={letter} className={groups.some(g=>g.letter===letter)?"available":""} href={groups.some(g=>g.letter===letter)?"#grape-"+letter:undefined}>{letter}</a>)}</div>
-   <div className="grapes-list">{groups.map(group=><section className="grape-letter-group" id={"grape-"+group.letter} key={group.letter}><h3>{group.letter}</h3><div>{group.items.map(g=><article className={"grape-entry "+(active===g.name?"expanded":"")} key={g.name}><Link className="grape-entry-head" href={"/grapes/"+g.name.toLowerCase().replace(/\\//g,"-").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}><span className={"grape-dot "+g.colour.toLowerCase()}/><span className="grape-entry-name">{g.name}</span><span className="grape-entry-origin">{g.origin}</span><span className="grape-entry-toggle">↗</span></Link></article>)}</div></section>)}</div>
+   <div className="grapes-list">{groups.map(group=><section className="grape-letter-group" id={"grape-"+group.letter} key={group.letter}><h3>{group.letter}</h3><div>{group.items.map(g=><article className={"grape-entry "+(active===g.name?"expanded":"")} key={g.name}><Link className="grape-entry-head" href={"/grapes/"+slugify(g.name)}}><span className={"grape-dot "+g.colour.toLowerCase()}/><span className="grape-entry-name">{g.name}</span><span className="grape-entry-origin">{g.origin}</span><span className="grape-entry-toggle">↗</span></Link></article>)}</div></section>)}</div>
    {filtered.length===0&&<p className="grapes-empty">No varieties found. Try another grape, region or flavour.</p>}
   </section>
   <section className="grapes-cta"><span className="eyebrow">FIND YOUR NEXT FAVOURITE</span><h2>Curiosity makes<br/><em>every glass better.</em></h2><p>Explore wines in our current collection or speak with our team for a recommendation.</p><Link href="/catalogue">EXPLORE THE CATALOGUE ↗</Link></section>
