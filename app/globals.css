@@ -429,3 +429,74 @@ body{font-family:var(--type-sans);-webkit-font-smoothing:antialiased;text-render
  .contact-direct a{font-size:20px}
  .contact-submit{width:100%;justify-content:center;gap:12px}
 }
+
+
+/* Pure Crafted grape-variety guide */
+.grapes-page{background:#f1ece3;color:#241a12;min-height:100vh}
+.grapes-nav{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#f7f2ea;border-bottom:1px solid #e1d6c6}
+.grapes-wordmark{font:21px 'Playfair Display',serif;letter-spacing:3px;display:flex;flex-direction:column;gap:4px}
+.grapes-wordmark small{font:7px 'DM Sans',sans-serif;letter-spacing:2.5px;color:#94764c}
+.grapes-nav nav{display:flex;gap:30px}
+.grapes-nav nav a{font-size:8px;letter-spacing:1.5px;color:#685745}
+.grapes-nav nav a.current,.grapes-nav nav a:hover{color:#a17b42;border-bottom:1px solid #c6a36a;padding-bottom:7px}
+.grapes-hero{min-height:570px;position:relative;display:flex;align-items:center;color:#f7f0e5;background:#21170f url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1900&q=85') center 53%/cover}
+.grapes-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,13,8,.92),rgba(26,17,11,.68) 55%,rgba(20,13,8,.18))}
+.grapes-hero-copy{position:relative;z-index:1;padding:95px 11%;max-width:900px}
+.grapes-hero h1{font:clamp(48px,6vw,78px)/1.08 'Playfair Display',serif;letter-spacing:-2px;margin:25px 0}
+.grapes-hero h1 em,.grapes-intro h2 em,.grapes-section-head h2 em,.grapes-cta h2 em{color:#c9a66d;font-weight:400}
+.grapes-hero-copy>p{font-size:12px;line-height:2.1;color:#d8cbbb;max-width:490px}
+.grapes-hero-copy>a,.grapes-cta>a{display:inline-block;margin-top:25px;padding-bottom:9px;border-bottom:1px solid #c6a36a;color:#dfc18d;font-size:8px;letter-spacing:1.7px}
+.grapes-hero-caption{position:absolute;right:7%;bottom:25px;font-size:7px;letter-spacing:1.7px;color:#d4c2aa}
+.grapes-intro{text-align:center;padding:90px 7%;background:#e8dfd2}
+.grapes-intro h2,.grapes-cta h2{font:clamp(38px,4.4vw,58px)/1.12 'Playfair Display',serif;margin:18px 0}
+.grapes-intro h2 em{color:#99764a}
+.grapes-intro>p{max-width:560px;margin:0 auto;color:#786b5c;font-size:11px;line-height:2.1}
+.grapes-featured,.grapes-directory{padding:95px 9%}
+.grapes-featured{background:#f4f0e8}
+.grapes-section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:35px}
+.grapes-section-head h2{font:clamp(37px,4vw,53px)/1.1 'Playfair Display',serif;margin:13px 0 0}
+.grapes-section-head>p,.grapes-section-head>div>p{font-size:10px;color:#887967;line-height:1.8}
+.grapes-feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grape-feature{display:flex;align-items:center;text-align:left;gap:18px;background:#eee6da;border:1px solid #e0d4c3;padding:23px 18px;min-height:150px;color:#2b2017;cursor:pointer;transition:transform .2s,border .2s}
+.grape-feature:hover{transform:translateY(-3px);border-color:#b99a6a}
+.grape-orb{width:48px;height:48px;flex:0 0 48px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#b8a0a0,#56333a 65%,#26191d)}
+.grape-orb.white{background:radial-gradient(circle at 35% 30%,#e9e1ad,#a6a05b 65%,#68613a)}
+.grape-orb.rosé{background:radial-gradient(circle at 35% 30%,#f1c6b5,#b76f65 65%,#74423c)}
+.grape-orb i{width:15px;height:15px;border-radius:50%;background:rgba(255,255,255,.28);filter:blur(2px)}
+.grape-feature-copy{display:flex;flex-direction:column;gap:7px}
+.grape-feature-copy small{font-size:6px;letter-spacing:1.2px;color:#9a7950}
+.grape-feature-copy strong{font:21px 'Playfair Display',serif;font-weight:400}
+.grape-feature-copy em{font:italic 10px 'Playfair Display',serif;color:#7b6b59}
+.grape-feature-copy b{font-size:7px;letter-spacing:1.2px;color:#8a693e;margin-top:4px}
+.grapes-directory{background:#e8dfd2}
+.grapes-tools{width:min(410px,50%)}
+.grapes-tools input{width:100%;padding:13px 3px;border:0;border-bottom:1px solid #b9a88f;background:transparent;outline:none;font:11px 'DM Sans',sans-serif}
+.grapes-tools>div{display:flex;gap:7px;margin-top:13px}
+.grapes-tools button{padding:8px 13px;border:1px solid #c9b99f;background:transparent;color:#6b5944;font-size:8px;letter-spacing:1px}
+.grapes-tools button.selected,.grapes-tools button:hover{background:#2d2118;color:#f2e9dc;border-color:#2d2118}
+.grapes-alphabet{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap;padding:17px 0;border-top:1px solid #cdbfa9;border-bottom:1px solid #cdbfa9;margin-bottom:30px}
+.grapes-alphabet a{font-size:9px;color:#b8aa96;padding:4px}
+.grapes-alphabet a.available{color:#745b39;font-weight:700}
+.grapes-alphabet a.available:hover{color:#bd9254}
+.grape-letter-group{display:grid;grid-template-columns:65px 1fr;gap:20px;padding:23px 0;border-bottom:1px solid #d2c5b2;scroll-margin-top:25px}
+.grape-letter-group>h3{font:34px 'Playfair Display',serif;color:#a17c4c;margin:0}
+.grape-entry{border-bottom:1px solid #d9cdbd}
+.grape-entry-head{width:100%;display:grid;grid-template-columns:12px minmax(150px,1fr) minmax(150px,1fr) 22px;align-items:center;gap:13px;padding:15px 0;text-align:left;background:transparent;border:0;color:#2b2118}
+.grape-dot{width:8px;height:8px;border-radius:50%;background:#70414a}
+.grape-dot.white{background:#b3a15b}.grape-dot.rosé{background:#c27c70}
+.grape-entry-name{font:19px 'Playfair Display',serif}
+.grape-entry-origin{font-size:9px;color:#8a7b69}
+.grape-entry-toggle{font-size:19px;color:#98754a;text-align:right}
+.grape-detail{padding:0 35px 22px 25px}
+.grape-detail>p{font-size:11px;line-height:1.9;color:#5e5143;max-width:760px;margin:0 0 16px}
+.grape-detail>div{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grape-detail>div span{font-size:9px;line-height:1.8;color:#746553}
+.grape-detail b{display:block;font-size:7px;letter-spacing:1.3px;color:#98774d;margin-bottom:5px}
+.grapes-empty{text-align:center;padding:45px 0;color:#7b6d5d;font-size:12px}
+.grapes-cta{text-align:center;padding:90px 7%;background:#2a1c13;color:#f5eee4}
+.grapes-cta h2{font-size:clamp(40px,5vw,62px)}
+.grapes-cta>p{font-size:11px;color:#c8b9a7;line-height:2}
+.grapes-footer{background:#120d09;color:#d9c9b5;padding:28px 7%;display:flex;align-items:center;justify-content:space-between;font-size:7px;letter-spacing:1.4px}
+.grapes-footer>a:first-child{font:19px 'Playfair Display',serif;letter-spacing:2px}
+@media(max-width:850px){.grapes-feature-grid{grid-template-columns:repeat(2,1fr)}.grapes-featured,.grapes-directory{padding:75px 6%}}
+@media(max-width:600px){.grapes-nav{height:auto;min-height:75px;padding:15px 6%;align-items:flex-start;gap:15px;flex-direction:column}.grapes-nav nav{gap:17px;flex-wrap:wrap}.grapes-nav nav a{font-size:7px}.grapes-hero{min-height:510px}.grapes-hero-copy{padding:75px 7%}.grapes-hero h1{font-size:48px}.grapes-intro{padding:65px 7%}.grapes-featured,.grapes-directory{padding:65px 7%}.grapes-section-head{display:block}.grapes-section-head>p{margin-top:13px}.grapes-feature-grid{grid-template-columns:1fr}.grape-feature{min-height:125px}.grapes-tools{width:100%;margin-top:22px}.grapes-alphabet{justify-content:flex-start;gap:10px}.grape-letter-group{grid-template-columns:35px 1fr;gap:9px}.grape-letter-group>h3{font-size:28px}.grape-entry-head{grid-template-columns:10px 1fr 20px;gap:9px}.grape-entry-origin{grid-column:2;grid-row:2;font-size:8px}.grape-entry-toggle{grid-column:3;grid-row:1/3}.grape-entry-name{font-size:17px}.grape-detail{padding:0 5px 18px 18px}.grape-detail>div{grid-template-columns:1fr;gap:12px}.grapes-footer{gap:15px;flex-wrap:wrap}.grapes-footer span{display:none}}
