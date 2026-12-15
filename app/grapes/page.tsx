@@ -33,7 +33,8 @@ export default function GrapesPage(){
  const [query,setQuery]=useState("");
  const [colour,setColour]=useState("All");
  const [active,setActive]=useState<string|null>(null);
- const filtered=useMemo(()=>grapes.filter(g=>(colour==="All"||g.colour===colour)&&[g.name,g.origin,g.profile,g.notes].join(" ").toLowerCase().includes(query.toLowerCase())),[query,colour]);
+ const [letterRange,setLetterRange]=useState<string|null>(null);
+ const filtered=useMemo(()=>grapes.filter(g=>(colour==="All"||g.colour===colour)&&(!letterRange||g.name[0].toUpperCase()>=letterRange[0]&&g.name[0].toUpperCase()<=letterRange[2])&&[g.name,g.origin,g.profile,g.notes].join(" ").toLowerCase().includes(query.toLowerCase())),[query,colour,letterRange]);
  const featured=featuredNames.map(n=>grapes.find(g=>g.name===n)).filter(Boolean) as Grape[];
  const groups=alphabet.map(letter=>({letter,items:filtered.filter(g=>g.name.toUpperCase().startsWith(letter))})).filter(group=>group.items.length);
  return <main className="grapes-page">
@@ -57,18 +58,18 @@ export default function GrapesPage(){
    <div className="grapes-section-head"><div><span className="eyebrow">BROWSE THE DIRECTORY</span><h2>Grapes <em>A–Z.</em></h2></div><p>Explore grape varieties alphabetically, with origins and tasting profiles.</p></div>
    <div className="grape-az-grid">
     {[
-     {letters:"A–B",names:"Albariño to Barbera and Bual",img:"https://www.woodchestervalleyvineyard.co.uk/image/catalog/Harvest/Chardonnay%201%20-%20sq.JPG",filter:""},
-     {letters:"C–D",names:"Cabernet Sauvignon and Chardonnay to Dolcetto",img:"https://lagrappe.ch/cdn/shop/articles/Cabernet-sauvignon-copyright-Giorgio-Skory-carre-min_74738363-ef60-4648-9864-473a3a32c72f.jpg?v=1754924192",filter:"C"},
-     {letters:"E–F",names:"Edelzwicker to Fiano and Furmint",img:"https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=85",filter:""},
-     {letters:"G–H",names:"Gamay and Grüner Veltliner to Hárslevelű",img:"https://res.cloudinary.com/htt8g4cd/image/upload/w_1440%2Ch_960%2Cc_lfill%2Cg_center%2Cf_auto%2Cq_auto/wp/03_25_Pinot_Noir_INSET_GettyImages-541209730_1920x1280",filter:"G"},
-     {letters:"I–L",names:"Inzolia to Loureiro",img:"https://www.woodchestervalleyvineyard.co.uk/image/catalog/Harvest/Chardonnay%201%20-%20sq.JPG",filter:""},
-     {letters:"M–P",names:"Malbec, Merlot, Montepulciano and Pinot Noir",img:"https://res.cloudinary.com/htt8g4cd/image/upload/w_1440%2Ch_960%2Cc_lfill%2Cg_center%2Cf_auto%2Cq_auto/wp/03_25_Pinot_Noir_INSET_GettyImages-541209730_1920x1280",filter:"M"},
-     {letters:"Q–S",names:"Riesling, Sangiovese, Sauvignon Blanc and Syrah",img:"https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=85",filter:"S"},
-     {letters:"T–Z",names:"Tempranillo to Zinfandel",img:"https://lagrappe.ch/cdn/shop/articles/Cabernet-sauvignon-copyright-Giorgio-Skory-carre-min_74738363-ef60-4648-9864-473a3a32c72f.jpg?v=1754924192",filter:"T"}
-    ].map(g=><button className="grape-az-card" key={g.letters} onClick={()=>{setQuery(g.filter);setColour("All");document.getElementById("grape-directory")?.scrollIntoView({behavior:"smooth"});}}><img src={g.img} alt={"Wine grape varieties "+g.letters}/><h3>{g.letters}</h3><p>{g.names}</p></button>)}
+     {letters:"A–B",range:"A-B",names:"Albariño to Barbera and Bual",img:"https://www.woodchestervalleyvineyard.co.uk/image/catalog/Harvest/Chardonnay%201%20-%20sq.JPG",filter:""},
+     {letters:"C–D",range:"C-D",names:"Cabernet Sauvignon and Chardonnay to Dolcetto",img:"https://lagrappe.ch/cdn/shop/articles/Cabernet-sauvignon-copyright-Giorgio-Skory-carre-min_74738363-ef60-4648-9864-473a3a32c72f.jpg?v=1754924192",filter:"C"},
+     {letters:"E–F",range:"E-F",names:"Edelzwicker to Fiano and Furmint",img:"https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=85",filter:""},
+     {letters:"G–H",range:"G-H",names:"Gamay and Grüner Veltliner to Hárslevelű",img:"https://res.cloudinary.com/htt8g4cd/image/upload/w_1440%2Ch_960%2Cc_lfill%2Cg_center%2Cf_auto%2Cq_auto/wp/03_25_Pinot_Noir_INSET_GettyImages-541209730_1920x1280",filter:"G"},
+     {letters:"I–L",range:"I-L",names:"Inzolia to Loureiro",img:"https://www.woodchestervalleyvineyard.co.uk/image/catalog/Harvest/Chardonnay%201%20-%20sq.JPG",filter:""},
+     {letters:"M–P",range:"M-P",names:"Malbec, Merlot, Montepulciano and Pinot Noir",img:"https://res.cloudinary.com/htt8g4cd/image/upload/w_1440%2Ch_960%2Cc_lfill%2Cg_center%2Cf_auto%2Cq_auto/wp/03_25_Pinot_Noir_INSET_GettyImages-541209730_1920x1280",filter:"M"},
+     {letters:"Q–S",range:"Q-S",names:"Riesling, Sangiovese, Sauvignon Blanc and Syrah",img:"https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=85",filter:"S"},
+     {letters:"T–Z",range:"T-Z",names:"Tempranillo to Zinfandel",img:"https://lagrappe.ch/cdn/shop/articles/Cabernet-sauvignon-copyright-Giorgio-Skory-carre-min_74738363-ef60-4648-9864-473a3a32c72f.jpg?v=1754924192",filter:"T"}
+    ].map(g=><button className="grape-az-card" key={g.letters} onClick={()=>{setQuery("");setLetterRange(g.range);setColour("All");document.getElementById("grape-directory")?.scrollIntoView({behavior:"smooth"});}}><img src={g.img} alt={"Wine grape varieties "+g.letters}/><h3>{g.letters}</h3><p>{g.names}</p></button>)}
    </div>
   </section>
-  <section className="grapes-directory" id="grape-directory"><div className="grapes-section-head"><div><span className="eyebrow">THE ENCYCLOPAEDIA</span><h2>Grapes <em>A–Z.</em></h2><p>{filtered.length} varieties in this guide</p></div><div className="grapes-tools"><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search grape, region or flavour..." aria-label="Search grape varieties"/><div>{["All","Red","White","Rosé"].map(c=><button key={c} className={colour===c?"selected":""} onClick={()=>setColour(c)}>{c}</button>)}</div></div></div>
+  <section className="grapes-directory" id="grape-directory"><div className="grapes-section-head"><div><span className="eyebrow">THE ENCYCLOPAEDIA</span><h2>Grapes <em>A–Z.</em></h2><p>{filtered.length} varieties in this guide</p></div><div className="grapes-tools"><input value={query} onChange={e=>{setQuery(e.target.value);setLetterRange(null);}} placeholder="Search grape, region or flavour..." aria-label="Search grape varieties"/><div>{["All","Red","White","Rosé"].map(c=><button key={c} className={colour===c?"selected":""} onClick={()=>setColour(c)}>{c}</button>)}</div></div></div>
    <div className="grapes-alphabet">{alphabet.map(letter=><a key={letter} className={groups.some(g=>g.letter===letter)?"available":""} href={groups.some(g=>g.letter===letter)?"#grape-"+letter:undefined}>{letter}</a>)}</div>
    <div className="grapes-list">{groups.map(group=><section className="grape-letter-group" id={"grape-"+group.letter} key={group.letter}><h3>{group.letter}</h3><div>{group.items.map(g=><article className={"grape-entry "+(active===g.name?"expanded":"")} key={g.name}><Link className="grape-entry-head" href={"/grapes/"+slugify(g.name)}}><span className={"grape-dot "+g.colour.toLowerCase()}/><span className="grape-entry-name">{g.name}</span><span className="grape-entry-origin">{g.origin}</span><span className="grape-entry-toggle">↗</span></Link></article>)}</div></section>)}</div>
    {filtered.length===0&&<p className="grapes-empty">No varieties found. Try another grape, region or flavour.</p>}
