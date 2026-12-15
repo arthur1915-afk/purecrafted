@@ -500,3 +500,15 @@ body{font-family:var(--type-sans);-webkit-font-smoothing:antialiased;text-render
 .grapes-footer>a:first-child{font:19px 'Playfair Display',serif;letter-spacing:2px}
 @media(max-width:850px){.grapes-feature-grid{grid-template-columns:repeat(2,1fr)}.grapes-featured,.grapes-directory{padding:75px 6%}}
 @media(max-width:600px){.grapes-nav{height:auto;min-height:75px;padding:15px 6%;align-items:flex-start;gap:15px;flex-direction:column}.grapes-nav nav{gap:17px;flex-wrap:wrap}.grapes-nav nav a{font-size:7px}.grapes-hero{min-height:510px}.grapes-hero-copy{padding:75px 7%}.grapes-hero h1{font-size:48px}.grapes-intro{padding:65px 7%}.grapes-featured,.grapes-directory{padding:65px 7%}.grapes-section-head{display:block}.grapes-section-head>p{margin-top:13px}.grapes-feature-grid{grid-template-columns:1fr}.grape-feature{min-height:125px}.grapes-tools{width:100%;margin-top:22px}.grapes-alphabet{justify-content:flex-start;gap:10px}.grape-letter-group{grid-template-columns:35px 1fr;gap:9px}.grape-letter-group>h3{font-size:28px}.grape-entry-head{grid-template-columns:10px 1fr 20px;gap:9px}.grape-entry-origin{grid-column:2;grid-row:2;font-size:8px}.grape-entry-toggle{grid-column:3;grid-row:1/3}.grape-entry-name{font-size:17px}.grape-detail{padding:0 5px 18px 18px}.grape-detail>div{grid-template-columns:1fr;gap:12px}.grapes-footer{gap:15px;flex-wrap:wrap}.grapes-footer span{display:none}}
+
+/* Real grape photography for the grape guide */
+.grape-photo-showcase{padding:68px 9% 78px;background:#21170f;color:#f5eee4}
+.grape-photo-showcase article{height:310px;position:relative;overflow:hidden;background:#35271d}
+.grape-photo-showcase article+article{margin-top:16px}
+.grape-photo-showcase img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82)}
+.grape-photo-showcase article:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,13,8,.8),rgba(20,13,8,.12) 78%)}
+.grape-photo-showcase article>div{position:absolute;z-index:1;left:7%;top:50%;transform:translateY(-50%)}
+.grape-photo-showcase article span{font-size:8px;letter-spacing:2px;color:#d2b27d}
+.grape-photo-showcase article h3{font:clamp(29px,4vw,45px)/1.12 'Playfair Display',serif;font-weight:400;margin:14px 0}
+.grape-photo-note{font-size:8px;line-height:1.7;color:#ad9c88;margin:15px 0 0}
+@media(max-width:600px){.grape-photo-showcase{padding:48px 7%}.grape-photo-showcase article{height:230px}.grape-photo-showcase article>div{left:7%}}
