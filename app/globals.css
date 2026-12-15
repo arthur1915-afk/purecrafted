@@ -405,3 +405,27 @@ body{font-family:var(--type-sans);-webkit-font-smoothing:antialiased;text-render
  .trade-point h3{font-size:20px}
  .footer-top>p{font-size:21px}
 }
+
+
+/* Contact and enquiry form */
+.contact-section{align-items:start}
+.contact-direct{display:flex;flex-direction:column;gap:8px;margin-top:28px}
+.contact-direct a{font:22px 'Playfair Display',serif;color:#8c693e;width:max-content;border-bottom:1px solid #c5ae8c;padding-bottom:7px}
+.contact-form{padding:0;background:#f4eee5;border:1px solid #d9cbb8;padding:30px}
+.contact-fields{display:grid;grid-template-columns:1fr 1fr;gap:19px 17px}
+.contact-fields label{display:flex;flex-direction:column;gap:9px;font-size:8px;letter-spacing:1.5px;color:#75634d}
+.contact-fields input,.contact-fields select,.contact-fields textarea{width:100%;border:0;border-bottom:1px solid #c9b89f;background:transparent;padding:12px 2px;color:#2a1b12;font:12px 'DM Sans',sans-serif;outline:none;border-radius:0}
+.contact-fields input:focus,.contact-fields select:focus,.contact-fields textarea:focus{border-bottom-color:#9c7545}
+.contact-fields input::placeholder,.contact-fields textarea::placeholder{color:#a69a8b}
+.contact-fields select{appearance:none}
+.contact-fields .contact-message{grid-column:1/-1}
+.contact-fields textarea{resize:vertical;min-height:95px}
+.contact-submit{margin-top:22px;border:0;cursor:pointer}
+.contact-form .form-note{font-size:9px;line-height:1.8;color:#817565;margin:13px 0 0}
+@media(max-width:650px){
+ .contact-form{padding:22px 18px}
+ .contact-fields{grid-template-columns:1fr;gap:17px}
+ .contact-fields .contact-message{grid-column:auto}
+ .contact-direct a{font-size:20px}
+ .contact-submit{width:100%;justify-content:center;gap:12px}
+}
