@@ -18,8 +18,6 @@ const featured = [
 export default function Home() {
   const [cart, setCart] = useState<string[]>([]);
   const [cartOpen, setCartOpen] = useState(false);
-  const [email, setEmail] = useState("");
-  const [sent, setSent] = useState(false);
   const cartCount = cart.length;
   const cartItems = useMemo(() => cart.reduce<Record<string, number>>((acc, item) => {
     acc[item] = (acc[item] || 0) + 1;
