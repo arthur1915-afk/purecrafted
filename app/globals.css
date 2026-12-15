@@ -266,3 +266,30 @@ body{background:#f1eadf;color:#21170f}
 .cart-enquire{display:block;text-align:center;background:#2b1b11;color:#f3e9dc;padding:17px;font-size:9px;letter-spacing:1.5px}
 .cart-note{font-size:9px;color:#867866;line-height:1.7;margin-top:15px}
 @media(max-width:600px){.catalogue-topline{gap:10px}.catalogue-cart-trigger{padding:8px;font-size:7px}.catalogue-product-image{height:170px}.catalogue-cart-drawer{padding:22px}}
+
+/* Homepage refinement — editorial luxury storefront */
+.home-proof{background:#21170f;color:#eee3d2;display:flex;align-items:center;justify-content:center;gap:clamp(28px,7vw,100px);padding:27px 6%;border-top:1px solid rgba(198,163,106,.28);border-bottom:1px solid rgba(198,163,106,.28)}
+.home-proof>div{display:flex;flex-direction:column;gap:5px;text-align:center}
+.home-proof strong{font:24px 'Playfair Display',serif;color:#d2b27d;letter-spacing:.4px}
+.home-proof span{font-size:7px;letter-spacing:1.8px;color:#c6b59e}
+.home-proof i{font-style:normal;color:#a98755;font-size:13px}
+.collection-card{transition:transform .3s ease}
+.collection-card:hover{transform:translateY(-4px)}
+.collection-image{background:#261b13}
+.collection-image img{filter:saturate(.82)}
+.collection-card h3{color:#2b1d13}
+.image-arrow{transition:background .2s,transform .2s}
+.image-arrow:hover{background:#c6a36a;transform:translateY(-3px)}
+.featured-card .outline-button{display:inline-flex;align-items:center;gap:18px;text-decoration:none;cursor:pointer}
+.hero-buttons .button{transition:transform .2s,background .2s}
+.hero-buttons .button:hover{transform:translateY(-2px)}
+.site-header{position:sticky;top:0;box-shadow:0 5px 24px rgba(32,22,13,.045)}
+@media(max-width:650px){
+ .home-proof{gap:13px;padding:20px 4%;justify-content:space-around}
+ .home-proof strong{font-size:17px}
+ .home-proof span{font-size:6px;letter-spacing:.8px}
+ .home-proof i{font-size:10px}
+ .site-header{position:sticky;top:0}
+ .header-actions{gap:8px}
+ .bag-button{padding:6px 0}
+}
