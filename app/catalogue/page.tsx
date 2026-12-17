@@ -598,7 +598,7 @@ export default function CataloguePage() {
   "River Retreat Chardonnay 2024":"River Retreat Chardonnay 2024 .jpeg",
   "Sparrow & Barrow Sauvignon Blanc 2024":"Sparrow & Barrow Sauvignon Blanc 2024.jpeg",
   "Sparrow & Barrow Pinot Gris 2024":"Sparrow & Barrow Pinot Gris 2024.jpeg",
-  "Ziegler Fieldstone Riesling 2023":"Ziegler Fieldstone Riesling 2023.jpeg",
+  "Ziegler Fieldstone Riesling 2023":"https://camperdowncellars.com.au/cdn/shop/files/Ziegler-Fieldstone-Riesling_2000x.png?v=1748211103",
   "Ziegler Hack Barrow GSM 2022":"Ziegler Hack Barrow GSM 2022.jpeg",
   "Ziegler The Brickyard Shiraz 2022":"Ziegler The Brickyard Shiraz 2022.jpeg",
   "Levorato Pinot Grigio":"wine 4.avif",
