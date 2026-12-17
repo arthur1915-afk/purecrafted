@@ -47,7 +47,7 @@ export default function GrapesPage(){
    <div className="featured-grape-scroller">
     {[
      {name:"Cabernet Sauvignon",desc:"One of the world's most recognised red wine grapes, known for structure and dark-fruit character.",img:"https://lagrappe.ch/cdn/shop/articles/Cabernet-sauvignon-copyright-Giorgio-Skory-carre-min_74738363-ef60-4648-9864-473a3a32c72f.jpg?v=1754924192"},
-     {name:"Chardonnay",desc:"A versatile white grape, from crisp and mineral to rich and rounded.",img:"https://www.woodchestervalleyvineyard.co.uk/image/catalog/Harvest/Chardonnay%201%20-%20sq.JPG"},
+     {name:"Chardonnay",desc:"A versatile white grape, from crisp and mineral to rich and rounded.",img:"https://rutiniwines.com/wp-content/uploads/2024/07/Chardonnay.jpg"},
      {name:"Pinot Noir",desc:"A delicate red variety celebrated for perfume, freshness and silky texture.",img:"https://res.cloudinary.com/htt8g4cd/image/upload/w_1440%2Ch_960%2Cc_lfill%2Cg_center%2Cf_auto%2Cq_auto/wp/03_25_Pinot_Noir_INSET_GettyImages-541209730_1920x1280"},
      {name:"Sauvignon Blanc",desc:"A lively white grape with bright acidity and citrus or tropical notes.",img:"https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=85"},
      {name:"Merlot",desc:"A rounded, approachable red grape with supple texture and generous fruit.",img:"https://lagrappe.ch/cdn/shop/articles/Cabernet-sauvignon-copyright-Giorgio-Skory-carre-min_74738363-ef60-4648-9864-473a3a32c72f.jpg?v=1754924192"}
