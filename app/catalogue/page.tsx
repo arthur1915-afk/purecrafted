@@ -606,7 +606,7 @@ export default function CataloguePage() {
   "Levorato Merlot":"Levorato Merlot .jpeg",
   "Levorato Primitivo":"Levorato Primitivo .jpeg",
   "Levorato Montepulciano d'Abruzzo":"Levorato Montepulciano d'Abruzzo.jpeg",
-  "Levorato Valpolicella Ripasso Classico Superiore":"Levorato Valpolicella Ripasso Classico Superiore.jpeg",
+  "Levorato Valpolicella Ripasso Classico Superiore":"https://openbottle.com.hk/cdn/shop/products/LevoratoValpolicellaRipassoDOCClassico2016.jpg?v=1669688417",
   "Levorato Amarone della Valpolicella Classico":"https://www.cantinalevorato.it/wp-content/uploads/2025/06/Amarone-valpolicella-oro-717x1024.png"
  };
  const imageFor=(name:string)=>{const file=productImageFiles[name];return file?(file.startsWith("https://")?file+(file.includes("?")?"&":"?")+"pcv=20261217":storageBase+encodeURIComponent(file)):null;};
