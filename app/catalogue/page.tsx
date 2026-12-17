@@ -590,7 +590,7 @@ export default function CataloguePage() {
   "Esprit de Chevalier Blanc 2021":"Esprit de Chevalier Blanc 2022.jpeg",
   "River Retreat Merlot 2023":"River Retreat Merlot 2023 .jpeg",
   "River Retreat Pinot Noir 2022":"River Retreat Pinot Noir 2022 .jpeg",
-  "River Retreat Cabernet Sauvignon 2024":"River Retreat Cabernet Sauvignon 2024 .jpeg",
+  "River Retreat Cabernet Sauvignon 2024":"https://www.sanzglobal.co.nz/s/TERRCS_NEW.png",
   "River Retreat Shiraz 2023":"River Retreat Shiraz 2023 .jpeg",
   "Sparrow & Barrow Pinot Noir 2023":"Sparrow & Barrow Pinot Noir 2023.jpeg",
   "River Retreat Sauvignon Blanc 2024":"wine 1.webp",
