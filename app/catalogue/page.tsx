@@ -609,7 +609,7 @@ export default function CataloguePage() {
   "Levorato Valpolicella Ripasso Classico Superiore":"Levorato Valpolicella Ripasso Classico Superiore.jpeg",
   "Levorato Amarone della Valpolicella Classico":"Levorato Amarone della Valpolicella Classico.jpeg"
  };
- const imageFor=(name:string)=>productImageFiles[name]?storageBase+encodeURIComponent(productImageFiles[name]):null;
+ const imageFor=(name:string)=>{const file=productImageFiles[name];return file?(file.startsWith("https://")?file:storageBase+encodeURIComponent(file)):null;};
  const filtered=useMemo(()=>products.filter(p=>(category==="All"||p.category===category)&&(`${p.name} ${p.origin} ${p.spec}`.toLowerCase().includes(query.toLowerCase()))),[category,query]);
  return <main className="catalogue-page">
   <div className="catalogue-topline"><Link href="/">PURE CRAFTED</Link><Link href="/grapes">GRAPE GUIDE</Link><span>TRADE CATALOGUE · 2026 / 27</span><button className="catalogue-cart-trigger" onClick={()=>setCartOpen(true)}>YOUR ENQUIRY BAG ({cartCount})</button><Link href="/#contact">CONTACT</Link></div>
