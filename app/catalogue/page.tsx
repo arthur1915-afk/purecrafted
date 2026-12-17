@@ -573,7 +573,7 @@ export default function CataloguePage() {
   "Duvel":"https://empireliquor.com.au/cdn/shop/files/Duvel.png?v=1758766771",
   "Floris Kriek":"https://shop.raynvillesuperstore.co.uk/cdn/shop/products/floris_kriek_4_1024x1024%402x.png?v=1663253209",
   "Floris Mango":"https://www.neodif.eu/2060-large_default/FLORIS-MANGUE.jpg",
-  "La Chouffe":"https://www.drinksupermarket.com/media/catalog/product/cache/82f6b472edc9dd4ef8545dd27deecc5c/l/a/la-chouffe-blonde-beer-330ml.jpg",
+  "La Chouffe":"https://static.delhaize.be/medias/sys_master/products/h7b/hbc/12668042117150.jpg",
   "Rochefort 8":"https://images.tcdn.com.br/img/img_prod/1053976/cerveja_rochefort_8_330_ml_44863_1_dc95f195db295b2ad04fd821ebc6025f.jpg",
   "St Bernardus Abt 12":"https://bevmo.com/cdn/shop/files/a30593ba-f0e4-482f-aac8-a6872fa585ae-padded.png?v=1714075656&width=1946",
   "Château Maynard 2024":"https://www.wineconnection.com.sg/cdn/shop/files/bo78_-_ch_teau_maynard_-_bordeaux_-_france_1200x1200.png?v=1756792334",
