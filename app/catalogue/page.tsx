@@ -573,9 +573,9 @@ export default function CataloguePage() {
   "Duvel":"https://empireliquor.com.au/cdn/shop/files/Duvel.png?v=1758766771",
   "Floris Kriek":"https://shop.raynvillesuperstore.co.uk/cdn/shop/products/floris_kriek_4_1024x1024%402x.png?v=1663253209",
   "Floris Mango":"https://www.neodif.eu/2060-large_default/FLORIS-MANGUE.jpg",
-  "La Chouffe":"https://static.delhaize.be/medias/sys_master/products/h7b/hbc/12668042117150.jpg",
+  "La Chouffe":"https://chouffe.com/uploads/Beers/La-Chouffe/La_Chouffe_Blond_Bottle_EU_33cl_DRY.png",
   "Rochefort 8":"https://images.tcdn.com.br/img/img_prod/1053976/cerveja_rochefort_8_330_ml_44863_1_dc95f195db295b2ad04fd821ebc6025f.jpg",
-  "St Bernardus Abt 12":"https://bevmo.com/cdn/shop/files/a30593ba-f0e4-482f-aac8-a6872fa585ae-padded.png?v=1714075656&width=1946",
+  "St Bernardus Abt 12":"https://images.weserv.nl/?url=bevmo.com%2Fcdn%2Fshop%2Ffiles%2Fa30593ba-f0e4-482f-aac8-a6872fa585ae-padded.png%3Fv%3D1714075656%26width%3D1946",
   "Château Maynard 2024":"https://www.wineconnection.com.sg/cdn/shop/files/bo78_-_ch_teau_maynard_-_bordeaux_-_france_1200x1200.png?v=1756792334",
   "Château Lartigue":"https://www.wineconnection.com.sg/cdn/shop/files/bo79_-_ch_teau_lartigues_-_castillon_c_tes_de_bordeaux_-_france_1_1200x1200.png?v=1756792428",
   "Château Amandine 2021":"https://www.monvinfrancais.com/2832-home_default/chateau-amandine-rouge-2019.jpg",
@@ -609,7 +609,7 @@ export default function CataloguePage() {
   "Levorato Valpolicella Ripasso Classico Superiore":"Levorato Valpolicella Ripasso Classico Superiore.jpeg",
   "Levorato Amarone della Valpolicella Classico":"Levorato Amarone della Valpolicella Classico.jpeg"
  };
- const imageFor=(name:string)=>{const file=productImageFiles[name];return file?(file.startsWith("https://")?file:storageBase+encodeURIComponent(file)):null;};
+ const imageFor=(name:string)=>{const file=productImageFiles[name];return file?(file.startsWith("https://")?file+(file.includes("?")?"&":"?")+"pcv=20261217":storageBase+encodeURIComponent(file)):null;};
  const filtered=useMemo(()=>products.filter(p=>(category==="All"||p.category===category)&&(`${p.name} ${p.origin} ${p.spec}`.toLowerCase().includes(query.toLowerCase()))),[category,query]);
  return <main className="catalogue-page">
   <div className="catalogue-topline"><Link href="/">PURE CRAFTED</Link><Link href="/grapes">GRAPE GUIDE</Link><span>TRADE CATALOGUE · 2026 / 27</span><button className="catalogue-cart-trigger" onClick={()=>setCartOpen(true)}>YOUR ENQUIRY BAG ({cartCount})</button><Link href="/#contact">CONTACT</Link></div>
