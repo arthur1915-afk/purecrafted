@@ -580,7 +580,7 @@ export default function CataloguePage() {
   "Château Lartigue":"https://www.wineconnection.com.sg/cdn/shop/files/bo79_-_ch_teau_lartigues_-_castillon_c_tes_de_bordeaux_-_france_1_1200x1200.png?v=1756792428",
   "Château Amandine 2021":"https://www.invisible.ru/media/photos/2024/12/07/IMG_8576.webp",
   "Château Lestage Chevillon 2016":"https://static.wixstatic.com/media/58af12_f0205e05c2404a77bb7ee6dec83c871d~mv2.png",
-  "Sensation du Château Grand Bourdieu Rouge 2024":"Sensation du Chateau Grand Bourdieu Rouge 2024.jpeg",
+  "Sensation du Château Grand Bourdieu Rouge 2024":"https://ruoutot.net/uploads/products/ruou-vang-phap-sensation-de-chateau-grand-bourdieu.jpg",
   "Château La Croix de Pez 2022":"https://images.vivino.com/thumbs/HCSzLjCPT5KSjLgNR0v8LA_pb_600x600.png",
   "Esprit de Chevalier Rouge":"https://delicateapac.com/cdn/shop/files/L_EspritdeChevalier2020.webp?v=1715607163",
   "Roches Roses 2024":"https://img.rtacdn-os.com/20210623/bcb292c7-2084-4c2e-8355-9fa61e364fc6",
