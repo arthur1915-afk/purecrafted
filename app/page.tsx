@@ -78,7 +78,7 @@ export default function Home() {
         <div className="hero-content">
           <p className="eyebrow gold-text">THE ART OF GOOD TASTE</p>
           <h1>Curated Excellence.<br/><em>Crafted for You.</em></h1>
-          <p className="hero-copy">Discover a carefully selected portfolio of wines and Belgian beers, chosen for character, quality and the pleasure of sharing well.</p>
+          <p className="hero-copy">A considered collection of wines and Belgian beers, selected for character, provenance and the pleasure of sharing well.</p>
           <div className="hero-buttons"><a className="button button-gold" href="/catalogue">EXPLORE THE CATALOGUE <span>↗</span></a><a className="text-link light-link" href="#story">THE PURE CRAFTED STORY <span>→</span></a></div>
         </div>
         <div className="hero-caption"><span>01 / 03</span><span>DISCOVER THE DIFFERENCE</span><span>EST. WITH INTENTION</span></div>
@@ -89,11 +89,11 @@ export default function Home() {
       <section className="intro section-pad" id="story">
         <div className="intro-mark">P<span>✦</span>C</div>
         <div className="intro-copy"><p className="eyebrow">A POINT OF VIEW, NOT JUST A PRODUCT</p><h2>Good things are<br/><em>never ordinary.</em></h2></div>
-        <div className="intro-description"><p>Pure Crafted is a Malaysia-based wine and beverage company bringing together distinctive wines and Belgian beers for customers who value quality, character and thoughtful service.</p><a className="text-link dark-link" href="#contact">GET TO KNOW US <span>→</span></a></div>
+        <div className="intro-description"><p>Based in Malaysia, Pure Crafted brings together distinctive wines and Belgian beers for people and businesses who value provenance, character and thoughtful service.</p><a className="text-link dark-link" href="#contact">GET TO KNOW US <span>→</span></a></div>
       </section>
 
       <section className="collections section-pad" id="collections">
-        <div className="section-heading"><div><p className="eyebrow">DISCOVER PURE CRAFTED</p><h2>Explore our <em>world.</em></h2></div><p>Explore the range, discover the stories and find your next favourite.</p></div>
+        <div className="section-heading"><div><p className="eyebrow">DISCOVER PURE CRAFTED</p><h2>Explore our <em>world.</em></h2></div><p>Discover wines with a sense of place, Belgian beers shaped by tradition, and a portfolio chosen with care.</p></div>
         <div className="collection-grid">{products.map((product, index) => <article className="collection-card" key={product.id}>
           <div className="collection-image"><a className="collection-image-link" href="/catalogue" aria-label={"Explore " + product.name}><img src={product.image} alt={product.name}/><span className="image-index">0{index + 1}</span><span className="image-arrow" aria-hidden="true">↗</span></a></div>
           <div className="collection-meta"><span>{product.category}</span><span>{product.price}</span></div><h3>{product.name}</h3><p>{product.detail}</p>
@@ -110,7 +110,30 @@ export default function Home() {
         <div className="featured-grid">{featured.map(item => <article className="featured-card" key={item.id}><img src={item.image} alt={item.name}/><div className="featured-overlay"><span className="eyebrow gold-text">{item.type}</span><h3>{item.name}</h3><p>{item.note}</p><button className="outline-button" onClick={() => addToEnquiry(item.name)}>ADD TO ENQUIRY <span>＋</span></button></div></article>)}</div>
       </section>
 
-      <section className="trade-section section-pad" id="trade">
+
+      <section className="regions-section section-pad" id="regions">
+        <div className="section-heading"><div><p className="eyebrow">A WORLD OF WINE</p><h2>Discover the <em>origin.</em></h2></div><p>Every region brings its own character. Explore a selection shaped by place, tradition and the people behind each bottle.</p></div>
+        <div className="region-grid">
+          <a className="region-card region-france" href="/catalogue"><span>01 / FRANCE</span><h3>Classic French<br/><em>character.</em></h3><b>EXPLORE WINES ↗</b></a>
+          <a className="region-card region-italy" href="/catalogue"><span>02 / ITALY</span><h3>Made for the<br/><em>table.</em></h3><b>EXPLORE WINES ↗</b></a>
+          <a className="region-card region-australia" href="/catalogue"><span>03 / AUSTRALIA & NEW ZEALAND</span><h3>Distinctive<br/><em>new world.</em></h3><b>EXPLORE WINES ↗</b></a>
+        </div>
+        <p className="region-footnote">Explore our <a href="/grapes">grape guide</a> to learn more about the varieties, styles and flavours behind the wines.</p>
+      </section>
+      <section className="beer-story">
+        <div className="beer-story-image"><img src={storageBase + encodeURIComponent("Duvel Beer.jpeg")} alt="Belgian beer selection"/></div>
+        <div className="beer-story-copy"><p className="eyebrow gold-text">THE BELGIAN BEER TRADITION</p><h2>Brewing heritage.<br/><em>Distinctive character.</em></h2><p>From bright, refreshing blondes to complex abbey and Trappist styles, Belgian beer offers a world of flavour and craftsmanship. Explore the collection and find a style worth sharing.</p><a className="button button-gold" href="/catalogue">EXPLORE BELGIAN BEERS <span>↗</span></a></div>
+      </section>
+      <section className="bottle-edit section-pad">
+        <div className="section-heading"><div><p className="eyebrow">THE EDIT</p><h2>Worth a closer <em>look.</em></h2></div><p>A few bottles from our wider portfolio. Discover the details and enquire about availability.</p></div>
+        <div className="bottle-edit-grid">
+          <a className="bottle-edit-card" href="/catalogue"><div><img src={storageBase + encodeURIComponent("Chateau Amandine 2021 .jpeg")} alt="Château Amandine wine bottle"/></div><span>FRENCH WINE</span><h3>Château Amandine 2021</h3><b>VIEW IN CATALOGUE ↗</b></a>
+          <a className="bottle-edit-card" href="/catalogue"><div><img src={storageBase + encodeURIComponent("Chimay Bleu .jpeg")} alt="Chimay Blue Belgian beer bottle"/></div><span>BELGIAN BEER</span><h3>Chimay Blue</h3><b>VIEW IN CATALOGUE ↗</b></a>
+          <a className="bottle-edit-card" href="/catalogue"><div><img src={storageBase + encodeURIComponent("Blanc d'Arguin 2024 .jpeg")} alt="Blanc d'Arguin wine bottle"/></div><span>WINE SELECTION</span><h3>Blanc d'Arguin 2024</h3><b>VIEW IN CATALOGUE ↗</b></a>
+        </div>
+        <div className="edit-all"><a className="text-link dark-link" href="/catalogue">VIEW THE FULL COLLECTION <span>→</span></a></div>
+      </section>
+\n      <section className="trade-section section-pad" id="trade">
         <div className="trade-left"><p className="eyebrow gold-text">FOR OUR TRADE PARTNERS</p><h2>Good business<br/>starts with <em>good taste.</em></h2><p>We partner with restaurants, hotels, bars, retailers and distributors seeking a distinctive wine and beer portfolio, responsive service and a dependable supply relationship.</p><a className="button button-gold" href="#contact">BECOME A TRADE PARTNER <span>↗</span></a></div>
         <div className="trade-right"><div className="trade-point"><span>01</span><div><h3>Considered selection</h3><p>A curated range with quality at its centre.</p></div></div><div className="trade-point"><span>02</span><div><h3>A personal approach</h3><p>Responsive conversations and solutions shaped around your needs.</p></div></div><div className="trade-point"><span>03</span><div><h3>Built on relationships</h3><p>Partnerships designed to grow over time.</p></div></div></div>
       </section>
