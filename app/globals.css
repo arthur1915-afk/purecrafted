@@ -728,3 +728,29 @@ body{font-family:var(--type-sans)}
  .collection-grid-editorial{gap:27px}
  .collection-card-editorial .collection-image{height:370px}
 }
+
+/* Interactive brand statement */
+.statement{overflow:hidden}
+.statement-image{position:relative;transition:filter .4s ease}
+.statement-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,12,7,.42),transparent 42%)}
+.statement-image-caption{position:absolute;z-index:1;left:28px;bottom:24px;color:#f4ead9;font-size:8px;letter-spacing:2px}
+.statement-image-caption i{font-style:normal;color:#c9a66d;margin:0 8px}
+.statement-content{max-width:680px}
+.statement-intro{font-size:11px;line-height:1.9;color:#c3b7a8;max-width:390px;margin:20px 0 22px}
+.statement-switch{display:flex;gap:8px;margin:0 0 17px}
+.statement-switch button{border:1px solid #78634a;background:transparent;color:#d7c8b4;padding:12px 15px;font-size:8px;letter-spacing:1.35px;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease}
+.statement-switch button:hover{border-color:#c9a66d;color:#fff}
+.statement-switch button.active{background:#c5a16b;border-color:#c5a16b;color:#211810}
+.statement-detail{font-size:11px;line-height:1.9;color:#c3b7a8;max-width:390px;min-height:62px;margin:0 0 20px;animation:statementFade .28s ease}
+.statement-content .text-link{display:inline-flex;align-items:center;gap:10px}
+.statement-content .text-link span{transition:transform .2s ease}
+.statement-content .text-link:hover span{transform:translateX(5px)}
+@keyframes statementFade{from{opacity:.25;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){
+ .statement{grid-template-columns:1fr}
+ .statement-image{min-height:300px}
+ .statement-content{padding:52px 8%}
+ .statement-switch{flex-wrap:wrap}
+ .statement-switch button{flex:1;min-width:130px;padding:12px 9px}
+ .statement-detail{min-height:0}
+}
