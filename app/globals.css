@@ -972,3 +972,23 @@ body{font-family:var(--type-sans)}
  .tasting-venue-card-copy{padding:14px}
  .tasting-venue-card-copy strong{font-size:24px}
 }
+
+/* Venue selection cards: clean editorial links, no fake button chrome */
+.tasting-venue-card{display:block;width:100%;padding:0;border:0!important;background:transparent!important;text-align:left;color:inherit;text-decoration:none;cursor:pointer;box-shadow:none!important;transition:transform .25s ease}
+.tasting-venue-card:hover{transform:translateY(-3px)}
+.tasting-venue-card .tasting-venue-image{display:block;position:relative;width:100%;height:280px;overflow:hidden}
+.tasting-venue-card .tasting-venue-image b{position:absolute;z-index:2;right:18px;bottom:16px;padding:10px 13px;border:1px solid rgba(255,255,255,.75);background:rgba(31,22,15,.55);color:#fff;font-size:7px;letter-spacing:1.5px;font-weight:400;opacity:1;transform:none;transition:background .2s}
+.tasting-venue-card:hover .tasting-venue-image b{background:#ad8d5d}
+.tasting-venue-card-copy{display:block;padding:16px 0 18px!important;background:transparent!important;border:0!important}
+.tasting-venue-card-copy strong{display:block;font:400 27px var(--type-serif);margin:0 0 7px}
+.tasting-venue-card-copy>span{display:block;font-size:11px;line-height:1.9;color:#766a5d}
+.tasting-venue-instruction{font-size:11px;color:#796c5e;margin:-22px 0 24px}
+.tasting-booking-page-hero{padding:66px 10% 56px;background:#e9dfcf}
+.tasting-back-link{display:inline-block;margin-bottom:42px;color:#92734d;text-decoration:none;font-size:8px;letter-spacing:1.7px}
+.tasting-booking-page-hero .eyebrow{font-size:8px;letter-spacing:2.2px;color:#98784e}
+.tasting-booking-page-hero h1{font:400 clamp(42px,5vw,68px)/1.05 var(--type-serif);margin:15px 0;color:#251b13}
+.tasting-booking-page-hero h1 em{color:#a98758}
+.tasting-booking-page-hero>p:last-child{font-size:12px;line-height:1.9;color:#75695b}
+.tasting-booking-standalone{padding-top:72px}
+.tasting-change-venue{display:inline-block;margin-top:24px;color:#98784e;text-decoration:none;font-size:9px;letter-spacing:1px;border-bottom:1px solid #c6ad88;padding-bottom:6px}
+@media(max-width:620px){.tasting-venue-card .tasting-venue-image{height:230px}.tasting-booking-page-hero{padding:48px 7% 42px}.tasting-back-link{margin-bottom:30px}.tasting-booking-standalone{padding-top:50px}}
