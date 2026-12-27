@@ -1317,3 +1317,23 @@ body{font-family:var(--type-sans)}
 .catalogue-keg-copy p{max-width:540px}
 .catalogue-keg>a{white-space:nowrap;justify-self:end}
 @media(max-width:760px){.catalogue-keg{grid-template-columns:1fr!important;gap:22px;padding:36px 22px!important}.catalogue-keg-image{height:230px}.catalogue-keg>a{justify-self:start}}
+
+
+/* Show complete starter-pack photographs without cropping */
+.starter-card-image{
+  height:260px;
+  padding:14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#e9e1d5;
+}
+.starter-card-image img{
+  width:100%;
+  height:100%;
+  object-fit:contain!important;
+  object-position:center;
+}
+@media(max-width:650px){
+  .starter-card-image{height:220px;padding:10px}
+}
