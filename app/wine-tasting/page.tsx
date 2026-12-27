@@ -47,9 +47,13 @@ export default function WineTastingPage() {
       <div className="tasting-hero-photo"><span>PURE CRAFTED · PRIVATE TASTING EXPERIENCES</span></div>
     </section>
 
-    <section className="tasting-intro"><p className="eyebrow">TWO WELCOMING SETTINGS</p><h2>Good wine deserves<br/><em>the right setting.</em></h2><div className="tasting-venues">
-      <article><div className="tasting-venue-image sohl"><span>01 / DINING EXPERIENCE</span></div><h3>SOHL Restaurant</h3><p>A relaxed restaurant setting for discovering new favourites over good food and conversation.</p></article>
-      <article><div className="tasting-venue-image wellcraft"><span>02 / HOSPITALITY SETTING</span></div><h3>WellCraft</h3><p>A welcoming setting to explore a curated selection and learn more about the wines and beers.</p></article>
+    <section className="tasting-intro"><p className="eyebrow">TWO WELCOMING SETTINGS</p><h2>Good wine deserves<br/><em>the right setting.</em></h2><p className="tasting-venue-instruction">Choose a venue to start arranging your tasting.</p><div className="tasting-venues">
+      <button type="button" className={venue === "SOHL Restaurant" ? "tasting-venue-card selected" : "tasting-venue-card"} onClick={() => { setVenue("SOHL Restaurant"); document.getElementById("booking")?.scrollIntoView({behavior:"smooth",block:"start"}); }} aria-pressed={venue === "SOHL Restaurant"}>
+        <span className="tasting-venue-image sohl"><span>01 / DINING EXPERIENCE</span><b>{venue === "SOHL Restaurant" ? "SELECTED ✓" : "CHOOSE THIS VENUE ↗"}</b></span><span className="tasting-venue-card-copy"><strong>SOHL Restaurant</strong><span>A relaxed restaurant setting for discovering new favourites over good food and conversation.</span></span>
+      </button>
+      <button type="button" className={venue === "WellCraft" ? "tasting-venue-card selected" : "tasting-venue-card"} onClick={() => { setVenue("WellCraft"); document.getElementById("booking")?.scrollIntoView({behavior:"smooth",block:"start"}); }} aria-pressed={venue === "WellCraft"}>
+        <span className="tasting-venue-image wellcraft"><span>02 / HOSPITALITY SETTING</span><b>{venue === "WellCraft" ? "SELECTED ✓" : "CHOOSE THIS VENUE ↗"}</b></span><span className="tasting-venue-card-copy"><strong>WellCraft</strong><span>A welcoming setting to explore a curated selection and learn more about the wines and beers.</span></span>
+      </button>
     </div></section>
 
     <section className="tasting-booking" id="booking">
