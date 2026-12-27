@@ -603,3 +603,25 @@ body{font-family:var(--type-sans)}
 .edit-all{margin-top:38px}
 @media(max-width:900px){.region-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.region-card:last-child{grid-column:1/-1}.beer-story-copy{padding:65px 9%}.bottle-edit-card>div{height:290px}}
 @media(max-width:650px){.region-grid{grid-template-columns:1fr;gap:12px}.region-card,.region-card:last-child{grid-column:auto;min-height:280px}.beer-story{grid-template-columns:1fr}.beer-story-image{min-height:310px;padding:30px}.beer-story-image img{height:260px}.beer-story-copy{padding:60px 7%}.bottle-edit-grid{grid-template-columns:1fr;gap:28px}.bottle-edit-card>div{height:360px}}
+
+
+/* Editorial collection cards — clearer hierarchy and direct catalogue journey */
+.collection-grid-editorial{gap:24px}
+.collection-card-editorial{display:block;color:#241a12}
+.collection-card-editorial .collection-image{height:clamp(330px,34vw,470px);position:relative;overflow:hidden;background:#2b1d14}
+.collection-card-editorial .collection-image:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,10,6,.16),transparent 38%,rgba(16,10,6,.48));pointer-events:none}
+.collection-card-editorial .collection-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1);filter:saturate(.86)}
+.collection-card-editorial:hover .collection-image img{transform:scale(1.055)}
+.collection-number{position:absolute;z-index:1;top:19px;left:20px;color:#fff;font-size:8px;letter-spacing:2px}
+.collection-cta{position:absolute;z-index:1;left:20px;right:20px;bottom:19px;display:flex;align-items:center;justify-content:space-between;color:#fff;font-size:8px;letter-spacing:1.8px}
+.collection-cta b{font-size:18px;font-weight:400;color:#e0c18e}
+.collection-editorial-copy{padding:20px 1px 0}
+.collection-meta-label{font-size:8px;letter-spacing:1.8px;color:#967448}
+.collection-card-editorial h3{font:400 clamp(21px,2vw,27px)/1.25 var(--type-serif);margin:10px 0 8px}
+.collection-card-editorial>div:last-child p{font-size:11px;line-height:1.8;color:#75695d;margin:0;max-width:340px}
+@media(max-width:650px){
+ .collection-grid-editorial{gap:30px}
+ .collection-card-editorial .collection-image{height:390px}
+ .collection-editorial-copy{padding-top:16px}
+ .collection-card-editorial h3{font-size:24px}
+}
