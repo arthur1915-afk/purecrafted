@@ -1080,3 +1080,21 @@ body{font-family:var(--type-sans)}
 .beer-style-refined>div>i{font-size:10px;font-style:normal;color:#b9aa98;margin-top:4px}
 @media(max-width:900px){.beer-story-refined{grid-template-columns:1fr}.beer-story-refined .beer-story-photo,.beer-story-refined .beer-story-photo>img{min-height:430px;height:430px}.beer-story-refined-copy{padding:55px 8%}}
 @media(max-width:560px){.beer-story-refined .beer-story-photo,.beer-story-refined .beer-story-photo>img{min-height:300px;height:300px}.beer-story-refined-copy{padding:44px 7%}.beer-story-refined-copy h2{font-size:43px}.beer-photo-caption{font-size:6px;letter-spacing:1.3px}.beer-style-refined>div{padding:12px 0}}
+
+/* Complimentary tasting invitation — timed catalogue welcome */
+.tasting-offer-backdrop{position:fixed;inset:0;z-index:1000;background:rgba(18,12,8,.72);display:grid;place-items:center;padding:22px;backdrop-filter:blur(5px);animation:tastingFadeIn .35s ease both}
+.tasting-offer-modal{position:relative;display:grid;grid-template-columns: .95fr 1.05fr;width:min(850px,100%);min-height:430px;background:#f4eee3;color:#241a12;box-shadow:0 28px 90px rgba(0,0,0,.35);animation:tastingRise .4s ease both}
+.tasting-offer-image{min-height:430px;background:linear-gradient(180deg,rgba(28,17,10,.04),rgba(28,17,10,.22)),url("https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1100&q=85") center/cover}
+.tasting-offer-copy{padding:58px 48px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.tasting-offer-copy .eyebrow{font-size:8px;letter-spacing:2px;color:#967448}
+.tasting-offer-copy h2{font:400 clamp(34px,4vw,48px)/1.1 var(--type-serif);margin:22px 0 16px;letter-spacing:-1px}
+.tasting-offer-copy h2 em{color:#b18e5d;font-weight:400}
+.tasting-offer-copy>p{font-size:12px;line-height:1.9;color:#75695d;max-width:330px;margin:0 0 25px}
+.tasting-offer-claim{display:flex;align-items:center;justify-content:space-between;gap:28px;background:#b99561;color:#21170f;padding:17px 20px;font-size:8px;letter-spacing:1.5px;min-width:255px}
+.tasting-offer-claim span{font-size:16px}
+.tasting-offer-copy small{font-size:9px;line-height:1.7;color:#8a7d6d;margin-top:16px;max-width:300px}
+.tasting-offer-close{position:absolute;z-index:2;right:13px;top:10px;border:0;background:rgba(244,238,227,.9);color:#241a12;width:34px;height:34px;border-radius:50%;font-size:22px;line-height:1}
+@keyframes tastingFadeIn{from{opacity:0}to{opacity:1}}
+@keyframes tastingRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:620px){.tasting-offer-modal{grid-template-columns:1fr;max-width:430px;max-height:calc(100vh - 36px);overflow:auto}.tasting-offer-image{min-height:180px;height:180px}.tasting-offer-copy{padding:30px 26px 34px}.tasting-offer-copy h2{font-size:36px}.tasting-offer-claim{width:100%}}
+@media(prefers-reduced-motion:reduce){.tasting-offer-backdrop,.tasting-offer-modal{animation:none}}
