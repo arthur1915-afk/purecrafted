@@ -992,3 +992,23 @@ body{font-family:var(--type-sans)}
 .tasting-booking-standalone{padding-top:72px}
 .tasting-change-venue{display:inline-block;margin-top:24px;color:#98784e;text-decoration:none;font-size:9px;letter-spacing:1px;border-bottom:1px solid #c6ad88;padding-bottom:6px}
 @media(max-width:620px){.tasting-venue-card .tasting-venue-image{height:230px}.tasting-booking-page-hero{padding:48px 7% 42px}.tasting-back-link{margin-bottom:30px}.tasting-booking-standalone{padding-top:50px}}
+
+/* Venue-aware booking hero with venue and tasting photography */
+.tasting-booking-page-hero{padding:0!important;display:grid;grid-template-columns:.9fr 1.1fr;min-height:390px;background:#e9dfcf;overflow:hidden}
+.tasting-booking-hero-copy{padding:58px 8% 56px 17%;align-self:center}
+.tasting-booking-hero-copy .tasting-back-link{margin-bottom:40px}
+.tasting-booking-hero-copy .eyebrow{font-size:8px;letter-spacing:2.2px;color:#98784e}
+.tasting-booking-hero-copy h1{font:400 clamp(40px,4.6vw,64px)/1.08 var(--type-serif);color:#251b13;margin:18px 0}
+.tasting-booking-hero-copy h1 em{color:#a98758}
+.tasting-booking-hero-copy>p:last-child{font-size:12px;line-height:1.9;color:#75695b;max-width:410px}
+.tasting-booking-hero-visual{display:grid;grid-template-columns:1.2fr .8fr;gap:8px;min-height:390px;padding:12px 12px 12px 0}
+.tasting-booking-hero-visual>div{position:relative;background-size:cover;background-position:center;overflow:hidden}
+.tasting-booking-hero-visual>div:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(25,16,10,.48),transparent 48%)}
+.tasting-booking-hero-visual .venue-photo{background-position:center;background-size:cover}
+.venue-sohl .venue-photo{background-image:url("https://cdn.myfunnow.com/imgs/product/album%2FProduct%207_808716.jpg")}
+.venue-wellcraft .venue-photo{background-image:url("https://cdn.klfoodie.com/2022/07/IMG_7454.jpg")}
+.tasting-booking-hero-visual .tasting-photo{background-image:url("https://static.wixstatic.com/media/41d67e_e6b88f9aaa0f4ac5b325d38b516175d4~mv2.png/v1/fill/w_1536%2Ch_1024%2Cal_c/41d67e_e6b88f9aaa0f4ac5b325d38b516175d4~mv2.png")}
+.tasting-booking-hero-visual span{position:absolute;z-index:1;left:17px;bottom:17px;color:#fff;font-size:7px;letter-spacing:1.5px}
+.tasting-booking-standalone{padding-top:72px}
+@media(max-width:850px){.tasting-booking-page-hero{grid-template-columns:1fr}.tasting-booking-hero-copy{padding:48px 7% 35px}.tasting-booking-hero-copy .tasting-back-link{margin-bottom:28px}.tasting-booking-hero-visual{min-height:280px;padding:0 14px 14px}.tasting-booking-hero-visual>div{min-height:260px}}
+@media(max-width:560px){.tasting-booking-hero-visual{grid-template-columns:1fr 1fr;min-height:220px;gap:6px;padding:0 10px 10px}.tasting-booking-hero-visual>div{min-height:210px}.tasting-booking-hero-visual span{font-size:6px;left:10px;bottom:12px}.tasting-booking-hero-copy h1{font-size:42px}}
