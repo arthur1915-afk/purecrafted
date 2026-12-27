@@ -11,7 +11,7 @@ const products = [
 
 const featured = [
   { id: 101, name: "French & Old World Wines", type: "WINE SELECTION", note: "Characterful bottles from established wine regions.", image: "https://clickzou.fr/blog/refonte-site-site-cave-a-vin.webp" },
-  { id: 102, name: "Belgian Beer Classics", type: "BELGIAN BEER SELECTION", note: "Distinctive ales with heritage, character and craft.", image: storageBase + encodeURIComponent("Chimay Bleu .jpeg") }
+  { id: 102, name: "Belgian Beer Classics", type: "BELGIAN BEER SELECTION", note: "Distinctive ales with heritage, character and craft.", image: "https://www.oenodepot.com/1294-thickbox_default/chimay-biere-la-chimay-bleue.jpg" }
 ];
 
 
