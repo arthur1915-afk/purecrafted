@@ -558,7 +558,7 @@ export default function CataloguePage() {
  const [tastingOfferOpen,setTastingOfferOpen]=useState(false);
  useEffect(()=>{
   if(sessionStorage.getItem("pc-tasting-offer-dismissed")==="1") return;
-  const timer=window.setTimeout(()=>setTastingOfferOpen(true),30000);
+  const timer=window.setTimeout(()=>setTastingOfferOpen(true),5000);
   return ()=>window.clearTimeout(timer);
  },[]);
  const dismissTastingOffer=()=>{sessionStorage.setItem("pc-tasting-offer-dismissed","1");setTastingOfferOpen(false);};
