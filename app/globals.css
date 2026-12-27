@@ -1388,3 +1388,20 @@ body{font-family:var(--type-sans)}
 .occasion-card.occasion-wedding b,
 .occasion-card.occasion-wedding>span{color:#fff8ed}
 .occasion-card.occasion-wedding b{border-color:rgba(255,248,237,.45)}
+
+
+/* Birthday occasion card — personalised wooden wine keepsake */
+.occasion-card.occasion-birthday{
+  position:relative;
+  overflow:hidden;
+  background-image:linear-gradient(90deg,rgba(34,24,16,.76) 0%,rgba(34,24,16,.42) 58%,rgba(34,24,16,.14) 100%),url("https://i.etsystatic.com/56932052/c/1666/1666/117/148/il/bea408/7226282274/il_800x800.7226282274_9skt.jpg");
+  background-size:cover;
+  background-position:center;
+}
+.occasion-card.occasion-birthday>span,
+.occasion-card.occasion-birthday>div{position:relative;z-index:1}
+.occasion-card.occasion-birthday h3,
+.occasion-card.occasion-birthday p,
+.occasion-card.occasion-birthday b,
+.occasion-card.occasion-birthday>span{color:#fff8ed}
+.occasion-card.occasion-birthday b{border-color:rgba(255,248,237,.45)}
