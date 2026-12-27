@@ -488,6 +488,7 @@ const products: Product[] = [
 const starterPacks = [
   {
     "name": "Bar Starter Pack",
+    "image": "https://drankenhandelbrabants.be/imgs/geschenken7.jpg",
     "audience": "For pubs and bars: four Belgian icons",
     "items": [
       "Delirium Tremens × 24",
@@ -502,6 +503,7 @@ const starterPacks = [
   },
   {
     "name": "Pizza Night Pack",
+    "image": "https://www.papaiolo.cz/en/assets/images/dscf0420-840x840.jpg",
     "audience": "For pizzerias and casual dining",
     "items": [
       "Duvel × 24",
@@ -517,6 +519,7 @@ const starterPacks = [
   },
   {
     "name": "Wine List Starter",
+    "image": "https://www.vcollectionwines.com/cdn/shop/files/V-Collection_Case-2.jpg?v=1739288701&width=1920",
     "audience": "For restaurants and hotels: eight labels",
     "items": [
       "River Retreat Sauvignon Blanc 2024 × 6",
@@ -535,6 +538,7 @@ const starterPacks = [
   },
   {
     "name": "Trappist & Abbey Shelf",
+    "image": "https://cdn.roydespagne.be/img/beers/trappists.jpg",
     "audience": "For bottle shops and minimarts",
     "items": [
       "Chimay Bleu × 24",
@@ -629,7 +633,7 @@ export default function CataloguePage() {
   </section>
   {cartOpen&&<div className="catalogue-cart-backdrop" onClick={()=>setCartOpen(false)}><aside className="catalogue-cart-drawer" onClick={e=>e.stopPropagation()}><div className="cart-drawer-head"><div><span className="eyebrow">PURE CRAFTED</span><h2>Your enquiry bag</h2></div><button onClick={()=>setCartOpen(false)} aria-label="Close bag">×</button></div>{cartLines.length===0?<p className="cart-empty">Your bag is empty. Add products from the catalogue to start an enquiry.</p>:<><div className="cart-lines">{cartLines.map(p=><div className="cart-line" key={p.name}><div><b>{p.name}</b><small>RM {p.trade} / bottle</small></div><div className="cart-qty"><button onClick={()=>changeQty(p.name,-1)}>−</button><span>{p.qty}</span><button onClick={()=>changeQty(p.name,1)}>+</button></div><strong>RM {(p.trade*p.qty).toLocaleString("en-MY")}</strong></div>)}</div><div className="cart-total"><span>TRADE SUBTOTAL</span><b>RM {cartTotal.toLocaleString("en-MY")}</b></div><a className="cart-enquire" href={cartWhatsappUrl} target="_blank" rel="noopener noreferrer">SEND PRODUCT ENQUIRY ON WHATSAPP ↗</a><p className="cart-note">This is an enquiry bag, not a payment checkout. Stock, final pricing and delivery are confirmed by our team.</p></>}</aside></div>}
   <section className="catalogue-keg"><div><span className="eyebrow">ON TAP</span><h2>La Chouffe <em>20 L keg.</em></h2><p>Available on request. Contact our team for keg pricing and availability.</p></div><a href={"https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent("Hello Pure Crafted, I would like to enquire about the La Chouffe 20 L keg. Please share pricing and availability.")} target="_blank" rel="noopener noreferrer">ASK ABOUT KEGS ↗</a></section>
-  <section className="starter-section"><div className="catalogue-section-head"><div><span className="eyebrow">READY-MADE FIRST ORDERS</span><h2>Start with <em>a pack.</em></h2><p>Swap any label on request. Pack prices are the sum of trade prices; suggested sell-at values are a guide.</p></div></div><div className="starter-grid">{starterPacks.map((pack:any)=><article className="starter-card" key={pack.name}><span className="eyebrow">STARTER PACK · {pack.bottles} BOTTLES</span><h3>{pack.name}</h3><p>{pack.audience}</p><ul>{pack.items.map((item:string)=><li key={item}>{item}</li>)}</ul><div className="starter-prices"><div><small>PACK PRICE</small><b>RM {pack.trade.toLocaleString("en-MY")}</b></div><div><small>SELLS FOR</small><b>RM {pack.sell.toLocaleString("en-MY")}</b></div></div><p className="starter-profit">Gross profit at suggested prices: <strong>RM {pack.profit.toLocaleString("en-MY")}</strong></p><a href={packWhatsappUrl(pack.name,pack.items)} target="_blank" rel="noopener noreferrer">ENQUIRE ABOUT THIS PACK ↗</a></article>)}</div></section>
+  <section className="starter-section"><div className="catalogue-section-head"><div><span className="eyebrow">READY-MADE FIRST ORDERS</span><h2>Start with <em>a pack.</em></h2><p>Swap any label on request. Pack prices are the sum of trade prices; suggested sell-at values are a guide.</p></div></div><div className="starter-grid">{starterPacks.map((pack:any)=><article className="starter-card" key={pack.name}><div className="starter-card-image"><img src={pack.image} alt={pack.name + " selection"} loading="lazy"/></div><div className="starter-card-body"><span className="eyebrow">STARTER PACK · {pack.bottles} BOTTLES</span><h3>{pack.name}</h3><p>{pack.audience}</p><ul>{pack.items.map((item:string)=><li key={item}>{item}</li>)}</ul><div className="starter-prices"><div><small>PACK PRICE</small><b>RM {pack.trade.toLocaleString("en-MY")}</b></div><div><small>SELLS FOR</small><b>RM {pack.sell.toLocaleString("en-MY")}</b></div></div><p className="starter-profit">Gross profit at suggested prices: <strong>RM {pack.profit.toLocaleString("en-MY")}</strong></p><a href={packWhatsappUrl(pack.name,pack.items)} target="_blank" rel="noopener noreferrer">ENQUIRE ABOUT THIS PACK ↗</a></div></article>)}</div></section>
   <section className="catalogue-order"><span className="eyebrow">TRADE ENQUIRIES</span><h2>Your first order is<br/><em>one conversation away.</em></h2><p>Choose labels from the catalogue or start with a ready-made pack. Send us your product list and quantities; we'll confirm stock and delivery details.</p><a href={"https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent("Hello Pure Crafted, I would like to discuss a trade order. Please contact me.")} target="_blank" rel="noopener noreferrer">TALK TO PURE CRAFTED ↗</a><small>Prices are trade prices in Ringgit Malaysia per bottle and may change with stock and vintage. Suggested sell-at prices are a guide only. For trade use only. For customers aged 21 and above. Please drink responsibly.</small></section>
   {tastingOfferOpen&&<div className="tasting-offer-backdrop" role="presentation" onClick={dismissTastingOffer}><section className="tasting-offer-modal" role="dialog" aria-modal="true" aria-labelledby="tasting-offer-title" onClick={e=>e.stopPropagation()}><button className="tasting-offer-close" onClick={dismissTastingOffer} aria-label="Close offer">×</button><div className="tasting-offer-image" aria-hidden="true"/><div className="tasting-offer-copy"><span className="eyebrow">A LITTLE SOMETHING FROM PURE CRAFTED</span><h2 id="tasting-offer-title">Discover your<br/><em>next favourite.</em></h2><p>Claim a complimentary wine tasting session and explore a selection chosen around your palate.</p><a className="tasting-offer-claim" href="/wine-tasting">CLAIM YOUR FREE TASTING <span>↗</span></a><small>Choose your preferred venue and request a date and time. Session confirmation is subject to availability.</small></div></section></div>}
   <footer className="catalogue-footer"><Link href="/">PURE CRAFTED</Link><span>CURATED EXCELLENCE. CRAFTED FOR YOU.</span><Link href="/">BACK TO HOME ↑</Link></footer>
