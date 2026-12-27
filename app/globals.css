@@ -1173,3 +1173,31 @@ body{font-family:var(--type-sans)}
 .gifting-custom-callout>a{flex-shrink:0;color:#d6b77f;text-decoration:none;border-bottom:1px solid #8f754e;padding-bottom:9px;font-size:8px;letter-spacing:1.3px}
 @media(max-width:850px){.gifting-occasion-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gifting-custom-callout{align-items:flex-start;flex-direction:column}}
 @media(max-width:560px){.gifting-occasions{padding:58px 6%}.gifting-occasion-grid{grid-template-columns:1fr}.gifting-occasion{min-height:205px}.gifting-custom-callout{padding:26px 22px}}
+\n
+/* Gift by occasion */
+.occasion-section{padding:92px 8.5%;background:#f5f0e7}
+.occasion-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin:0 auto 36px;max-width:1380px}
+.occasion-heading h2{font:400 clamp(40px,4.5vw,60px)/1.08 'Playfair Display',serif;margin:12px 0 0;color:#21170f}
+.occasion-heading h2 em,.occasion-custom h3 em{color:#a78655;font-weight:400}
+.occasion-heading>p{max-width:360px;font-size:12px;line-height:2;color:#74685a}
+.occasion-grid{max-width:1380px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.occasion-card{min-height:290px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;color:#fff;background:#2c2017;isolation:isolate}
+.occasion-card:before{content:"";position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform .7s}
+.occasion-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,13,8,.15),rgba(20,13,8,.86))}
+.occasion-card:hover:before{transform:scale(1.05)}
+.occasion-card>span{font-size:8px;letter-spacing:2px;color:#f1d8ae}
+.occasion-card h3{font:400 30px 'Playfair Display',serif;margin:0 0 8px}
+.occasion-card p{font-size:10px;line-height:1.8;color:#eee1d0;max-width:310px;margin:0 0 16px}
+.occasion-card b{font-size:7px;letter-spacing:1.6px;color:#e2c18b}
+.occasion-cny:before{background-image:url('https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=1000&q=85')}
+.occasion-deepavali:before{background-image:url('https://images.unsplash.com/photo-1606293926075-69a00db/tbd?auto=format&fit=crop&w=1000&q=85')}
+.occasion-wedding:before{background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85')}
+.occasion-birthday:before{background-image:url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1000&q=85')}
+.occasion-easter:before{background-image:url('https://images.unsplash.com/photo-1528823872057-9c018a7f7553?auto=format&fit=crop&w=1000&q=85')}
+.occasion-christmas:before{background-image:url('https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1000&q=85')}
+.occasion-custom{max-width:1380px;margin:24px auto 0;padding:30px 34px;background:#2b1c14;color:#f4eee5;display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:30px}
+.occasion-custom h3{font:400 27px/1.2 'Playfair Display',serif;margin:9px 0 0}
+.occasion-custom>p{font-size:10px;line-height:1.9;color:#d0c2b1;max-width:400px}
+.occasion-custom>a{font-size:8px;letter-spacing:1.4px;color:#e0bd83;border-bottom:1px solid #9c7c50;padding-bottom:8px;white-space:nowrap}
+@media(max-width:800px){.occasion-section{padding:68px 6%}.occasion-heading{display:block}.occasion-heading>p{margin-top:14px}.occasion-grid{grid-template-columns:repeat(2,1fr)}.occasion-card{min-height:260px}.occasion-custom{grid-template-columns:1fr;gap:12px;padding:26px}}
+@media(max-width:520px){.occasion-grid{grid-template-columns:1fr}.occasion-card{min-height:235px}.occasion-custom>a{white-space:normal}}
