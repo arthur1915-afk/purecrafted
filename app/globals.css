@@ -1294,3 +1294,15 @@ body{font-family:var(--type-sans)}
   .bottle-edit-card h3 { min-height:0; font-size:20px; margin-top:7px; margin-bottom:8px; }
   .bottle-edit-card>b { align-self:start; font-size:7px; }
 }
+
+
+/* Starter pack editorial photography */
+.starter-grid{align-items:stretch}
+.starter-card{overflow:hidden;padding:0!important;display:flex;flex-direction:column}
+.starter-card-image{height:225px;overflow:hidden;background:#e8dfd2;border-bottom:1px solid #e1d5c5}
+.starter-card-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.starter-card:hover .starter-card-image img{transform:scale(1.035)}
+.starter-card-body{padding:25px 28px 28px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.starter-card-body>ul{flex:1}
+.starter-card-body>a{margin-top:16px}
+@media(max-width:650px){.starter-card-image{height:210px}.starter-card-body{padding:21px 20px 23px}}
