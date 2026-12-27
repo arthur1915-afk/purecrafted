@@ -6,7 +6,7 @@ const storageBase = "https://cdbbjoczekwocxezgmsw.supabase.co/storage/v1/object/
 const products = [
   { id: 1, name: "Wines of Distinction", detail: "A considered selection from France, Italy, Australia and New Zealand.", category: "WINE COLLECTION", price: "EXPLORE THE WINES", image: storageBase + encodeURIComponent("Blanc d\u0027Arguin 2024 .jpeg") },
   { id: 2, name: "Belgian Beer Collection", detail: "Characterful Belgian classics, from refreshing blondes to rich Trappist ales.", category: "BEER COLLECTION", price: "EXPLORE THE BEERS", image: storageBase + encodeURIComponent("Duvel Beer.jpeg") },
-  { id: 3, name: "The Trade Selection", detail: "Thoughtful bottle selections for restaurants, hotels, bars and retailers.", category: "FOR TRADE PARTNERS", price: "DISCOVER TRADE", image: storageBase + encodeURIComponent("Levorato Pinot Grigio .jpeg") }
+  { id: 3, name: "The Trade Selection", detail: "Thoughtful bottle selections for restaurants, hotels, bars and retailers.", category: "FOR TRADE PARTNERS", price: "DISCOVER TRADE", image: "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=85" }
 ];
 
 const featured = [
