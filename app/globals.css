@@ -1098,3 +1098,11 @@ body{font-family:var(--type-sans)}
 @keyframes tastingRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:620px){.tasting-offer-modal{grid-template-columns:1fr;max-width:430px;max-height:calc(100vh - 36px);overflow:auto}.tasting-offer-image{min-height:180px;height:180px}.tasting-offer-copy{padding:30px 26px 34px}.tasting-offer-copy h2{font-size:36px}.tasting-offer-claim{width:100%}}
 @media(prefers-reduced-motion:reduce){.tasting-offer-backdrop,.tasting-offer-modal{animation:none}}
+
+/* Full navigation restored on catalogue landing page */
+.catalogue-topline-full{display:flex;align-items:center;gap:clamp(10px,1.35vw,22px);flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
+.catalogue-topline-full>a{font-size:8px;letter-spacing:1.15px;white-space:nowrap}
+.catalogue-topline-full>span{margin-left:auto;font-size:7px;letter-spacing:1px;white-space:nowrap}
+.catalogue-topline-full .catalogue-cart-trigger{white-space:nowrap}
+@media(max-width:1100px){.catalogue-topline-full{gap:12px}.catalogue-topline-full>span{display:none}}
+@media(max-width:760px){.catalogue-topline-full{justify-content:center;gap:10px 16px}.catalogue-topline-full>a{font-size:7px}.catalogue-topline-full .catalogue-cart-trigger{font-size:7px}}
