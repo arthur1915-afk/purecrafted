@@ -18,6 +18,7 @@ const featured = [
 export default function Home() {
   const [cart, setCart] = useState<string[]>([]);
   const [cartOpen, setCartOpen] = useState(false);
+  const [statementAudience, setStatementAudience] = useState<"personal" | "trade">("personal");
   const [contactName, setContactName] = useState("");
   const [contactEmail, setContactEmail] = useState("");
   const [contactPhone, setContactPhone] = useState("");
@@ -101,8 +102,18 @@ export default function Home() {
       </section>
 
       <section className="statement">
-        <div className="statement-image" />
-        <div className="statement-content"><p className="eyebrow gold-text">THE PURE CRAFTED STANDARD</p><h2>Selected with care.<br/><em>Shared with purpose.</em></h2><p>From a bottle worth discovering to the finishing touch on a gathering, we believe the right choice makes all the difference.</p><a className="text-link light-link" href="#trade">WORK WITH OUR TEAM <span>→</span></a></div>
+        <div className="statement-image"><span className="statement-image-caption">PURE CRAFTED <i>✦</i> A MORE CONSIDERED SELECTION</span></div>
+        <div className="statement-content">
+          <p className="eyebrow gold-text">THE PURE CRAFTED STANDARD</p>
+          <h2>Selected with care.<br/><em>Shared with purpose.</em></h2>
+          <p className="statement-intro">A thoughtful selection makes every occasion more memorable.</p>
+          <div className="statement-switch" role="group" aria-label="Explore Pure Crafted">
+            <button type="button" className={statementAudience === "personal" ? "active" : ""} aria-pressed={statementAudience === "personal"} onClick={() => setStatementAudience("personal")}>FOR YOUR TABLE</button>
+            <button type="button" className={statementAudience === "trade" ? "active" : ""} aria-pressed={statementAudience === "trade"} onClick={() => setStatementAudience("trade")}>FOR YOUR BUSINESS</button>
+          </div>
+          <p className="statement-detail">{statementAudience === "personal" ? "Discover distinctive wines and Belgian beers chosen to bring people together, from relaxed evenings to special celebrations." : "Build a more distinctive drinks list with considered selections, responsive service and a partner who understands hospitality."}</p>
+          <a className="text-link light-link" href={statementAudience === "personal" ? "/catalogue" : "#trade"}>{statementAudience === "personal" ? "EXPLORE THE COLLECTION" : "DISCUSS A TRADE PARTNERSHIP"} <span>→</span></a>
+        </div>
       </section>
 
       <section className="featured section-pad">
