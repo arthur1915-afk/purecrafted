@@ -58,7 +58,7 @@ export default function Home() {
           <span className="wordmark-sub">CURATED EXCELLENCE</span>
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="/catalogue">Catalogue</a><a href="#collections">Collections</a><a href="/grapes">Grape Guide</a><a href="/food-pairing">Food Pairing</a><a href="/wine-tasting">Wine Tasting</a><a href="#story">Our Story</a><a href="#trade">Trade Partners</a><a href="#contact">Contact</a>
+          <a href="/catalogue">Catalogue</a><a href="#collections">Collections</a><a href="/food-pairing">Food Pairing</a><a href="/wine-tasting">Wine Tasting</a><a href="/grapes">Grape Guide</a><a href="#story">Our Story</a><a href="#trade">Trade Partners</a><a href="#contact">Contact</a>
         </nav>
         <div className="header-actions">
           <a className="trade-link" href="/catalogue">VIEW CATALOGUE</a>
