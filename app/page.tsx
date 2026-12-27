@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 
 const storageBase = "https://cdbbjoczekwocxezgmsw.supabase.co/storage/v1/object/public/pure-crafted/";
 const products = [
-  { id: 1, name: "Wines of Distinction", detail: "A considered selection from France, Italy, Australia and New Zealand.", category: "WINE COLLECTION", price: "EXPLORE THE WINES", image: "https://www.winetravelguides.com/wp-content/uploads/2024/11/barrel-tasting-scaled.jpg" },
+  { id: 1, name: "Wines of Distinction", detail: "A considered selection from France, Italy, Australia and New Zealand.", category: "WINE COLLECTION", price: "EXPLORE THE WINES", image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1400&q=90" },
   { id: 2, name: "Belgian Beer Collection", detail: "Characterful Belgian classics, from refreshing blondes to rich Trappist ales.", category: "BEER COLLECTION", price: "EXPLORE THE BEERS", image: "https://alojadacerveja.com/cdn/shop/files/conjunto-duvel-garrafa-e-copo.png?v=1771239285" },
   { id: 3, name: "The Trade Selection", detail: "Thoughtful bottle selections for restaurants, hotels, bars and retailers.", category: "FOR TRADE PARTNERS", price: "DISCOVER TRADE", image: "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=85" }
 ];
