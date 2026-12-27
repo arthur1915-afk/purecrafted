@@ -1012,3 +1012,24 @@ body{font-family:var(--type-sans)}
 .tasting-booking-standalone{padding-top:72px}
 @media(max-width:850px){.tasting-booking-page-hero{grid-template-columns:1fr}.tasting-booking-hero-copy{padding:48px 7% 35px}.tasting-booking-hero-copy .tasting-back-link{margin-bottom:28px}.tasting-booking-hero-visual{min-height:280px;padding:0 14px 14px}.tasting-booking-hero-visual>div{min-height:260px}}
 @media(max-width:560px){.tasting-booking-hero-visual{grid-template-columns:1fr 1fr;min-height:220px;gap:6px;padding:0 10px 10px}.tasting-booking-hero-visual>div{min-height:210px}.tasting-booking-hero-visual span{font-size:6px;left:10px;bottom:12px}.tasting-booking-hero-copy h1{font-size:42px}}
+
+/* Belgian beer editorial feature: brewery craft + tasting flight, no product cut-out */
+.beer-story-editorial{grid-template-columns:1.08fr .92fr;min-height:600px;background:#20160f}
+.beer-story-editorial .beer-story-image{position:relative;display:block;min-height:600px;padding:0;overflow:hidden;background:#2c2118}
+.beer-story-editorial .beer-brewery-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.76) saturate(.82);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.beer-story-editorial:hover .beer-brewery-photo{transform:scale(1.025)}
+.beer-story-editorial .beer-story-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,13,8,.04),rgba(20,13,8,.12) 65%,rgba(20,13,8,.34));pointer-events:none}
+.beer-flight-card{position:absolute;z-index:2;right:7%;bottom:11%;width:min(42%,280px);padding:9px;background:#f2ece1;box-shadow:0 20px 55px rgba(0,0,0,.3);transform:rotate(2deg)}
+.beer-flight-card img{display:block;width:100%;height:155px;object-fit:cover}
+.beer-flight-card span{display:flex;justify-content:space-between;gap:8px;padding:12px 4px 5px;color:#6c5740;font-size:7px;letter-spacing:1.4px}
+.beer-flight-card b{font-weight:500;color:#a48659}
+.beer-image-caption{position:absolute;z-index:2;left:7%;bottom:7%;color:#fff;font-size:8px;letter-spacing:2px}
+.beer-story-editorial-copy{padding:85px clamp(42px,8vw,120px);align-self:center}
+.beer-story-editorial-copy .eyebrow span{color:#a98b5c;margin-left:8px}
+.beer-story-editorial-copy h2{font-size:clamp(40px,4.2vw,62px);line-height:1.12;margin:25px 0}
+.beer-story-editorial-copy h2 em{color:#c9a66d}
+.beer-style-notes{display:grid;grid-template-columns:1fr;gap:11px;margin:26px 0 32px;padding-top:19px;border-top:1px solid rgba(201,166,109,.28);max-width:370px}
+.beer-style-notes span{display:flex;gap:17px;align-items:center;color:#a98b5c;font-size:8px;letter-spacing:1.4px}
+.beer-style-notes b{color:#e8ded0;font-weight:500}
+@media(max-width:900px){.beer-story-editorial{grid-template-columns:1fr}.beer-story-editorial .beer-story-image{min-height:460px}.beer-story-editorial-copy{padding:65px 8%}}
+@media(max-width:560px){.beer-story-editorial .beer-story-image{min-height:390px}.beer-flight-card{width:48%;right:5%;bottom:10%;padding:6px}.beer-flight-card img{height:110px}.beer-flight-card span{font-size:6px;letter-spacing:1px}.beer-image-caption{left:5%;bottom:5%;font-size:6px;letter-spacing:1.3px}.beer-story-editorial-copy{padding:48px 7%}.beer-story-editorial-copy h2{font-size:42px}}
