@@ -1060,3 +1060,23 @@ body{font-family:var(--type-sans)}
 .pairing-image-caption{padding-bottom:15px}
 @media(max-width:900px){.pairing-hero{grid-template-columns:1fr;gap:34px}.pairing-hero-visual{height:320px;max-width:680px;width:100%}}
 @media(max-width:560px){.pairing-hero{padding:55px 7% 48px}.pairing-hero h1{font-size:48px}.pairing-hero-visual{height:260px}.pairing-hero-wine{width:44%;right:5px;bottom:-18px}.pairing-hero-wine img{height:95px}.pairing-hero-stamp{width:88px;height:88px;left:12px;bottom:12px}.pairing-hero-stamp b{font-size:14px}.pairing-article{padding:22px 17px}.pairing-food-visual{height:270px}.pairing-wine-glass{width:75px;height:100px;right:12px;top:12px}.pairing-food-overlay{left:16px;bottom:16px}}
+
+/* Belgian beer feature — single confident image, calm editorial layout */
+.beer-story-refined{grid-template-columns:1.08fr .92fr;min-height:600px;background:#21170f}
+.beer-story-refined .beer-story-photo{position:relative;min-height:600px;overflow:hidden;background:#2b2019}
+.beer-story-refined .beer-story-photo>img{width:100%;height:100%;min-height:600px;position:absolute;inset:0;object-fit:cover;object-position:center;filter:brightness(.82) saturate(.78)}
+.beer-photo-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,15,9,.04) 35%,rgba(24,15,9,.58) 100%)}
+.beer-photo-caption{position:absolute;left:7%;bottom:7%;color:#f4e9d8;font-size:8px;letter-spacing:2px}
+.beer-photo-caption i{color:#d0ae76;font-style:normal;padding:0 7px}
+.beer-photo-index{position:absolute;right:7%;top:7%;color:#f4e9d8;font-size:9px;letter-spacing:2px}
+.beer-photo-index b{color:#d0ae76;font-weight:400;padding:0 4px}
+.beer-story-refined-copy{padding:80px clamp(42px,7vw,105px);align-self:center}
+.beer-story-refined-copy h2{font-size:clamp(43px,4.5vw,64px);line-height:1.08;letter-spacing:-1.6px;margin:25px 0}
+.beer-story-refined-copy>p:not(.eyebrow){font-size:12px;line-height:2;color:#c8b9a7;max-width:420px}
+.beer-style-refined{max-width:420px;gap:0;margin:30px 0 34px;padding:0;border-top:1px solid rgba(201,166,109,.28)}
+.beer-style-refined>div{display:grid;grid-template-columns:28px 1fr;column-gap:13px;padding:13px 0;border-bottom:1px solid rgba(201,166,109,.2);align-items:center}
+.beer-style-refined>div>span{grid-row:span 2;font-size:8px;color:#b8945e;letter-spacing:1px}
+.beer-style-refined>div>b{font-size:8px;letter-spacing:1.5px;color:#f0e6d8;font-weight:500}
+.beer-style-refined>div>i{font-size:10px;font-style:normal;color:#b9aa98;margin-top:4px}
+@media(max-width:900px){.beer-story-refined{grid-template-columns:1fr}.beer-story-refined .beer-story-photo,.beer-story-refined .beer-story-photo>img{min-height:430px;height:430px}.beer-story-refined-copy{padding:55px 8%}}
+@media(max-width:560px){.beer-story-refined .beer-story-photo,.beer-story-refined .beer-story-photo>img{min-height:300px;height:300px}.beer-story-refined-copy{padding:44px 7%}.beer-story-refined-copy h2{font-size:43px}.beer-photo-caption{font-size:6px;letter-spacing:1.3px}.beer-style-refined>div{padding:12px 0}}
