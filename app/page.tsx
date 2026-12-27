@@ -131,9 +131,19 @@ export default function Home() {
         </div>
         <p className="region-footnote">Explore our <a href="/grapes">grape guide</a> to learn more about the varieties, styles and flavours behind the wines.</p>
       </section>
-      <section className="beer-story">
-        <div className="beer-story-image"><img src={storageBase + encodeURIComponent("Duvel Beer.jpeg")} alt="Belgian beer selection"/></div>
-        <div className="beer-story-copy"><p className="eyebrow gold-text">THE BELGIAN BEER TRADITION</p><h2>Brewing heritage.<br/><em>Distinctive character.</em></h2><p>From bright, refreshing blondes to complex abbey and Trappist styles, Belgian beer offers a world of flavour and craftsmanship. Explore the collection and find a style worth sharing.</p><a className="button button-gold" href="/catalogue">EXPLORE BELGIAN BEERS <span>↗</span></a></div>
+      <section className="beer-story beer-story-editorial">
+        <div className="beer-story-image beer-story-collage">
+          <img className="beer-brewery-photo" src="https://www.krones.com/media/images/202111BO04_0166_1240x826px.jpg" alt="Traditional copper brewing vessels inside a Belgian brewery"/>
+          <div className="beer-flight-card"><img src="https://www.brussels-trip.com/images/guides/belgian-beer-types-explained/hero.jpg" alt="A tasting flight of Belgian beers in different styles"/><span>THE ART OF THE POUR <b>01 / 03</b></span></div>
+          <span className="beer-image-caption">CRAFTED THROUGH GENERATIONS · BELGIUM</span>
+        </div>
+        <div className="beer-story-copy beer-story-editorial-copy">
+          <p className="eyebrow gold-text">A TASTE OF BELGIAN HERITAGE <span>— 01 / 03</span></p>
+          <h2>More than beer.<br/><em>A world of character.</em></h2>
+          <p>From the quiet precision of the brewhouse to the first rise of foam in a tulip glass, Belgian beer is made to be explored. Discover expressive blondes, rich abbey ales and distinctive Trappist classics.</p>
+          <div className="beer-style-notes"><span>01 <b>BLONDE & TRIPEL</b></span><span>02 <b>ABBEY & TRAPPIST</b></span><span>03 <b>AMBER & DARK ALES</b></span></div>
+          <a className="button button-gold" href="/catalogue">DISCOVER THE BEER COLLECTION <span>↗</span></a>
+        </div>
       </section>
       <section className="bottle-edit section-pad">
         <div className="section-heading"><div><p className="eyebrow">THE EDIT</p><h2>Worth a closer <em>look.</em></h2></div><p>A few bottles from our wider portfolio. Discover the details and enquire about availability.</p></div>
