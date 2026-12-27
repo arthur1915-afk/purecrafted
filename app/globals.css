@@ -1354,3 +1354,20 @@ body{font-family:var(--type-sans)}
 .occasion-card.occasion-cny b,
 .occasion-card.occasion-cny>span{color:#fff8ed}
 .occasion-card.occasion-cny b{border-color:rgba(255,248,237,.45)}
+
+
+/* Deepavali occasion card — midnight blue and gold peacock gift styling */
+.occasion-card.occasion-deepavali{
+  position:relative;
+  overflow:hidden;
+  background-image:linear-gradient(90deg,rgba(8,17,34,.78) 0%,rgba(8,17,34,.48) 58%,rgba(8,17,34,.18) 100%),url("https://giftr.my/cdn/shop/files/DSCF6998_1024x1024.jpg?v=1729842624");
+  background-size:cover;
+  background-position:center;
+}
+.occasion-card.occasion-deepavali>span,
+.occasion-card.occasion-deepavali>div{position:relative;z-index:1}
+.occasion-card.occasion-deepavali h3,
+.occasion-card.occasion-deepavali p,
+.occasion-card.occasion-deepavali b,
+.occasion-card.occasion-deepavali>span{color:#fff8ed}
+.occasion-card.occasion-deepavali b{border-color:rgba(255,248,237,.45)}
