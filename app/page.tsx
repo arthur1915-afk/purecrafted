@@ -93,11 +93,11 @@ export default function Home() {
       </section>
 
       <section className="collections section-pad" id="collections">
-        <div className="section-heading"><div><p className="eyebrow">DISCOVER PURE CRAFTED</p><h2>Explore our <em>world.</em></h2></div><p>Discover wines with a sense of place, Belgian beers shaped by tradition, and a portfolio chosen with care.</p></div>
-        <div className="collection-grid">{products.map((product, index) => <article className="collection-card" key={product.id}>
-          <div className="collection-image"><a className="collection-image-link" href="/catalogue" aria-label={"Explore " + product.name}><img src={product.image} alt={product.name}/><span className="image-index">0{index + 1}</span><span className="image-arrow" aria-hidden="true">↗</span></a></div>
-          <div className="collection-meta"><span>{product.category}</span><span>{product.price}</span></div><h3>{product.name}</h3><p>{product.detail}</p>
-        </article>)}</div>
+        <div className="section-heading"><div><p className="eyebrow">DISCOVER PURE CRAFTED</p><h2>Explore our <em>collections.</em></h2></div><p>Distinctive wines, Belgian brewing heritage and considered selections for the trade. Find the right place to begin.</p></div>
+        <div className="collection-grid collection-grid-editorial">{products.map((product, index) => <a className="collection-card collection-card-editorial" href="/catalogue" key={product.id}>
+          <div className="collection-image"><img src={product.image} alt={product.name}/><span className="collection-number">0{index + 1} / 03</span><span className="collection-cta">EXPLORE COLLECTION <b>↗</b></span></div>
+          <div className="collection-editorial-copy"><span className="collection-meta-label">{product.category}</span><h3>{product.name}</h3><p>{product.detail}</p></div>
+        </a>)}</div>
       </section>
 
       <section className="statement">
