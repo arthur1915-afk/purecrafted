@@ -1251,3 +1251,46 @@ body{font-family:var(--type-sans)}
  .gifting-grid-section{padding:52px 5% 62px}
  .gifting-card-image{height:235px}
 }
+
+
+/* Homepage header + bottle edit: restore clear spacing and consistent product presentation */
+@media (min-width: 651px) {
+  .site-header { display:grid; grid-template-columns:minmax(190px,245px) minmax(0,1fr) auto; column-gap:clamp(16px,2vw,34px); padding-inline:clamp(28px,5.5vw,88px); }
+  .desktop-nav { min-width:0; display:flex; justify-content:center; align-items:center; gap:clamp(9px,1.05vw,17px); white-space:nowrap; }
+  .desktop-nav a { font-size:clamp(7px,.56vw,8.5px); letter-spacing:.95px; }
+  .header-actions { flex-shrink:0; gap:12px; white-space:nowrap; }
+  .header-actions .trade-link { font-size:8px; letter-spacing:.9px; }
+}
+@media (min-width:651px) and (max-width:1250px) {
+  .site-header { grid-template-columns:180px minmax(0,1fr) auto; padding-inline:24px; column-gap:12px; }
+  .desktop-nav { gap:8px; }
+  .desktop-nav a { font-size:7px; letter-spacing:.55px; }
+  .header-actions .trade-link { display:none; }
+  .header-actions { gap:6px; }
+}
+.bottle-edit { padding-top:88px; padding-bottom:92px; }
+.bottle-edit .section-heading { max-width:1240px; margin-left:auto; margin-right:auto; }
+.bottle-edit-grid { max-width:1240px; margin:0 auto; gap:22px; align-items:stretch; }
+.bottle-edit-card { min-width:0; padding-bottom:20px; border:1px solid #e4dacb; background:#f8f4ed; transition:transform .25s ease,box-shadow .25s ease; }
+.bottle-edit-card:hover { transform:translateY(-4px); box-shadow:0 16px 34px rgba(45,31,19,.09); }
+.bottle-edit-card>div { height:330px; margin:12px 12px 0; padding:22px; background:linear-gradient(145deg,#eee7db,#e5dac9); }
+.bottle-edit-card img { object-fit:contain; mix-blend-mode:multiply; }
+.bottle-edit-card>span,.bottle-edit-card h3,.bottle-edit-card>b { margin-left:22px; margin-right:22px; }
+.bottle-edit-card>span { margin-top:20px; }
+.bottle-edit-card h3 { min-height:58px; font-size:clamp(19px,1.65vw,23px); }
+.bottle-edit-card>b { display:inline-block; margin-top:4px; }
+@media(max-width:900px) {
+  .bottle-edit-grid { gap:14px; }
+  .bottle-edit-card>div { height:260px; margin:8px 8px 0; }
+  .bottle-edit-card>span,.bottle-edit-card h3,.bottle-edit-card>b { margin-left:15px; margin-right:15px; }
+}
+@media(max-width:650px) {
+  .bottle-edit { padding-top:60px; padding-bottom:65px; }
+  .bottle-edit-grid { grid-template-columns:1fr; gap:18px; }
+  .bottle-edit-card { display:grid; grid-template-columns:minmax(112px,.75fr) 1fr; align-items:center; padding:10px; column-gap:14px; }
+  .bottle-edit-card>div { grid-row:span 3; height:190px; margin:0; padding:10px; }
+  .bottle-edit-card>span,.bottle-edit-card h3,.bottle-edit-card>b { margin-left:0; margin-right:0; }
+  .bottle-edit-card>span { align-self:end; margin-top:0; }
+  .bottle-edit-card h3 { min-height:0; font-size:20px; margin-top:7px; margin-bottom:8px; }
+  .bottle-edit-card>b { align-self:start; font-size:7px; }
+}
