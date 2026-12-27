@@ -1371,3 +1371,20 @@ body{font-family:var(--type-sans)}
 .occasion-card.occasion-deepavali b,
 .occasion-card.occasion-deepavali>span{color:#fff8ed}
 .occasion-card.occasion-deepavali b{border-color:rgba(255,248,237,.45)}
+
+
+/* Weddings occasion card — personalised engraved wooden wine gift box */
+.occasion-card.occasion-wedding{
+  position:relative;
+  overflow:hidden;
+  background-image:linear-gradient(90deg,rgba(35,24,15,.72) 0%,rgba(35,24,15,.40) 58%,rgba(35,24,15,.12) 100%),url("https://www.stagdesign.co.uk/cdn/shop/files/Wedding_-_pine_-_wood_-_rose.jpg?v=1739985188");
+  background-size:cover;
+  background-position:center 48%;
+}
+.occasion-card.occasion-wedding>span,
+.occasion-card.occasion-wedding>div{position:relative;z-index:1}
+.occasion-card.occasion-wedding h3,
+.occasion-card.occasion-wedding p,
+.occasion-card.occasion-wedding b,
+.occasion-card.occasion-wedding>span{color:#fff8ed}
+.occasion-card.occasion-wedding b{border-color:rgba(255,248,237,.45)}
