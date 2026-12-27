@@ -754,3 +754,84 @@ body{font-family:var(--type-sans)}
  .statement-switch button{flex:1;min-width:130px;padding:12px 9px}
  .statement-detail{min-height:0}
 }
+
+/* Food & wine pairing guide */
+.pairing-page{background:#f4efe6;color:#241a12;min-height:100vh}
+.pairing-header{height:104px;padding:0 7.5%;display:flex;align-items:center;justify-content:space-between;background:#f4efe6;border-bottom:1px solid #e3d9ca;gap:24px}
+.pairing-header nav{display:flex;align-items:center;gap:clamp(14px,2vw,32px)}
+.pairing-header nav a,.pairing-header-link{font-size:8px;letter-spacing:1.5px;text-transform:uppercase;color:#5e5143;text-decoration:none}
+.pairing-header nav a.current{color:#9c794b;border-bottom:1px solid #b99a6b;padding-bottom:7px}
+.pairing-header-link{white-space:nowrap;border-bottom:1px solid #b99a6b;padding-bottom:8px}
+.pairing-hero{padding:86px 9% 76px;background:#e9dfcf;display:grid;grid-template-columns:1.5fr .7fr;gap:8%;align-items:end}
+.pairing-hero .eyebrow,.pairing-article .eyebrow{font-size:8px;letter-spacing:2.4px;color:#9b7b50}
+.pairing-hero h1{font:400 clamp(48px,6vw,82px)/.99 var(--type-serif);letter-spacing:-2px;margin:20px 0;color:#21170f}
+.pairing-hero h1 em,.pairing-article h2 em,.pairing-article h3 em{color:#a38457}
+.pairing-hero>div:first-child>p:last-child{font-size:12px;line-height:2;color:#6e6255;max-width:520px}
+.pairing-hero-note{border-left:1px solid #cbbba4;padding:8px 0 8px 30px}
+.pairing-hero-note span,.pairing-hero-note small{display:block;font-size:8px;letter-spacing:2px;color:#96764c}
+.pairing-hero-note strong{display:block;font:400 clamp(22px,2.5vw,32px)/1.35 var(--type-serif);margin:18px 0 22px}
+.pairing-hero-note strong i{color:#a38457;font-style:italic}
+.pairing-layout{display:grid;grid-template-columns:265px minmax(0,1fr);gap:52px;max-width:1320px;margin:0 auto;padding:58px 5.5% 100px;align-items:start}
+.pairing-sidebar{position:sticky;top:24px;background:#fffdf8;border:1px solid #e6ddcf}
+.pairing-side-title{padding:19px 20px;border-bottom:1px solid #e9e1d6;font-size:8px;letter-spacing:2px;color:#91734d}
+.pairing-category{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:16px 18px;border:0;border-bottom:1px solid #eee8df;background:transparent;color:#4e4236;font:inherit;font-size:11px;cursor:pointer;transition:background .2s ease}
+.pairing-category>span{font-size:8px;color:#a28a69}
+.pairing-category b{margin-left:auto;color:#a98a5c;font-size:14px;font-weight:400;opacity:0;transform:translateX(-4px);transition:all .2s ease}
+.pairing-category:hover,.pairing-category.active{background:#e9dfcf;color:#251b13}
+.pairing-category.active b,.pairing-category:hover b{opacity:1;transform:translateX(0)}
+.pairing-tip{padding:20px;background:#2b2018;color:#f2eadf}
+.pairing-tip span{font-size:8px;letter-spacing:1.8px;color:#c6a878}
+.pairing-tip p{font-size:10px;line-height:1.8;color:#d3c5b4;margin:10px 0 0}
+.pairing-article{background:#fffdf9;border:1px solid #e9e1d7;padding:30px 32px;min-width:0;animation:pairingIn .35s ease}
+.pairing-article-heading{display:flex;justify-content:space-between;gap:20px;align-items:end}
+.pairing-article h2{font:400 clamp(29px,3vw,43px)/1.14 var(--type-serif);margin:10px 0 18px;max-width:760px}
+.pairing-index{font-size:8px;letter-spacing:2px;color:#9c825e;white-space:nowrap;padding-bottom:22px}
+.pairing-lede{font-size:12px;line-height:1.95;color:#6d6257;max-width:850px;margin:0 0 22px}
+.pairing-food-image{display:block;width:100%;height:clamp(260px,34vw,440px);object-fit:cover}
+.pairing-image-caption{font-size:7px;letter-spacing:1.8px;color:#9b8b77;padding:9px 0 18px;border-bottom:1px solid #e7dfd4}
+.pairing-rule{padding:22px 0;border-bottom:1px solid #e7dfd4}
+.pairing-rule span{font-size:8px;letter-spacing:2px;color:#98794f}
+.pairing-rule p{font:400 17px/1.6 var(--type-serif);color:#45382b;margin:10px 0 0}
+.pairing-grapes{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px;padding:28px 0;border-bottom:1px solid #e7dfd4}
+.pairing-article h3{font:400 27px/1.2 var(--type-serif);margin:8px 0}
+.pairing-grape-list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pairing-grape-list a{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;background:#f3eee6;color:#554638;text-decoration:none;font-size:10px}
+.pairing-grape-list a span{color:#a58759}
+.pairing-wines{padding:30px 0 8px}
+.pairing-wines-heading{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:12px}
+.pairing-wines-heading>a{font-size:8px;letter-spacing:1.5px;color:#92734d;text-decoration:none;white-space:nowrap}
+.pairing-wine{display:grid;grid-template-columns:35px minmax(0,1fr) auto;gap:16px;align-items:start;padding:19px 0;border-top:1px solid #e7dfd4}
+.pairing-wine-number{font:italic 16px var(--type-serif);color:#a7895d;padding-top:2px}
+.pairing-wine h4{font:400 19px var(--type-serif);margin:0 0 5px;color:#2a2018}
+.pairing-wine>div>span{font-size:8px;letter-spacing:1px;color:#98794f;text-transform:uppercase}
+.pairing-wine p{font-size:10px;line-height:1.8;color:#74685b;margin:8px 0 0;max-width:560px}
+.pairing-wine>a{font-size:8px;letter-spacing:1.3px;color:#94744a;text-decoration:none;padding-top:5px;white-space:nowrap}
+.pairing-footnote{font-size:9px;line-height:1.7;color:#968878;border-top:1px solid #e7dfd4;padding-top:17px;margin-top:15px}
+.pairing-footer{background:#211810;color:#e9dfd1;padding:30px 7.5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.pairing-footer .wordmark-main{color:#f4eee5}
+.pairing-footer p{font:italic 15px var(--type-serif);color:#c8a879}
+.pairing-footer>a:last-child{font-size:8px;letter-spacing:1.5px;color:#e8d7bd;text-decoration:none}
+@keyframes pairingIn{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){
+ .pairing-header{padding:0 5%;height:auto;min-height:86px;flex-wrap:wrap}
+ .pairing-header nav{order:3;width:100%;overflow-x:auto;padding:0 0 15px;gap:20px}
+ .pairing-header nav a{white-space:nowrap}
+ .pairing-hero{padding:62px 7%;grid-template-columns:1fr;gap:28px}
+ .pairing-hero-note{max-width:340px}
+ .pairing-layout{grid-template-columns:1fr;gap:24px;padding:35px 5% 70px}
+ .pairing-sidebar{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pairing-side-title,.pairing-tip{grid-column:1/-1}
+ .pairing-category{padding:13px 12px;font-size:10px}
+}
+@media(max-width:560px){
+ .pairing-hero h1{font-size:48px}
+ .pairing-sidebar{grid-template-columns:1fr}
+ .pairing-article{padding:22px 17px}
+ .pairing-article-heading{display:block}
+ .pairing-index{display:block;padding:0 0 12px}
+ .pairing-grapes{grid-template-columns:1fr;gap:10px}
+ .pairing-grape-list{grid-template-columns:1fr 1fr}
+ .pairing-wine{grid-template-columns:24px minmax(0,1fr);gap:10px}
+ .pairing-wine>a{grid-column:2}
+ .pairing-footer{flex-direction:column;align-items:flex-start}
+}
