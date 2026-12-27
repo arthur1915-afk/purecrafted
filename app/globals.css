@@ -1422,3 +1422,20 @@ body{font-family:var(--type-sans)}
 .occasion-card.occasion-easter b,
 .occasion-card.occasion-easter>span{color:#fff8ed}
 .occasion-card.occasion-easter b{border-color:rgba(255,248,237,.45)}
+
+
+/* Christmas occasion card — burgundy velvet and gold festive presentation */
+.occasion-card.occasion-christmas{
+  position:relative;
+  overflow:hidden;
+  background-image:linear-gradient(90deg,rgba(35,8,16,.78) 0%,rgba(35,8,16,.44) 58%,rgba(35,8,16,.14) 100%),url("https://susanpackaging.com/_img/product/food-beverages/wine/231022/231022-5.jpg");
+  background-size:cover;
+  background-position:center;
+}
+.occasion-card.occasion-christmas>span,
+.occasion-card.occasion-christmas>div{position:relative;z-index:1}
+.occasion-card.occasion-christmas h3,
+.occasion-card.occasion-christmas p,
+.occasion-card.occasion-christmas b,
+.occasion-card.occasion-christmas>span{color:#fff8ed}
+.occasion-card.occasion-christmas b{border-color:rgba(255,248,237,.45)}
