@@ -857,8 +857,8 @@ body{font-family:var(--type-sans)}
 .tasting-venues{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .tasting-venue-image{height:260px;position:relative;background-size:cover;background-position:center}
 .tasting-venue-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,12,7,.45),transparent 55%)}
-.tasting-venue-image.sohl{background-image:url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85")}
-.tasting-venue-image.wellcraft{background-image:url("https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=85")}
+.tasting-venue-image.sohl{background-image:url("https://cdn.myfunnow.com/imgs/product/album%2FProduct%207_808716.jpg")}
+.tasting-venue-image.wellcraft{background-image:url("https://i0.wp.com/kualalumpurcity.my/wp-content/uploads/2023/06/Well-Craft-wellcraft.kl_.jpg?ssl=1&w=1080")}
 .tasting-venue-image span{position:absolute;z-index:1;bottom:18px;left:20px;color:#fff;font-size:8px;letter-spacing:1.8px}
 .tasting-venues h3{font:400 27px var(--type-serif);margin:17px 0 7px}
 .tasting-venues article>p{font-size:11px;line-height:1.9;color:#766a5d;max-width:470px;margin:0}
