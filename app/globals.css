@@ -951,3 +951,24 @@ body{font-family:var(--type-sans)}
  .tasting-hero-photo span{left:28px;bottom:30px}
  .tasting-hero-photo:after{right:27px;top:28px}
 }
+
+/* Clickable wine-tasting venue selection cards */
+.tasting-venue-instruction{font-size:11px;color:#796c5e;margin:-22px 0 24px}
+.tasting-venues{align-items:stretch}
+.tasting-venue-card{display:block;width:100%;padding:0;border:1px solid transparent;background:transparent;text-align:left;color:inherit;cursor:pointer;transition:border-color .25s,transform .25s,box-shadow .25s}
+.tasting-venue-card:hover{transform:translateY(-4px)}
+.tasting-venue-card.selected{border-color:#ad8d5d;box-shadow:0 0 0 3px rgba(173,141,93,.14)}
+.tasting-venue-image{display:block;width:100%;height:280px;overflow:hidden}
+.tasting-venue-image b{position:absolute;z-index:2;right:18px;bottom:16px;padding:10px 12px;border:1px solid rgba(255,255,255,.65);background:rgba(28,19,12,.55);color:#fff;font-size:7px;letter-spacing:1.5px;font-weight:400;opacity:0;transform:translateY(5px);transition:all .2s}
+.tasting-venue-card:hover .tasting-venue-image b,.tasting-venue-card.selected .tasting-venue-image b{opacity:1;transform:translateY(0)}
+.tasting-venue-card.selected .tasting-venue-image b{background:#b3976c;border-color:#b3976c;color:#20170f}
+.tasting-venue-card-copy{display:block;padding:17px 16px 18px;background:rgba(255,253,248,.62);border-top:1px solid #e1d5c4}
+.tasting-venue-card-copy strong{display:block;font:400 27px var(--type-serif);margin:0 0 7px}
+.tasting-venue-card-copy>span{display:block;font-size:11px;line-height:1.9;color:#766a5d}
+.tasting-venue-card:focus-visible{outline:2px solid #9e7b4c;outline-offset:4px}
+@media(max-width:620px){
+ .tasting-venue-image{height:230px}
+ .tasting-venue-image b{opacity:1;transform:none}
+ .tasting-venue-card-copy{padding:14px}
+ .tasting-venue-card-copy strong{font-size:24px}
+}
