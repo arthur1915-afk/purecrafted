@@ -1405,3 +1405,20 @@ body{font-family:var(--type-sans)}
 .occasion-card.occasion-birthday b,
 .occasion-card.occasion-birthday>span{color:#fff8ed}
 .occasion-card.occasion-birthday b{border-color:rgba(255,248,237,.45)}
+
+
+/* Easter occasion card — springtime wine hamper */
+.occasion-card.occasion-easter{
+  position:relative;
+  overflow:hidden;
+  background-image:linear-gradient(90deg,rgba(38,34,23,.72) 0%,rgba(38,34,23,.38) 58%,rgba(38,34,23,.12) 100%),url("https://www.floralgarage.com/cdn/shop/files/easter-hamper-wine-gift-basket-spring-flowers-eggs.jpg?v=1710954321");
+  background-size:cover;
+  background-position:center;
+}
+.occasion-card.occasion-easter>span,
+.occasion-card.occasion-easter>div{position:relative;z-index:1}
+.occasion-card.occasion-easter h3,
+.occasion-card.occasion-easter p,
+.occasion-card.occasion-easter b,
+.occasion-card.occasion-easter>span{color:#fff8ed}
+.occasion-card.occasion-easter b{border-color:rgba(255,248,237,.45)}
