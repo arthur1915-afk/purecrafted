@@ -1033,3 +1033,30 @@ body{font-family:var(--type-sans)}
 .beer-style-notes b{color:#e8ded0;font-weight:500}
 @media(max-width:900px){.beer-story-editorial{grid-template-columns:1fr}.beer-story-editorial .beer-story-image{min-height:460px}.beer-story-editorial-copy{padding:65px 8%}}
 @media(max-width:560px){.beer-story-editorial .beer-story-image{min-height:390px}.beer-flight-card{width:48%;right:5%;bottom:10%;padding:6px}.beer-flight-card img{height:110px}.beer-flight-card span{font-size:6px;letter-spacing:1px}.beer-image-caption{left:5%;bottom:5%;font-size:6px;letter-spacing:1.3px}.beer-story-editorial-copy{padding:48px 7%}.beer-story-editorial-copy h2{font-size:42px}}
+
+/* Food pairing visual refresh — steak, red wine and editorial layering */
+.pairing-hero{grid-template-columns:1.12fr .88fr;align-items:center;gap:5%;padding-top:70px;padding-bottom:70px}
+.pairing-hero-visual{height:360px;position:relative;isolation:isolate}
+.pairing-hero-steak{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.82) saturate(.82)}
+.pairing-hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(25,15,9,.05),rgba(25,15,9,.32));z-index:1}
+.pairing-hero-wine{position:absolute;z-index:2;right:-12px;bottom:-25px;width:43%;background:#f5efe5;padding:8px;box-shadow:0 16px 40px rgba(45,31,18,.22);transform:rotate(3deg)}
+.pairing-hero-wine img{width:100%;height:126px;display:block;object-fit:cover}
+.pairing-hero-wine span{display:flex;justify-content:space-between;padding:10px 2px 3px;font-size:7px;letter-spacing:1.3px;color:#735a3b}
+.pairing-hero-wine b{font-weight:500;color:#a28253}
+.pairing-hero-stamp{position:absolute;z-index:2;left:22px;bottom:20px;width:118px;height:118px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;background:rgba(37,24,16,.3);text-align:center}
+.pairing-hero-stamp span,.pairing-hero-stamp i{font-size:6px;letter-spacing:1.5px;font-style:normal}
+.pairing-hero-stamp b{font:400 18px/1.05 var(--type-serif);margin:7px 0}
+.pairing-hero-stamp i{font-size:5px}
+.pairing-article{padding:34px 36px}
+.pairing-food-visual{height:clamp(290px,34vw,450px);position:relative;overflow:hidden;background:#2a1b12}
+.pairing-food-image{height:100%;width:100%;object-fit:cover;display:block;transition:transform .6s ease;filter:brightness(.9) saturate(.88)}
+.pairing-article:hover .pairing-food-image{transform:scale(1.015)}
+.pairing-food-overlay{position:absolute;z-index:1;left:25px;bottom:24px;color:white;display:flex;flex-direction:column;gap:7px;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.pairing-food-overlay span{font-size:7px;letter-spacing:2px;color:#e2c28c}
+.pairing-food-overlay b{font:400 clamp(24px,3vw,38px)/1.1 var(--type-serif)}
+.pairing-food-overlay i{font-size:7px;letter-spacing:1.5px;font-style:normal}
+.pairing-wine-glass{position:absolute;right:22px;top:22px;width:105px;height:140px;padding:6px;background:#f2eadd;box-shadow:0 10px 28px rgba(0,0,0,.25);transform:rotate(2deg)}
+.pairing-wine-glass img{width:100%;height:100%;object-fit:cover;display:block}
+.pairing-image-caption{padding-bottom:15px}
+@media(max-width:900px){.pairing-hero{grid-template-columns:1fr;gap:34px}.pairing-hero-visual{height:320px;max-width:680px;width:100%}}
+@media(max-width:560px){.pairing-hero{padding:55px 7% 48px}.pairing-hero h1{font-size:48px}.pairing-hero-visual{height:260px}.pairing-hero-wine{width:44%;right:5px;bottom:-18px}.pairing-hero-wine img{height:95px}.pairing-hero-stamp{width:88px;height:88px;left:12px;bottom:12px}.pairing-hero-stamp b{font-size:14px}.pairing-article{padding:22px 17px}.pairing-food-visual{height:270px}.pairing-wine-glass{width:75px;height:100px;right:12px;top:12px}.pairing-food-overlay{left:16px;bottom:16px}}
