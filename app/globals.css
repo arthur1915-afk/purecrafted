@@ -1337,3 +1337,20 @@ body{font-family:var(--type-sans)}
 @media(max-width:650px){
   .starter-card-image{height:220px;padding:10px}
 }
+
+
+/* Chinese New Year occasion card — selected phoenix wine gift image */
+.occasion-card.occasion-cny{
+  position:relative;
+  overflow:hidden;
+  background-image:linear-gradient(90deg,rgba(43,12,10,.72) 0%,rgba(43,12,10,.34) 58%,rgba(43,12,10,.12) 100%),url("https://dsdcp.smartmidea.net/mcsp/prod/20221117/eec6d87699c04fa5a3716844f7122773.jpg");
+  background-size:cover;
+  background-position:center;
+}
+.occasion-card.occasion-cny>span,
+.occasion-card.occasion-cny>div{position:relative;z-index:1}
+.occasion-card.occasion-cny h3,
+.occasion-card.occasion-cny p,
+.occasion-card.occasion-cny b,
+.occasion-card.occasion-cny>span{color:#fff8ed}
+.occasion-card.occasion-cny b{border-color:rgba(255,248,237,.45)}
