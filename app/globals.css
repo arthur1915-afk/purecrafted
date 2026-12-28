@@ -1446,3 +1446,33 @@ body{font-family:var(--type-sans)}
 .occasion-modal-note{font-size:10px;line-height:1.8;color:#827568;margin:22px 0}
 .occasion-modal-cta{display:inline-block;background:#2b1c14;color:#f5ecdf;padding:15px 20px;font-size:8px;letter-spacing:1.4px}
 @media(max-width:520px){.occasion-modal-backdrop{padding:10px}.occasion-modal{padding:30px 22px}.occasion-option{grid-template-columns:26px 1fr}.occasion-option b{grid-column:2}.occasion-explore{margin-top:10px}}
+
+
+/* Image-led occasion collection pages */
+.occasion-detail-page{min-height:100vh;background:#f3ede4;color:#2b2119}
+.occasion-detail-hero{padding:clamp(64px,9vw,118px) clamp(22px,9.2vw,140px) 66px;background:#eae1d2}
+.occasion-detail-hero h1{font:400 clamp(48px,7vw,88px)/1.02 var(--type-serif);letter-spacing:-2px;max-width:900px;margin:18px 0 22px}
+.occasion-detail-hero h1 em,.occasion-detail-heading h2 em,.occasion-detail-contact h2 em{color:#a88a5d}
+.occasion-detail-hero>p:not(.eyebrow){max-width:690px;color:#71685c;font-size:14px;line-height:1.95}
+.occasion-detail-hero>span{display:block;margin-top:28px;font-size:8px;letter-spacing:2px;color:#927b56}
+.occasion-detail-section{padding:72px clamp(22px,9.2vw,140px) 90px}
+.occasion-detail-heading{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:32px}
+.occasion-detail-heading h2{font:400 clamp(34px,4vw,52px)/1.08 var(--type-serif);margin:10px 0 0}
+.occasion-detail-heading>p{max-width:360px;color:#766c60;font-size:12px;line-height:1.9}
+.occasion-product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.occasion-product-card{background:#faf7f1;border:1px solid #e2d8c9;display:flex;flex-direction:column;min-width:0}
+.occasion-product-image{height:clamp(220px,27vw,340px);background:#e9e0d4;position:relative;overflow:hidden}
+.occasion-product-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.occasion-product-card:hover .occasion-product-image img{transform:scale(1.035)}
+.occasion-product-image>span{position:absolute;top:14px;right:14px;background:rgba(43,32,24,.78);color:#fff7eb;padding:8px 10px;font-size:8px;letter-spacing:1.3px}
+.occasion-product-body{padding:24px 24px 26px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.occasion-product-body h3{font:400 clamp(22px,2vw,29px)/1.15 var(--type-serif);margin:9px 0 12px}
+.occasion-product-body>p:not(.eyebrow){font-size:12px;line-height:1.85;color:#766c60;flex:1}
+.occasion-product-body>a,.occasion-detail-contact>a{display:inline-block;margin-top:20px;background:#2b1c14;color:#f5ecdf;padding:15px 18px;font-size:8px;letter-spacing:1.3px;text-decoration:none}
+.occasion-detail-contact{margin:0 clamp(22px,9.2vw,140px) 72px;padding:38px 42px;background:#2b2018;color:#f4ebde;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.occasion-detail-contact>div{max-width:650px}
+.occasion-detail-contact h2{font:400 clamp(30px,4vw,44px)/1.1 var(--type-serif);margin:10px 0}
+.occasion-detail-contact p:not(.eyebrow){font-size:12px;line-height:1.9;color:#d2c4b2}
+.occasion-detail-contact>a{background:#d8bd91;color:#2b2018;white-space:nowrap}
+@media(max-width:760px){.occasion-detail-heading{display:block}.occasion-detail-heading>p{margin-top:15px}.occasion-product-grid{grid-template-columns:1fr 1fr;gap:14px}.occasion-product-image{height:230px}.occasion-product-body{padding:19px 17px 21px}.occasion-detail-contact{margin:0 18px 45px;padding:28px 24px;display:block}.occasion-detail-contact>a{margin-top:8px}}
+@media(max-width:480px){.occasion-product-grid{grid-template-columns:1fr}.occasion-product-image{height:270px}.occasion-detail-hero{padding-top:54px}.occasion-detail-section{padding-top:48px;padding-bottom:55px}.occasion-detail-contact{margin-left:14px;margin-right:14px}}
