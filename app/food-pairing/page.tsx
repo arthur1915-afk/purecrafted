@@ -115,7 +115,7 @@ export default function FoodPairingPage() {
 
       <section className="pairing-hero">
         <div><p className="eyebrow">THE ART OF THE TABLE</p><h1>Food & wine,<br/><em>in good company.</em></h1><p>Thoughtful pairings for memorable meals. Explore the flavours, discover the right wine style and find a bottle from the Pure Crafted collection.</p></div>
-        <div className="pairing-hero-visual"><img className="pairing-hero-steak" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=90" alt="Grilled steak served for a wine pairing"/><div className="pairing-hero-wine"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=700&q=85" alt="Red wine being poured into a glass"/><span>THE PERFECT POUR <b>01 / 06</b></span></div><div className="pairing-hero-stamp"><span>PURE CRAFTED</span><b>FOOD<br/>& WINE</b><i>BETTER TOGETHER</i></div></div>
+        <div className="pairing-hero-visual"><img className="pairing-hero-steak" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=90" alt="Grilled steak served for a wine pairing"/><div className="pairing-hero-stamp"><span>PURE CRAFTED</span><b>FOOD<br/>& WINE</b><i>BETTER TOGETHER</i></div></div>
       </section>
 
       <section className="pairing-layout">
@@ -128,7 +128,7 @@ export default function FoodPairingPage() {
         <article className="pairing-article" key={active.id}>
           <div className="pairing-article-heading"><div><p className="eyebrow">FOOD PAIRING GUIDE</p><h2>What wines pair well with <em>{active.title.toLowerCase()}</em>?</h2></div><span className="pairing-index">{String(pairings.findIndex(x => x.id === active.id)+1).padStart(2,"0")} / 06</span></div>
           <p className="pairing-lede">{active.intro}</p>
-          <div className="pairing-food-visual"><img className="pairing-food-image" src={active.image} alt={active.title + " food pairing"} /><div className="pairing-food-overlay"><span>THE TABLE EDIT</span><b>{active.title}</b><i>FOOD & WINE, CONSIDERED.</i></div><div className="pairing-wine-glass"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=500&q=80" alt="Red wine in a tasting glass"/></div></div>
+          <div className="pairing-food-visual"><img className="pairing-food-image" src={active.image} alt={active.title + " food pairing"} /><div className="pairing-food-overlay"><span>THE TABLE EDIT</span><b>{active.title}</b><i>FOOD & WINE, CONSIDERED.</i></div></div>
           <div className="pairing-image-caption">PURE CRAFTED · FOOD & WINE PAIRING</div>
           <div className="pairing-rule"><span>THE GENERAL RULE</span><p>{active.rule}</p></div>
           <section className="pairing-grapes"><div><p className="eyebrow">GRAPES & STYLES TO EXPLORE</p><h3>Start with the <em>style.</em></h3></div><div className="pairing-grape-list">{active.grapes.map(grape => <a key={grape} href="/grapes">{grape}<span>↗</span></a>)}</div></section>
