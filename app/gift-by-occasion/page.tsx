@@ -1,5 +1,5 @@
 "use client";
-import React, {useState} from "react";
+import React from "react";
 
 const occasions = [
  {name:"Chinese New Year",type:"01 / FESTIVE",desc:"Warm, auspicious gifting with rich tones and personalised details.",cta:"CUSTOMISATION AVAILABLE",intro:"Celebrate the new year with considered gifts for family, friends, clients and business partners.",options:["Red and gold presentation boxes","Premium red wine selections","Personalised greeting cards and auspicious messages","Corporate gifts with company branding","Paired wine and gourmet gift sets"]},
@@ -11,8 +11,6 @@ const occasions = [
 ];
 
 export default function GiftByOccasionPage(){
- const [selected,setSelected]=useState<number|null>(null);
- const active=selected===null?null:occasions[selected];
  const whatsapp=(name:string)=>"https://wa.me/601114353601?text="+encodeURIComponent("Hello Pure Crafted, I'd like to enquire about "+name+" gifting. Please share the available options, customisation and pricing.");
  return <main className="gifting-page">
   <header className="gifting-header"><a href="/catalogue" className="gifting-wordmark">PURE CRAFTED <span>CURATED EXCELLENCE</span></a><nav><a href="/catalogue">Catalogue</a><a href="/gifting">Gift Cases</a><a href="/gift-by-occasion">Gift by Occasion</a><a href="/food-pairing">Food Pairing</a><a href="/wine-tasting">Wine Tasting</a><a href="/grapes">Grape Guide</a><a href="/home#story">Our Story</a><a href="/home#contact">Contact</a></nav></header>
@@ -20,11 +18,10 @@ export default function GiftByOccasionPage(){
   <section className="occasion-section" id="gift-by-occasion">
    <div className="occasion-heading"><div><p className="eyebrow">THOUGHTFUL GIFTS FOR EVERY GATHERING</p><h2>Gift by <em>occasion.</em></h2></div><p>Choose a celebration to explore gift styles, presentation ideas and personalisation options.</p></div>
    <div className="occasion-grid">
-    {occasions.map((o,i)=><button type="button" className={`occasion-card occasion-${["cny","deepavali","wedding","birthday","easter","christmas"][i]}`} key={o.name} onClick={()=>setSelected(i)} aria-label={`Explore ${o.name} gift options`}><span>{o.type}</span><div><h3>{o.name}</h3><p>{o.desc}</p><b>{o.cta}</b><small className="occasion-explore">EXPLORE OPTIONS ↗</small></div></button>)}
+    {occasions.map((o,i)=><button type="button" className={`occasion-card occasion-${["cny","deepavali","wedding","birthday","easter","christmas"][i]}`} key={o.name} onClick={()=>{window.location.href=`/gift-by-occasion/${["chinese-new-year","deepavali","weddings","birthdays","easter","christmas"][i]}`}} aria-label={`Explore ${o.name} gift options`}><span>{o.type}</span><div><h3>{o.name}</h3><p>{o.desc}</p><b>{o.cta}</b><small className="occasion-explore">EXPLORE OPTIONS ↗</small></div></button>)}
    </div>
    <div className="occasion-custom"><div><p className="eyebrow">MADE FOR YOUR OCCASION</p><h3>A personal touch makes<br/><em>all the difference.</em></h3></div><p>Tell us the occasion, your preferred presentation and any names, messages or branding you would like included. We'll discuss the details with you.</p><a href={whatsapp("custom")} target="_blank" rel="noreferrer">CONTACT US FOR CUSTOMISATION ↗</a></div>
   </section>
-  {active&&<div className="occasion-modal-backdrop" role="presentation" onClick={()=>setSelected(null)}><section className="occasion-modal" role="dialog" aria-modal="true" aria-labelledby="occasion-modal-title" onClick={e=>e.stopPropagation()}><button className="occasion-modal-close" onClick={()=>setSelected(null)} aria-label="Close">×</button><p className="eyebrow">PURE CRAFTED · OCCASION COLLECTION</p><h2 id="occasion-modal-title">{active.name} <em>gifting.</em></h2><p className="occasion-modal-intro">{active.intro}</p><h3>Explore the possibilities</h3><div className="occasion-option-list">{active.options.map((option,i)=><div className="occasion-option" key={option}><span>0{i+1}</span><p>{option}</p><b>ENQUIRE ↗</b></div>)}</div><p className="occasion-modal-note">Options can be tailored to your preferred wines, budget, quantities and presentation. Final availability and pricing are confirmed on enquiry.</p><a className="occasion-modal-cta" href={whatsapp(active.name)} target="_blank" rel="noreferrer">ENQUIRE ABOUT {active.name.toUpperCase()} GIFTS ↗</a></section></div>}
   <section className="gifting-note"><p className="eyebrow">A PERSONAL TOUCH</p><h2>Make the moment <em>your own.</em></h2><p>Personalised packaging, names, messages, corporate gifting and special celebration arrangements are available on request.</p><a href={whatsapp("occasion customisation")} target="_blank" rel="noreferrer">CONTACT US FOR CUSTOMISATION ↗</a><p className="gifting-back-link"><a href="/gifting">EXPLORE GIFT CASES ↗</a></p></section>
   <footer className="gifting-footer"><a href="/catalogue">PURE CRAFTED</a><span>CURATED EXCELLENCE. CRAFTED FOR YOU.</span><a href="/gifting">EXPLORE GIFT CASES ↗</a></footer>
  </main>;
