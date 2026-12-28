@@ -5,7 +5,7 @@ import {useParams} from "next/navigation";
 
 const collections:Record<string,{name:string;intro:string;eyebrow:string;options:{title:string;desc:string;image:string;tag:string}[]}> = {
  "chinese-new-year":{name:"Chinese New Year",eyebrow:"AUSPICIOUS GIFTING",intro:"Welcome the season with considered wine gifts, festive hampers and presentation in celebratory red and gold. Choose a direction and we can tailor the contents, message and finish.",options:[
- {title:"Prosperity Wine Hamper",desc:"A festive wine and gourmet hamper with auspicious red-and-gold presentation.",tag:"FESTIVE HAMPER",image:"https://d1naeh0fds2y7m.cloudfront.net/5570/D04-%284%29.JPG"},
+ {title:"Prosperity Wine Hamper",desc:"A festive wine and gourmet hamper with auspicious red-and-gold presentation.",tag:"FESTIVE HAMPER",image:"https://n.sinaimg.cn/spider20240202/560/w1080h1080/20240202/54d1-0465dd5d1fd443584924660fcb9481de.jpg"},
  {title:"Classic Red Wine Gift Box",desc:"A refined single- or double-bottle presentation with a personalised greeting card.",tag:"WINE GIFT BOX",image:"https://giftr.my/cdn/shop/files/Jan_emKN93K9C.jpg?v=1767751127"},
  {title:"Corporate New Year Gifts",desc:"Coordinated gifts for clients, teams and business partners, with optional branded details.",tag:"CORPORATE COLLECTION",image:"https://dsdcp.smartmidea.net/mcsp/prod/20221117/eec6d87699c04fa5a3716844f7122773.jpg"}]},
  "deepavali":{name:"Deepavali",eyebrow:"LIGHT · GRATITUDE · GIVING",intro:"Mark the Festival of Lights with elegant hampers, thoughtful wine pairings and warm presentation for hosts, family and business associates.",options:[
