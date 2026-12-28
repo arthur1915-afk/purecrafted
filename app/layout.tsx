@@ -9,6 +9,10 @@ export const metadata: Metadata = {
   },
   description: "Discover curated wines and Belgian beers from Pure Crafted Malaysia. Explore our wine catalogue, grape guide and retail and trade enquiries.",
   applicationName: "Pure Crafted",
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg"
+  },
   openGraph: {
     type: "website",
     siteName: "Pure Crafted",
