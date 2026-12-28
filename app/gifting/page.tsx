@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
 
-const packages=[,
+const packages=[
  {name:"Rosewood Double-Bottle Display Case with Accessories",desc:"A refined rosewood-style presentation case with a clear front panel, carry handle and coordinated wine accessories, designed to present two bottles beautifully.",image:"https://down-th.img.susercontent.com/file/sg-11134201-7rd4r-m792ym7l7oz9b7",tag:"ROSEWOOD · TWO BOTTLES & ACCESSORIES"},
  {name:"Warm Wood Double-Bottle Case with Accessories",desc:"A warm wood-finish presentation case with a hinged lid, rich satin-style lining and a coordinated accessory compartment, designed for two-bottle gifting.",image:"https://image.made-in-china.com/202f0j00ERBYFrunupga/Hollow-Red-Wine-Packaging-Wooden-Box-Double-Solid-Wood-Wine-Packaging-Box-Red-Wine-Box.jpg",tag:"WARM WOOD · TWO BOTTLES & ACCESSORIES"},
  {name:"Traditional Wooden Wine Case",desc:"A classic wooden case with a traditional look, ideal for thoughtful occasions and celebrations.",image:"https://www.iberjagus.com/photo/articulos/90/2/estuche-vino-tinto-do-ribera-del-duero-bodegas-alion-75cl.jpg?h=600&w=600",tag:"TRADITIONAL WOODEN CASE"},
