@@ -18,7 +18,7 @@ const packages=[
 ,
  {name:"Rosewood Double-Bottle Display Case with Accessories",desc:"A refined rosewood-style presentation case with a clear front panel, carry handle and coordinated wine accessories, designed to present two bottles beautifully.",image:"https://down-th.img.susercontent.com/file/sg-11134201-7rd4r-m792ym7l7oz9b7",tag:"ROSEWOOD · TWO BOTTLES & ACCESSORIES"}
 ,
- {name:"Warm Wood Double-Bottle Case with Accessories",desc:"A warm wood-finish presentation case with a hinged lid, rich satin-style lining and a coordinated accessory compartment, designed for two-bottle gifting.",image:"https://s.alicdn.com/%40sc04/kf/Hdfc524447c1742429e86cd489a2122ebV/Handmade-Premium-Wooden-Wine-Display-Wooden-Boxes-Personalized-Single-Double-Bottle-Presentation-Wine-Bottles-Premium-Gift-Set.jpg",tag:"WARM WOOD · TWO BOTTLES & ACCESSORIES"}
+ {name:"Warm Wood Double-Bottle Case with Accessories",desc:"A warm wood-finish presentation case with a hinged lid, rich satin-style lining and a coordinated accessory compartment, designed for two-bottle gifting.",image:"https://image.made-in-china.com/202f0j00ERBYFrunupga/Hollow-Red-Wine-Packaging-Wooden-Box-Double-Solid-Wood-Wine-Packaging-Box-Red-Wine-Box.jpg",tag:"WARM WOOD · TWO BOTTLES & ACCESSORIES"}
 ];
 export default function GiftingPage(){
  const enquire=(p:typeof packages[number])=>{const msg="Hello Pure Crafted, I would like to enquire about the packaging option: "+p.name+". Please share the available bottle capacity, finishes and customisation options.";window.open("https://wa.me/601114353601?text="+encodeURIComponent(msg),"_blank","noopener,noreferrer");};
