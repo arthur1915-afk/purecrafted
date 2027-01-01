@@ -560,6 +560,11 @@ export default function CataloguePage() {
  const [cart,setCart]=useState<Record<string,number>>({});
  const [cartOpen,setCartOpen]=useState(false);
  const [tastingOfferOpen,setTastingOfferOpen]=useState(false);
+ const [featuredIndex,setFeaturedIndex]=useState(0);
+ useEffect(()=>{
+  const timer=window.setInterval(()=>setFeaturedIndex(current=>(current+1)%featuredSlides.length),4800);
+  return ()=>window.clearInterval(timer);
+ },[]);
  useEffect(()=>{
   if(sessionStorage.getItem("pc-tasting-offer-dismissed")==="1") return;
   const timer=window.setTimeout(()=>setTastingOfferOpen(true),5000);
@@ -621,10 +626,23 @@ export default function CataloguePage() {
   "Levorato Amarone della Valpolicella Classico":"https://www.cantinalevorato.it/wp-content/uploads/2025/06/Amarone-valpolicella-oro-717x1024.png"
  };
  const imageFor=(name:string)=>{const file=productImageFiles[name];return file?(file.startsWith("data:")?file:file.startsWith("https://")?file+(file.includes("?")?"&":"?")+"pcv=20261217":storageBase+encodeURIComponent(file)):null;};
+ const featuredSlides=[
+  {kicker:"FEATURED WINE",title:"Château Maynard 2024",description:"A characterful Bordeaux selection for a beautifully balanced wine list.",image:imageFor("Château Maynard 2024")||"",href:"/catalogue#products",cta:"DISCOVER WINE"},
+  {kicker:"BELGIAN CLASSIC",title:"Duvel",description:"A golden Belgian icon with a crisp finish and unmistakable character.",image:imageFor("Duvel")||"",href:"/catalogue#products",cta:"EXPLORE BEERS"},
+  {kicker:"CURATED COLLECTION",title:"The Bar Starter Pack",description:"Four Belgian favourites, thoughtfully assembled for bars and hospitality venues.",image:starterPacks[0].image,href:"/catalogue#products",cta:"VIEW COLLECTION"},
+  {kicker:"THE ART OF GIFTING",title:"A gift worth keeping",description:"Discover elegant wine presentation cases and personalised keepsakes for life's special occasions.",image:"https://down-th.img.susercontent.com/file/sg-11134201-7rd4r-m792ym7l7oz9b7",href:"/gifting",cta:"EXPLORE GIFTS"}
+ ];
  const filtered=useMemo(()=>products.filter(p=>(category==="All"||p.category===category)&&(`${p.name} ${p.origin} ${p.spec}`.toLowerCase().includes(query.toLowerCase()))),[category,query]);
  return <main className="catalogue-page">
   <div className="catalogue-topline catalogue-topline-full"><Link href="/catalogue">CATALOGUE</Link><Link href="/home#collections">COLLECTIONS</Link><Link href="/food-pairing">FOOD PAIRING</Link><Link href="/wine-tasting">WINE TASTING</Link><Link href="/grapes">GRAPE GUIDE</Link><Link href="/gifting">GIFTING</Link><Link href="/home#story">OUR STORY</Link><Link href="/home#trade">TRADE PARTNERS</Link><Link href="/home#contact">CONTACT</Link><span>TRADE CATALOGUE · 2026 / 27</span><button className="catalogue-cart-trigger" onClick={()=>setCartOpen(true)}>YOUR ENQUIRY BAG ({cartCount})</button></div>
-  <section className="catalogue-hero"><p className="eyebrow">FINE WINE & BELGIAN BEER · KUALA LUMPUR</p><h1>The art of a<br/><em>well-curated list.</em></h1><p>Exceptional bottles. Exceptional margins. Explore our trade selection of Belgian beers and wines from France, Australia, New Zealand and Italy.</p><div className="catalogue-stats"><span><b>42</b> SELECTED LABELS</span><span><b>RM 22–179</b> TRADE PRICES / BOTTLE</span><span><b>2026 / 27</b> TRADE EDITION</span></div></section>
+  <section className="catalogue-hero">
+   <div className="catalogue-hero-copy"><p className="eyebrow">FINE WINE & BELGIAN BEER · KUALA LUMPUR</p><h1>The art of a<br/><em>well-curated list.</em></h1><p>Exceptional bottles. Exceptional margins. Explore our trade selection of Belgian beers and wines from France, Australia, New Zealand and Italy.</p><div className="catalogue-stats"><span><b>42</b> SELECTED LABELS</span><span><b>RM 22–179</b> TRADE PRICES / BOTTLE</span><span><b>2026 / 27</b> TRADE EDITION</span></div></div>
+   <aside className="hero-featured" aria-label="Featured Pure Crafted collections">
+    <div className="hero-featured-top"><span>THE PURE CRAFTED EDIT</span><span>{String(featuredIndex+1).padStart(2,"0")} / 04</span></div>
+    <div className="hero-featured-image">{featuredSlides.map((slide,index)=><img key={slide.title} src={slide.image} alt={slide.title} className={index===featuredIndex?"active":""} loading={index===0?"eager":"lazy"}/>)}</div>
+    <div className="hero-featured-info"><span className="eyebrow">{featuredSlides[featuredIndex].kicker}</span><h2>{featuredSlides[featuredIndex].title}</h2><p>{featuredSlides[featuredIndex].description}</p><div className="hero-featured-bottom"><Link href={featuredSlides[featuredIndex].href}>{featuredSlides[featuredIndex].cta} ↗</Link><div className="hero-featured-controls"><button type="button" aria-label="Previous featured item" onClick={()=>setFeaturedIndex(index=>(index+featuredSlides.length-1)%featuredSlides.length)}>←</button><button type="button" aria-label="Next featured item" onClick={()=>setFeaturedIndex(index=>(index+1)%featuredSlides.length)}>→</button></div></div></div>
+   </aside>
+  </section>
   <section className="catalogue-intro"><div><span className="eyebrow">THE PURE CRAFTED STANDARD</span><h2>A considered range.<br/><em>Built for good business.</em></h2></div><p>Wines earn 40–60% at the catalogue's suggested bar prices. Belgian beers earn 26–37%. The range brings together recognisable names, house pours and premium bottles, plus La Chouffe in a 20 L keg.</p></section>
   <section className="catalogue-products" id="products"><div className="catalogue-section-head"><div><span className="eyebrow">EXPLORE THE SELECTION</span><h2>Our <em>collection.</em></h2><p>{filtered.length} labels shown · Trade prices in RM per bottle</p></div><input aria-label="Search catalogue" placeholder="Search wines, beers or regions..." value={query} onChange={e=>setQuery(e.target.value)}/></div>
    <div className="catalogue-filters">{categories.map(c=><button key={c} className={category===c?"active":""} onClick={()=>setCategory(c)}>{c}</button>)}</div>
