@@ -1476,3 +1476,27 @@ body{font-family:var(--type-sans)}
 .occasion-detail-contact>a{background:#d8bd91;color:#2b2018;white-space:nowrap}
 @media(max-width:760px){.occasion-detail-heading{display:block}.occasion-detail-heading>p{margin-top:15px}.occasion-product-grid{grid-template-columns:1fr 1fr;gap:14px}.occasion-product-image{height:230px}.occasion-product-body{padding:19px 17px 21px}.occasion-detail-contact{margin:0 18px 45px;padding:28px 24px;display:block}.occasion-detail-contact>a{margin-top:8px}}
 @media(max-width:480px){.occasion-product-grid{grid-template-columns:1fr}.occasion-product-image{height:270px}.occasion-detail-hero{padding-top:54px}.occasion-detail-section{padding-top:48px;padding-bottom:55px}.occasion-detail-contact{margin-left:14px;margin-right:14px}}
+
+
+/* Side-mounted featured collection showcase in the homepage hero */
+.catalogue-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(330px,.75fr);align-items:center;gap:clamp(38px,6vw,100px);padding:72px 8% 70px;min-height:565px}
+.catalogue-hero-copy{min-width:0}
+.catalogue-hero-copy>p:not(.eyebrow){font-size:13px;line-height:2;color:#d9cbbb;max-width:530px}
+.catalogue-hero h1{font:clamp(50px,5.5vw,76px)/1.04 'Playfair Display',serif;margin:25px 0}
+.catalogue-hero .catalogue-stats{gap:clamp(22px,3vw,48px);margin-top:40px}
+.hero-featured{align-self:center;min-width:0;background:rgba(20,13,9,.82);border:1px solid rgba(201,166,109,.5);box-shadow:0 20px 65px rgba(0,0,0,.22);backdrop-filter:blur(8px)}
+.hero-featured-top{display:flex;justify-content:space-between;padding:15px 17px;color:#d3b782;font-size:8px;letter-spacing:1.5px}
+.hero-featured-image{height:235px;position:relative;overflow:hidden;background:#35271c}
+.hero-featured-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .65s ease}
+.hero-featured-image img.active{opacity:1}
+.hero-featured-info{padding:22px 23px 20px}
+.hero-featured-info .eyebrow{color:#c9a66d;font-size:8px;letter-spacing:1.6px}
+.hero-featured-info h2{font:400 clamp(25px,2.4vw,34px)/1.12 'Playfair Display',serif;color:#f6eee3;margin:10px 0}
+.hero-featured-info>p{font-size:10px;line-height:1.8;color:#d2c4b4;min-height:36px;margin:0 0 16px}
+.hero-featured-bottom{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.hero-featured-bottom>a{font-size:8px;letter-spacing:1.2px;color:#e3c58f;border-bottom:1px solid #8f7047;padding-bottom:6px}
+.hero-featured-controls{display:flex;gap:7px}
+.hero-featured-controls button{width:30px;height:30px;border:1px solid #8f7047;background:transparent;color:#e8d5b7;font-size:15px;cursor:pointer}
+.hero-featured-controls button:hover{background:#c9a66d;color:#21170f}
+@media(max-width:900px){.catalogue-hero{grid-template-columns:minmax(0,1fr) minmax(270px,.8fr);gap:28px;padding-left:6%;padding-right:6%}.catalogue-hero h1{font-size:clamp(43px,6vw,62px)}.catalogue-stats{gap:20px}}
+@media(max-width:650px){.catalogue-hero{grid-template-columns:1fr;padding:58px 7% 48px;gap:34px}.catalogue-hero h1{font-size:clamp(45px,12vw,62px);margin:20px 0}.catalogue-hero .catalogue-stats{margin-top:30px}.hero-featured-image{height:220px}.hero-featured-info{padding:19px}}
