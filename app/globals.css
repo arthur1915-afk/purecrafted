@@ -1486,7 +1486,7 @@ body{font-family:var(--type-sans)}
 .catalogue-hero .catalogue-stats{gap:clamp(22px,3vw,48px);margin-top:40px}
 .hero-featured{align-self:center;min-width:0;background:rgba(20,13,9,.82);border:1px solid rgba(201,166,109,.5);box-shadow:0 20px 65px rgba(0,0,0,.22);backdrop-filter:blur(8px)}
 .hero-featured-top{display:flex;justify-content:space-between;padding:15px 17px;color:#d3b782;font-size:8px;letter-spacing:1.5px}
-.hero-featured-image{height:235px;position:relative;overflow:hidden;background:#35271c}
+.hero-featured-image{height:300px;position:relative;overflow:hidden;background:#35271c}
 .hero-featured-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#241910;padding:8px;opacity:0;transition:opacity .65s ease}
 .hero-featured-image img.active{opacity:1}
 .hero-featured-info{padding:22px 23px 20px}
